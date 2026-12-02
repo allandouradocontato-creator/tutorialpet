@@ -505,7 +505,8 @@ temas:
   status: pendente
 - termo: como fazer transicao de racao senior para caes idosos
   pilar: alimentacao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-02'
 - termo: o que fazer quando o cachorro come muito rapido
   pilar: primeiros_passos_filhotes
   status: pendente
