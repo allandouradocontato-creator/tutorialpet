@@ -482,7 +482,8 @@ temas:
   status: pendente
 - termo: como apresentar um novo filhote de cachorro para gatos adultos experientes
   pilar: primeiros_passos_filhotes
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-04'
 - termo: como escolher a melhor cama ortopedica para cachorro idoso
   pilar: produtos_compras
   status: rascunho_pronto
@@ -1599,4 +1600,7 @@ temas:
   status: pendente
 - termo: regras de convivencia em condominio pet friendly para multianimais
   pilar: utilidade_publica
+  status: pendente
+- termo: como ensinar gatos idosos a usar nova fonte de agua
+  pilar: comportamento
   status: pendente
