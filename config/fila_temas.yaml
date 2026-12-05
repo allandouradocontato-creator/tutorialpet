@@ -1451,7 +1451,8 @@ temas:
   status: pendente
 - termo: como identificar e reduzir estresse ambiental em gatos seniores
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-05'
 - termo: como evitar que gatos idosos saltem de lugares altos
   pilar: comportamento
   status: pendente
@@ -1603,4 +1604,7 @@ temas:
   status: pendente
 - termo: como ensinar gatos idosos a usar nova fonte de agua
   pilar: comportamento
+  status: pendente
+- termo: como preparar a casa para adotar cachorro medroso
+  pilar: adocao
   status: pendente
