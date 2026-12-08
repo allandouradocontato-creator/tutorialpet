@@ -1,0 +1,47 @@
+{
+  "titulo_video": "Como acostumar seu filhote a usar peitoral sem drama",
+  "gancho_3s": "Se você é tutor de cachorro e quer usar peitoral sem drama, assiste isso.",
+  "cenas": [
+    {
+      "narracao": "Se você é tutor de cachorro e quer usar peitoral sem drama, assiste isso.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu filhote vira uma estátua?"
+    },
+    {
+      "narracao": "[thoughtful] Deixe o peitoral no chão perto da ração para ele cheirar e associar a algo bom.",
+      "visual_busca_banco_livre": "puppy sniffing floor close up",
+      "texto_na_tela": "Apresentação sem trauma"
+    },
+    {
+      "narracao": "[smiling] Coloque petiscos em cima do acessório para atrair a curiosidade dele.",
+      "visual_busca_banco_livre": "puppy eating treats floor",
+      "texto_na_tela": "Recompensa imediata"
+    },
+    {
+      "narracao": "[short pause] Passe a cabeça pela abertura bem devagar e já recompense com um petisco.",
+      "visual_busca_banco_livre": "puppy wearing harness indoor",
+      "texto_na_tela": "Vestindo por etapas"
+    },
+    {
+      "narracao": "[happy] Faça treinos curtos na sala e brinque para ele esquecer que está vestindo.",
+      "visual_busca_banco_livre": "puppy playing with toy indoors",
+      "texto_na_tela": "Primeiros passos"
+    },
+    {
+      "narracao": "[thoughtful] Confirme se cabem dois dedos entre o tecido e o corpo para evitar aperto.",
+      "visual_busca_banco_livre": "puppy sitting relaxed close up",
+      "texto_na_tela": "Ajuste correto"
+    }
+  ],
+  "chamada_final": "Segue o Tutorial Pet pra mais dicas assim, todo dia. [warmly] Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#filhote",
+    "#cachorro",
+    "#adestramentocaseiro",
+    "#petlovers"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu filhote vira uma estátua quando vê o peitoral?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral\n\n#filhote #cachorro #adestramentocaseiro #petlovers",
+  "slug": "como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral",
+  "molde_gancho": "abertura_chamada_direta",
+  "cta_indice": 0
+}

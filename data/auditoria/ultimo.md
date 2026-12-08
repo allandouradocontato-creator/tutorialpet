@@ -1,18 +1,18 @@
-# Auditoria do processo — 2026-12-08 20:53 UTC
+# Auditoria do processo — 2026-12-08 21:13 UTC
 
-Pacote: `como-evitar-que-gatos-idosos-percam-peso-na-velhice` — 1 aviso(s)
+Pacote: `como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral` — 1 aviso(s)
 
-- **OK ** duração 48 s (padrão: 15 a 60 s)
-- **OK ** volume geral -14.4 LUFS (padrão: -17 a -12; abaixo disso o vídeo soa fraco)
+- **OK ** duração 39 s (padrão: 15 a 60 s)
+- **OK ** volume geral -14.5 LUFS (padrão: -17 a -12; abaixo disso o vídeo soa fraco)
 - **OK ** gancho é FALADO na 1ª cena (não só texto na tela)
-- **OK ** gancho com 9 palavras (padrão: até ~12)
+- **OK ** gancho com 14 palavras (padrão: até ~12)
 - **OK ** gancho sem promessa de resultado/prazo
 - **OK ** nenhuma tag de emoção aparece na tela
-- **OK ** tags usadas: ['short pause', 'smiling', 'thoughtful', 'warmly']
+- **OK ** tags usadas: ['happy', 'short pause', 'smiling', 'thoughtful', 'warmly']
 - **OK ** sem risada e no máximo um [excited]
 - **OK ** narração tem tags de emoção (a Duda sorri pela tag)
 - **OK ** CTA presente (seguir, comentar, compartilhar, salvar ou blog)
 - **OK ** CTA com a assinatura da Duda
 - **OK ** legenda com o link do artigo
 - **AVISO** legenda com o link do produto (landing)
-- **INFO** créditos ElevenLabs estimados nesta rodada: ~628 (saldo do plano: ver painel)
+- **INFO** créditos ElevenLabs estimados nesta rodada: ~530 (saldo do plano: ver painel)

@@ -499,7 +499,8 @@ temas:
   status: pendente
 - termo: como acostumar filhote de cachorro a usar coleira peitoral
   pilar: primeiros_passos_filhotes
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-08'
 - termo: como acostumar gato adulto com coleira e passeio externo
   pilar: comportamento
   status: pendente
@@ -1639,5 +1640,8 @@ temas:
   pilar: produtos_compras
   status: pendente
 - termo: como reciclar potes e garrafas para criar brinquedos de enriquecimento ambiental
+  pilar: utilidade_publica
+  status: pendente
+- termo: como ajudar caes senior a subirem na cama sem esforco
   pilar: utilidade_publica
   status: pendente
