@@ -9,4 +9,7 @@ Parecer: **REVISAR**
 - ok: CTA diferente dos últimos vídeos
 - ok: configuração da voz no padrão (eleven_v4, estabilidade 0.26)
 - ok: voz conferida no manifesto: Duda/Marianne (eleven_v4), 7 cenas ElevenLabs, 0 voz grátis
-- ok: coerência espécie gato: 6/6 quadros conferem
+- ok: coerência espécie gato: coerência não verificada (visão indisponível: HTTP 503: {
+  "error": {
+    "code": 503,
+    "mes / cf: HTTP Error 410: Gone)

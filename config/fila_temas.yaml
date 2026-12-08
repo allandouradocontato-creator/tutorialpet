@@ -1607,4 +1607,11 @@ temas:
   status: pendente
 - termo: como preparar a casa para adotar cachorro medroso
   pilar: adocao
+  status: rascunho_pronto
+  data: '2026-12-08'
+- termo: como congelar porcoes de alimentacao natural para cachorro
+  pilar: alimentacao
+  status: pendente
+- termo: quais documentos sao necessarios para viajar de onibus com cachorro
+  pilar: utilidade_publica
   status: pendente
