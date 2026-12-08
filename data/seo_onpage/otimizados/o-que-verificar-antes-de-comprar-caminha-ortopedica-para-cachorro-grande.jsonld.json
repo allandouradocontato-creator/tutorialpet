@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "O que verificar antes de comprar caminha ortopedica para cachorro grande: guia prático",
+    "description": "O que verificar antes de comprar caminha ortopedica para cachorro grande: guia prático. Se você já tentou convencer um Labrador trintão de que uma...",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/o-que-verificar-antes-de-comprar-caminha-ortopedica-para-cachorro-grande",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/o-que-verificar-antes-de-comprar-caminha-ortopedica-para-cachorro-grande"
+    },
+    "image": "https://tutorialpet.com.br/imagens/o-que-verificar-antes-de-comprar-caminha-ortopedica-para-cachorro-grande.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Cachorros jovens também precisam de cama ortopédica?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, especialmente raças gigantes como Golden Retriever, Pastor Alemão e Rottweiler, que têm predisposição genética para problemas articulares e se beneficiam de prevenção desde cedo.  * **Como limpar o colchão ortopédico se o líquido passar da capa?** A espuma viscoelástica não deve ser lavada com jatos de água ou imersão total. Use um pano úmido com sabão neutro na mancha e deixe secar completamente à sombra e em localventilado.  * **Qual a altura ideal da cama para um cachorro grande com artrose?** O colchão deve ser baixo o suficiente para que o animal não precise fazer esforço ou dar um salto inadequado para subir ou descer, evitando trancos nas patas dianteiras.  * **Cama ortopédica substitui o tratamento veterinário para dores nas articulações?** De jeito nenhum. Ela é um suporte fundamental de conforto e manejo ambiental, mas o diagnóstico e o tratamento de dores exigem acompanhamento do médico-veterinário."
+        }
+      }
+    ]
+  }
+}

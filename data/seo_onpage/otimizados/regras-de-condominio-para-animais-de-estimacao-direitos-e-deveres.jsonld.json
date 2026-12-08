@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Regras de condominio para animais de estimacao direitos e deveres: guia prático",
+    "description": "Regras de condominio para animais de estimacao direitos e deveres: guia prático. Morar em condomínio exige regras claras para garantir a harmonia entre...",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/regras-de-condominio-para-animais-de-estimacao-direitos-e-deveres",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/regras-de-condominio-para-animais-de-estimacao-direitos-e-deveres"
+    },
+    "image": "https://tutorialpet.com.br/imagens/regras-de-condominio-para-animais-de-estimacao-direitos-e-deveres.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O condomínio pode multar o tutor sem provas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. A aplicação de multas exige comprovação sólida, como registros em vídeo, fotos ou relatos de múltiplos vizinhos e funcionários, garantindo sempre o direito de defesa do tutor antes da penalidade.  - **É obrigatório o uso de focinheira em todos os cachorros?**   Não. A exigência de focinheira costuma ser restrita a cães de raças específicas com histórico de agressividade ou animais que apresentem comportamento arisco comprovado em laudo ou ocorrências.  - **O síndico pode proibir visitas de pets de parentes e amigos?**   Não. Animais de visitantes que frequentam o condomínio possuem os mesmos direitos de circulação temporária, desde que cumpram as regras básicas de higiene e segurança.  - **Onde denunciar proibições abusivas de condomínios?**   Casos de abusos graves ou constrangimentos ilegais podem ser levados ao conhecimento de órgãos de proteção ao consumidor ou resolvidos por meio de ação cível na Justiça."
+        }
+      }
+    ]
+  }
+}
