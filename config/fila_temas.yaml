@@ -496,7 +496,8 @@ temas:
   data: '2026-11-23'
 - termo: por que nao pode tosar cachorro de pelagem dupla
   pilar: cuidados_diarios
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-08'
 - termo: como acostumar filhote de cachorro a usar coleira peitoral
   pilar: primeiros_passos_filhotes
   status: rascunho_pronto
