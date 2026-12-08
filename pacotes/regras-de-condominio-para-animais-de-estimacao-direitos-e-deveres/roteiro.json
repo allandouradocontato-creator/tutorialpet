@@ -1,0 +1,48 @@
+{
+  "titulo_video": "Seu condomínio pode proibir seu pet? Descubra seus direitos!",
+  "gancho_3s": "Você já parou pra pensar que o seu condomínio pode proibir seu cachorro?",
+  "cenas": [
+    {
+      "narracao": "Você já parou pra pensar que o seu condomínio pode proibir seu cachorro?",
+      "visual_busca_banco_livre": "cute kitten looking at camera",
+      "texto_na_tela": "Proibiram seu cachorro no prédio?"
+    },
+    {
+      "narracao": "[thoughtful] A Justiça garante que proibições genéricas de animais na convenção do condomínio são nulas.",
+      "visual_busca_banco_livre": "cat sitting on apartment window sill",
+      "texto_na_tela": "Proibição de pets é nula!"
+    },
+    {
+      "narracao": "[softly] Mas atenção: o tutor tem o dever de manter o sossego, sem barulhos excessivos ou riscos aos vizinhos.",
+      "visual_busca_banco_livre": "dog barking indoor apartment",
+      "texto_na_tela": "Dever de manter o sossego"
+    },
+    {
+      "narracao": "[short pause] Nas áreas comuns, siga as regras de circulação do prédio, como o uso de guia e coleira.",
+      "visual_busca_banco_livre": "dog walking hallway apartment building",
+      "texto_na_tela": "Uso de guia e coleira"
+    },
+    {
+      "narracao": "A limpeza imediata de qualquer sujeira nas dependências do condomínio é obrigação essencial.",
+      "visual_busca_banco_livre": "dog poop bag cleaning grass park",
+      "texto_na_tela": "Limpeza imediata obrigatória"
+    },
+    {
+      "narracao": "[warmly] O síndico pode exigir vacinação e regras de circulação, mas não pode limitar peso ou proibir raças dóceis.",
+      "visual_busca_banco_livre": "golden retriever looking out window close up",
+      "texto_na_tela": "O que o síndico pode ou não?"
+    }
+  ],
+  "chamada_final": "Você sabia que a gente também tem um blog só sobre pets e sobre como crescer e aprender com eles? É só entrar em tutorialpet.com.br. Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#petsnocondominio",
+    "#direitosdosanimais",
+    "#vidadecondominio",
+    "#tutorpet",
+    "#dicapet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nProibir pets no condomínio é permitido? A lei diz que não!\n\n📖 Artigo completo: https://tutorialpet.com.br/regras-de-condominio-para-animais-de-estimacao-direitos-e-deveres\n\n#petsnocondominio #direitosdosanimais #vidadecondominio #tutorpet #dicapet",
+  "slug": "regras-de-condominio-para-animais-de-estimacao-direitos-e-deveres",
+  "molde_gancho": "abertura_pensar",
+  "cta_indice": 3
+}
