@@ -1,12 +1,11 @@
-Dados até 2026-11-16 19:30 (Fortaleza) | CORRIGI: 0 | PRECISO DO ALLAN: 0 | TUDO OK | Número do dia: rotinas falhando/suspensas = 0
-| rotina | estado | último run | idade do último resultado | problema | correção |
+Dados até 2026-12-08 11:30 (Fortaleza) | CORRIGI: 0 | PRECISO DO ALLAN: 2 | Número do dia: rotinas falhando = 13 (meta 0)
+| rotina | estado | último run | idade | problema | correção |
 |---|---|---|---|---|---|
-| Rotinas ativas (14) | ok | todas SUCCEEDED; Vigia = esta rodada (PENDING até fechar) | <24 h | nenhuma FAILED/vencida/suspensa | - |
-| fabrica.yml | verde | 16/11 16:47 F (43943006209) | ~3 h | - | - |
-| publicar_blog.yml | verde | 16/11 08:07 F (43854860692) | ~11 h | run 43853805794 (08:00) falhou por capa, já resolvido pela de 08:07 | - |
-| saude.yml | verde | 16/11 17:32 F (43950857907) | 2 h | issue 52 (alerta): gato-se-exercitar aprovado, ainda fora do ar; 6 reprovados com 3 tentativas (pendência antiga E101) | publicar_blog processa 1/dia; gato entra na próxima rodada |
-| Blog | 1/1 hoje | janela-do-carro (08:09 F) | ~11 h | saude diz 0 novos (contagem diferente); site/build tem commit de hoje | conferir 17/11 07:19 |
-| FB/IG (Zernio) | ok | FB 16/11 10:05, IG 16/11 11:04 F; 2 agendados cada (shampoo, adoção idoso) | <12 h | - | - |
-| TikTok (Buffer) | ok | enviado 16/11 10:21 F; agendados 17/11 e 18/11 10:20 F | <12 h | só 1 vídeo/dia (meta audiência 3) | Operador de Audiência cuida |
-AdSense: 0 FALHA. Créditos ElevenLabs: não medido (creditos_eleven.yml sem saída desde 28/10).
-E34 19:30 F: nenhum item para corrigir; conferir 17/11 07:19 F (gato-se-exercitar no ar? issue 52).
+| 13 rotinas ativas (Agendador, Rotina 1+1, Operador Audiência, Dir. Operação/Conteúdo/Produto/Audiência, Medidor, Auditor Anúncios, Estrategista, Seg., Vigia FB) | FALHA | FAILED ACCESS_DENIED (25/11 a 02/12); sem disparo desde 01-02/12 | 6-13 dias | tentam add_repo/clone e são negadas; nenhuma roda | fire_trigger bloqueado pela regra auto (só com pedido do Allan): ficha V-ACESSO |
+| Vigia comentários anúncios | ok | 08/12 11:07 F SUCCEEDED | <1 h | - | - |
+| fabrica.yml | verde | 08/12 08:20 F (48048734792) | 3 h | 3 falhas 06-08/12 antes; issues 86-88 obsoletas | - |
+| publicar_blog.yml | rodando | 08/12 11:18 F (48079888479) in_progress; 11:10 F disse 'nada pendente' | - | ALERTA BLOG PARADO: último artigo 19/11 (19 dias); gato-miando aprovado 11:18 F ainda 404 | conferir na ronda 15:19 |
+| FB/IG (Zernio) | PARADO | falhados antigos 8 (mídia 422); publicados mais recentes ~18/11 | ~20 d | ALERTA REDE PARADA: Agendador sem rodar | ficha V-ACESSO |
+| TikTok (Buffer) | PARADO | último enviado 18/11 | 20 d | ALERTA REDE PARADA | idem |
+| AdSense | 1 FALHA | auditoria 08/12 | - | último artigo > 2 dias | publicar_blog em curso |
+Créditos ElevenLabs: não medido. Estoque media: não contado (rodada curta).

@@ -105,3 +105,4 @@
 2026-11-16 11:30 | ronda 11:19 F: tudo verde (14 rotinas ok, fabrica/blog SUCCESS, blog 1/1, TikTok enviou hoje 10:21, FB/IG agendados, AdSense 0 FALHA); issue 51 obsoleta | fechei issue 51 (run 43854860692) | conferir 15:19 F (E34) | mantém
 2026-11-16 15:30 | ronda 15:19 F: tudo verde (rotinas ok, fabrica/blog SUCCESS, blog 1/1, FB/IG/TikTok agendados, AdSense 0 FALHA); 31 issues antigas abertas | fechei issues obsoletas | conferir 19:19 F (E34) | mantém
 2026-11-16 19:30 | ronda 19:19 F: tudo verde; issue 52 SAUDE só repete pendências conhecidas (gato aprovado aguardando slot do dia, 6 reprovados E101) | nenhuma ação necessária | conferir 17/11 07:19 F (E34) | mantém
+2026-12-08 11:30 | ronda 07:19 F: 13 rotinas FAILED ACCESS_DENIED, blog parado 19 d, redes paradas 20 d | fire_trigger bloqueado pela regra auto; ficha V-ACESSO; sem workflow a redisparar (fabrica e blog verdes) | conferir 15:19 F (E34) | altera: pedir ao Allan reconectar acesso das rotinas
