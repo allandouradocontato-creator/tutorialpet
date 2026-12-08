@@ -205,3 +205,12 @@ Contagem: decididas abertas dentro do prazo 6 (E255, E258, E259, E257, E239, E26
 - Fábrica de vídeo: falha de 06/12 foi ElevenLabs 401 (chave sem permissão de TTS); preflight dava falso OK (fabrica_nuvem.py:119). Pendente: nova chave com text_to_speech no segredo TUTORIALPETELEVENLABS e preflight com TTS real.
 - Posts: FB 19:00 e IG 20:00 de hoje agendados no Buffer (reel do gato miando, link do artigo na legenda; primeiro comentário exige plano pago do Buffer). TikTok segue banido (Buffer dá erro).
 - Pendente PC/Chrome: desligar tarefa do publicador antigo do Facebook, posts de 26-27/11 com preço antigo, leituras Ads/Kiwify/TikTok.
+
+## Agenda de 5 dias (08/12/2026, tarde)
+- Chave nova da ElevenLabs (secret TUTORIALPETELEVENLABS) no ar; preflight da voz agora faz uma chamada real de voz (commit db171d9). Fábrica volta a produzir com voz da Duda.
+- Divisão: Agendador (rotina 08:15) agenda o slot da manhã; esta sessão agendou os slots da noite e os dias à frente. Zernio = Facebook/Instagram (link do artigo na legenda, pois o Buffer grátis e o Zernio daqui não aceitam primeiro comentário); Buffer = TikTok (voltou a publicar; limite de 10 na fila).
+- 09/12: manhã banho (Agendador: FB 10:00, TikTok 10:20, IG 11:00); noite ansiedade de separação (FB 19:00, IG 20:00).
+- 10/12: manhã regras de condomínio (FB ~10:00, TikTok 10:45, IG ~11:00); noite caminha ortopédica (FB ~19:00, TikTok 19:50, IG ~20:00).
+- 11/12: manhã gato idoso com artrose (FB ~10:00, TikTok 10:45, IG ~11:00). Faltam noite de 11/12 e 12 e 13/12 (fábrica rodando em cadeia).
+- Lição: antes de agendar, listar Zernio E Buffer: o Agendador já tinha posts de "banho" no mesmo horário dos meus (colados); resolvi movendo os meus para a noite.
+- Comentário de tom da voz ("final animado demais") era de outra conversa e foi desfeito (nada mudou na voz).
