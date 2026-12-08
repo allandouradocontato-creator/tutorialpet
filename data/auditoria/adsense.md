@@ -9,14 +9,14 @@
 | ads.txt com pub-id | PASSA |  |
 | robots.txt nao bloqueia Mediapartners/Google | PASSA |  |
 | sitemap.xml | PASSA |  |
-| volume >= 30 artigos | PASSA | 143 artigos |
+| volume >= 30 artigos | PASSA | 151 artigos |
 | ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-08 (0 dias) |
-| sem buracos > 3 dias nos ultimos 30 dias | FALHA | buracos: [('2026-11-19', '2026-11-25'), ('2026-11-25', '2026-12-08')] |
+| sem buracos > 3 dias nos ultimos 30 dias | FALHA | buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] |
 | artigos >= 900 palavras | PASSA | 0 curtos: [] |
 | estrutura com >= 3 subtitulos | PASSA | [] |
 | meta description em todos | PASSA | [] |
 | autoria/assinatura visivel | PASSA | [] |
-| capa unica por artigo | PASSA | 0 artigos em 0 grupos repetidos |
+| capa unica por artigo | FALHA | 4 artigos em 2 grupos repetidos |
 | sem capa proibida (agressiva) | PASSA | [] |
 | todos com capa | PASSA | [] |
 | artigos de saude citam veterinario | PASSA | [] |
@@ -26,5 +26,6 @@
 | Sobre tem secao de equipe/autor | PASSA |  |
 | privacidade cita Google/AdSense e cookies | PASSA |  |
 
-## Corrigir (1)
-- **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-19', '2026-11-25'), ('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
+## Corrigir (2)
+- **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
+- **capa unica por artigo**: 4 artigos em 2 grupos repetidos -> refazer por tema (config/capas_refazer.txt)
