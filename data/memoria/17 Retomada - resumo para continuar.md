@@ -198,3 +198,10 @@ Contagem: decididas abertas dentro do prazo 4 (E235, E238 parcial, E240, E241) /
 
 ## Decisões — Operação 16/11/2026 21:42 (Fortaleza)
 Contagem: decididas abertas dentro do prazo 6 (E255, E258, E259, E257, E239, E260) / feitas hoje 1 (E256) / canceladas 1 (E252) / atrasadas novas 0 (E242 e E245 seguem atrasadas, recobradas em E261/E250) / só Allan 3 (E232, TikTok banido E234/E237/E243). Blog: 3 artigos em 24 h, Publicar Blog sem falha pendente; Fábrica success; 0 rotina FAILED.
+
+## Retomada 08/12/2026 (Fortaleza)
+- Rotinas: acesso voltou (Vigia de comentários e Vigia de Rotinas SUCCEEDED hoje). Religado por fire_trigger: Agendador (12:15 local). Rotina 1+1 roda 12:17 sozinha.
+- Blog: parado desde 02/12 por 2 causas: (1) sem artigo aprovado esperando; (2) portão de capa reprovava tudo quando Gemini (503/429) e Cloudflare (410) caíam. Corrigido em core/capa.py (E262). Artigo "gato-miando-de-madrugada-o-que-fazer" no ar (200, capa 200, no sitemap).
+- Fábrica de vídeo: falha de 06/12 foi ElevenLabs 401 (chave sem permissão de TTS); preflight dava falso OK (fabrica_nuvem.py:119). Pendente: nova chave com text_to_speech no segredo TUTORIALPETELEVENLABS e preflight com TTS real.
+- Posts: FB 19:00 e IG 20:00 de hoje agendados no Buffer (reel do gato miando, link do artigo na legenda; primeiro comentário exige plano pago do Buffer). TikTok segue banido (Buffer dá erro).
+- Pendente PC/Chrome: desligar tarefa do publicador antigo do Facebook, posts de 26-27/11 com preço antigo, leituras Ads/Kiwify/TikTok.
