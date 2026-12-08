@@ -523,7 +523,8 @@ temas:
   status: pendente
 - termo: o que verificar antes de comprar caminha ortopedica para cachorro grande
   pilar: produtos_compras
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-08'
 - termo: como acostumar dois gatos adultos a comerem no mesmo ambiente
   pilar: comportamento
   status: pendente
@@ -1622,4 +1623,10 @@ temas:
   status: pendente
 - termo: quais espacos da casa podem ser integrados para caes e gatos
   pilar: utilidade_publica
+  status: pendente
+- termo: como acostumar gato senior a usar comedouros elevados
+  pilar: cuidados_diarios
+  status: pendente
+- termo: como planejar a adocao de um segundo pet tendo um caes senior
+  pilar: adocao
   status: pendente
