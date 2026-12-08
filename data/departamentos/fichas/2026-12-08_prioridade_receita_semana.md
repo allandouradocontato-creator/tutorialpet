@@ -1,0 +1,14 @@
+# FICHA — Prioridade de receita da semana (08/12 a 11/12) — revisão da ficha de 13/11
+- Departamento / Diretor / data-hora: Produto e Receita / Diretor de Produto e Receita / 08/12/2026 12:31 (Fortaleza). Retomada: rodadas de 17/11 a 04/12 não rodaram (rotinas em ACCESS_DENIED, ver E263).
+- Objetivo: 1ª venda real do Sozinho em Casa (R$ 27, âncora R$ 97, pagamento único; upsell Adestramento Básico R$ 47 só no obrigado). Meta da janela: >= 1 compra confirmada na Kiwify.
+- Oferta: R$ 27 mantido; preço NÃO muda. Esteira nova congelada. Música do Pet (Kiwify em espera pelo Allan) não concorre com o Sozinho.
+- Caminho de venda (1): orgânico (vídeo FB/IG/TikTok + blog) -> sozinho.tutorialpet.com.br -> checkout Kiwify (Pix primeiro). Sem anúncio pago por ora (campanha Corte Resumo v5 pausada desde 14/11; R$ 0 desde então). Isca GUIA/Semáforo só como entrada orgânica.
+- Métrica única: compras confirmadas na Kiwify (meta 1). Apoio: visitas à landing com UTM.
+- Estado real: 28/10-13/11 ~R$ 330 gastos, ~58+ inícios de checkout, 0 compras no pixel; Kiwify sem leitura desde 28/10 (PC ausente; E232 aberta, vencida); desde 14/11 sem tráfego pago. Funil orgânico enfraquecido: blog parado 19/11-08/12, redes ~18/11-08/12 (E263/E264/E265); legendas de pacotes antigos ainda trazem preço antigo (E265).
+- Pareceres: Auditor de Anúncios (16/11, último): gargalo = oferta/checkout, não anúncio; manter pausado até o Allan confirmar. Sem parecer novo de Fábrica de Produtos, Produtor de e-book, Construtor de app, Criativo de Venda, Editor de Afiliados, Pesquisador de Mercado, Revisão de Renda. Diretor de Audiência: sem ficha após 16/11 (ACCESS_DENIED).
+- Divergências: nenhuma nova. Regra de desvio R$ 27 -> R$ 17 (>= 100 visitas e 0 vendas em 3 dias) NÃO dispara: sem visitas medidas na janela e sem Kiwify lida. Janela = NEUTRO.
+- DECISÃO: (a) R$ 27 mantido; R$ 17 segue PRONTO (proposta E188 em edicoes_propostas.md), só liga com Kiwify confirmando 0 pedidos + ok do Allan; (b) não toco em anúncio, preço, checkout; (c) prioridade da semana = voltar a ter tráfego orgânico com o preço atual nas legendas (E265) e destravar a leitura da Kiwify; (d) E245 (formato do CSV Kiwify) segue pendente: reatribuída em E266.
+- Textos aprovados: nenhum novo.
+- Gatilhos (09-11/12): GANHOU = >= 1 compra Kiwify; NEUTRO = Kiwify sem leitura / sem visitas; PERDEU = Kiwify 0 pedidos com >= 100 visitas em 3 dias -> pedido do ok do R$ 17 ao Allan.
+- Ações: E266 (nuvem, 09/12, fechar E245). Pedido ao Allan (consolidado, sem novidade): CSV de vendas Kiwify ou PC/Chrome ligado; reconectar Windsor à conta 1213984913380523 (E232); confirmar se a pausa do anúncio de 14/11 foi dele; ok prévio ao R$ 17 SE Kiwify confirmar 0 pedidos.
+- Status: aprovada pelo Diretor
