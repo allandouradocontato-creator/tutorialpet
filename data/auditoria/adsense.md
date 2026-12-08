@@ -9,9 +9,9 @@
 | ads.txt com pub-id | PASSA |  |
 | robots.txt nao bloqueia Mediapartners/Google | PASSA |  |
 | sitemap.xml | PASSA |  |
-| volume >= 30 artigos | PASSA | 141 artigos |
-| ultimo artigo <= 2 dias | FALHA | ultimo em 2026-11-19 (19 dias) |
-| sem buracos > 3 dias nos ultimos 30 dias | PASSA | buracos: [] |
+| volume >= 30 artigos | PASSA | 143 artigos |
+| ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-08 (0 dias) |
+| sem buracos > 3 dias nos ultimos 30 dias | FALHA | buracos: [('2026-11-19', '2026-11-25'), ('2026-11-25', '2026-12-08')] |
 | artigos >= 900 palavras | PASSA | 0 curtos: [] |
 | estrutura com >= 3 subtitulos | PASSA | [] |
 | meta description em todos | PASSA | [] |
@@ -27,4 +27,4 @@
 | privacidade cita Google/AdSense e cookies | PASSA |  |
 
 ## Corrigir (1)
-- **ultimo artigo <= 2 dias**: ultimo em 2026-11-19 (19 dias) -> publicar hoje; buraco de ritmo derruba confianca
+- **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-19', '2026-11-25'), ('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
