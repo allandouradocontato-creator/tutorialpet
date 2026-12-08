@@ -480,7 +480,8 @@ temas:
   data: '2026-11-21'
 - termo: como montar um espaco vertical seguro para gatos idosos com artrose
   pilar: cuidados_diarios
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-08'
 - termo: como apresentar um novo filhote de cachorro para gatos adultos experientes
   pilar: primeiros_passos_filhotes
   status: rascunho_pronto
@@ -1629,4 +1630,13 @@ temas:
   status: pendente
 - termo: como planejar a adocao de um segundo pet tendo um caes senior
   pilar: adocao
+  status: pendente
+- termo: como escolher petiscos naturais seguros para caes com estomago sensivel
+  pilar: alimentacao
+  status: pendente
+- termo: como planejar o espaco de descanso para caes e gatos multi pet
+  pilar: produtos_compras
+  status: pendente
+- termo: como reciclar potes e garrafas para criar brinquedos de enriquecimento ambiental
+  pilar: utilidade_publica
   status: pendente
