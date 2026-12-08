@@ -504,7 +504,8 @@ temas:
   data: '2026-12-08'
 - termo: como acostumar gato adulto com coleira e passeio externo
   pilar: comportamento
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-08'
 - termo: rotina de exercicios mentais para caes de raca gigante
   pilar: cuidados_diarios
   status: pendente
@@ -1645,4 +1646,10 @@ temas:
   status: pendente
 - termo: como ajudar caes senior a subirem na cama sem esforco
   pilar: utilidade_publica
+  status: pendente
+- termo: como preparar a alimentacao natural para cães adultos com paladar seletivo
+  pilar: alimentacao
+  status: pendente
+- termo: como planejar a adocao de um pet senior para familia com criancas
+  pilar: adocao
   status: pendente
