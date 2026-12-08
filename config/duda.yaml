@@ -41,7 +41,7 @@ ganchos_exemplo:
 # Coerencia da voz (regra do Allan, 07/10/2026): a textura da Duda e fixa (ver config/voz_elevenlabs.yaml).
 # Registros permitidos variam so pelas TAGS, nunca por estabilidade/estilo:
 registros_de_voz:
-  alegre:   "abre com [warmly] ou [smiling]; SEM [excited] (08/12/2026, Allan: o final saia animado e alto demais); fecha calmo e caloroso; frases curtas"
+  alegre:   "abre com [warmly] ou [smiling]; no maximo UM [excited] por video, perto do fim; frases curtas"
   neutro:   "[warmly] no inicio e [smiling] no meio; sem [excited]"
   serio:    "[thoughtful] ou [softly] para assuntos de saude/seguranca; [short pause] antes da orientacao; fecha com [warmly]"
 proibido_na_voz: "[laughs], risadas, varios [excited] seguidos, gritar, tom triste/dramatico; a Duda e jovem, simpatica e natural"
