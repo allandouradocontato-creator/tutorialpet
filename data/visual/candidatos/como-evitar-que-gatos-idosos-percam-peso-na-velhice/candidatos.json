@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 33727400,
+    "url_download": "https://images.pexels.com/photos/33727400/pexels-photo-33727400.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-of-cat-with-blue-eyes-and-shadow-33727400/",
+    "fotografo": "Vitinsk .",
+    "fotografo_url": "https://www.pexels.com/@vitinsk-2155416835",
+    "largura": 5184,
+    "altura": 3456,
+    "query": "senior cat closeup",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-evitar-que-gatos-idosos-percam-peso-na-velhice/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 29514227,
+    "url_download": "https://images.pexels.com/photos/29514227/pexels-photo-29514227.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-portrait-of-a-calico-cat-outdoors-29514227/",
+    "fotografo": "Landiva  Weber",
+    "fotografo_url": "https://www.pexels.com/@diva",
+    "largura": 5472,
+    "altura": 3648,
+    "query": "senior cat closeup",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-evitar-que-gatos-idosos-percam-peso-na-velhice/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 7966794,
+    "url_download": "https://images.pexels.com/photos/7966794/pexels-photo-7966794.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/orange-and-white-cat-in-close-up-photography-7966794/",
+    "fotografo": "Sena D.",
+    "fotografo_url": "https://www.pexels.com/@senadayanikli",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "senior cat closeup",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-evitar-que-gatos-idosos-percam-peso-na-velhice/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 4491602,
+    "url_download": "https://images.pexels.com/photos/4491602/pexels-photo-4491602.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-cat-s-nose-in-close-up-photography-4491602/",
+    "fotografo": "Aleksandr Nadyojin",
+    "fotografo_url": "https://www.pexels.com/@aleksandr-nadyojin-2954845",
+    "largura": 5719,
+    "altura": 3812,
+    "query": "senior cat closeup",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-evitar-que-gatos-idosos-percam-peso-na-velhice/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 19545763,
+    "url_download": "https://images.pexels.com/photos/19545763/pexels-photo-19545763.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-of-a-cat-19545763/",
+    "fotografo": "Francesco Ungaro",
+    "fotografo_url": "https://www.pexels.com/@francesco-ungaro",
+    "largura": 6240,
+    "altura": 4160,
+    "query": "senior cat closeup",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-evitar-que-gatos-idosos-percam-peso-na-velhice/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 4178730,
+    "url_download": "https://images.pexels.com/photos/4178730/pexels-photo-4178730.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/fluffy-cat-lying-on-concrete-floor-4178730/",
+    "fotografo": "Tom Fisk",
+    "fotografo_url": "https://www.pexels.com/@tomfisk",
+    "largura": 5472,
+    "altura": 3648,
+    "query": "old cat resting alone",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-evitar-que-gatos-idosos-percam-peso-na-velhice/5.jpg"
+  }
+]

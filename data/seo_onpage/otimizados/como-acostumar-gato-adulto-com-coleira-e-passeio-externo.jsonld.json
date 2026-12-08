@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como acostumar gato adulto com coleira e passeio externo: guia prático",
+    "description": "Como acostumar gato adulto com coleira e passeio externo: guia prático. Já parou para pensar se o seu felino tem vontade de dar uma voltinha na rua,...",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-acostumar-gato-adulto-com-coleira-e-passeio-externo",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-acostumar-gato-adulto-com-coleira-e-passeio-externo"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-acostumar-gato-adulto-com-coleira-e-passeio-externo.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Meu gato deitou no chão e parou de andar assim que coloquei o peitoral. O que fazer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Isso é super normal e acontece porque o peso do tecido simula a pegada de um predador na natureza. Distraia o felino com um brinquedo de varinha ou um petisco bem cheiroso para que ele volte a focar no movimento e esqueça o acessório.  * **Com quanto tempo de treino posso levar meu gato para a praça ou calçada?** Não existe um prazo exato, pois varia de acordo com a personalidade de cada animal. Alguns pets estão prontos em duas semanas, enquanto outros exigem meses de treinos diários dentro de casa. O termômetro é a confiança que ele demonstra ao caminhar.  * **Existe risco de pulgas, carrapatos e doenças durante o passeio?** Sim, por isso a prevenção é inegociável. Antes de colocar o pé na rua, converse com o médico-veterinário para atualizar os vermífugos, os antipulgas e as vacinas obrigatórias do seu companheiro.  * **E se o gato se assustar com um barulho forte na rua e tentar fugir?** Segure a guia com firmeza, mas sem dar trancos violentos que possam machucar o pescoço ou o tórax. Acolha o animal no seu colo imediatamente, volte para um ambiente seguro dentro de casa e deixe-o se recuperar do susto no próprio ritmo."
+        }
+      }
+    ]
+  }
+}

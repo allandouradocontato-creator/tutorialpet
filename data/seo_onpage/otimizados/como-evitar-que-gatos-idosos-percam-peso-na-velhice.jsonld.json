@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como evitar que gatos idosos percam peso na velhice: guia prático",
+    "description": "Descubra como evitar que gatos idosos percam peso na velhice com um guia prático, dicas de cardápio e cuidados essenciais no dia a dia.",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-evitar-que-gatos-idosos-percam-peso-na-velhice",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-evitar-que-gatos-idosos-percam-peso-na-velhice"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-evitar-que-gatos-idosos-percam-peso-na-velhice.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Todo gato idoso vai ficar magrinho na velhice?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não necessariamente. Embora seja comum perder massa muscular, a magreza excessiva não deve ser tratada como algo natural da idade sem investigação.  * **Posso dar comida caseira para engordar meu gato idoso?** Apenas com orientação veterinária rigorosa. A comidinha caseira precisa ser balanceada para não sobrecarregar os rins, que já costumam estar sensíveis nessa fase.  * **Com que frequência devo pesar meu gato idoso?** O ideal é fazer uma pesagem em casa ou na clínica a cada mês para notar qualquer variação antes que ela se torne visível a olho nu.  * **O que fazer se o gato recusar completamente a ração?** Procure um médico-veterinário imediatamente. A recusa total de alimentos por mais de 24 horas pode causar problemas graves no fígado dos felinos."
+        }
+      }
+    ]
+  }
+}

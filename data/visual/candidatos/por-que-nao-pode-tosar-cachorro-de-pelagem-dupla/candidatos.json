@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 20210444,
+    "url_download": "https://images.pexels.com/photos/20210444/pexels-photo-20210444.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/fluffy-australian-shepherd-20210444/",
+    "fotografo": "Karlee Heck",
+    "fotografo_url": "https://www.pexels.com/@karlee-heck-767022502",
+    "largura": 4201,
+    "altura": 3000,
+    "query": "dog with double coat close up",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 16170493,
+    "url_download": "https://images.pexels.com/photos/16170493/pexels-photo-16170493.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-of-dogs-16170493/",
+    "fotografo": "JacLou- DL",
+    "fotografo_url": "https://www.pexels.com/@jaclou-dl",
+    "largura": 5549,
+    "altura": 3704,
+    "query": "dog with double coat close up",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 14224069,
+    "url_download": "https://images.pexels.com/photos/14224069/pexels-photo-14224069.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-shot-of-an-eurasier-dog-14224069/",
+    "fotografo": "JacLou- DL",
+    "fotografo_url": "https://www.pexels.com/@jaclou-dl",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "dog with double coat close up",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 29192690,
+    "url_download": "https://images.pexels.com/photos/29192690/pexels-photo-29192690.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-of-a-siberian-husky-outdoors-29192690/",
+    "fotografo": "Sergei Starostin",
+    "fotografo_url": "https://www.pexels.com/@sejio402",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "dog with double coat close up",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 31365299,
+    "url_download": "https://images.pexels.com/photos/31365299/pexels-photo-31365299.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/majestic-black-finnish-lapphund-outdoor-portrait-31365299/",
+    "fotografo": "JacLou- DL",
+    "fotografo_url": "https://www.pexels.com/@jaclou-dl",
+    "largura": 4190,
+    "altura": 2797,
+    "query": "dog with double coat close up",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 16622927,
+    "url_download": "https://images.pexels.com/photos/16622927/pexels-photo-16622927.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/puppy-on-blue-background-16622927/",
+    "fotografo": "Miguel González",
+    "fotografo_url": "https://www.pexels.com/@mikegles",
+    "largura": 7008,
+    "altura": 4672,
+    "query": "fluffy dog no people isolated",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla/5.jpg"
+  }
+]

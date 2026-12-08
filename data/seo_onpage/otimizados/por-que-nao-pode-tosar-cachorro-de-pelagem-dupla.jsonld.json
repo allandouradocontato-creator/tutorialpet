@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Por que nao pode tosar cachorro de pelagem dupla: guia prático",
+    "description": "Por que nao pode tosar cachorro de pelagem dupla: guia prático. A pelagem dupla em cachorros funciona como um sistema inteligente de climatização e...",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla"
+    },
+    "image": "https://tutorialpet.com.br/imagens/por-que-nao-pode-tosar-cachorro-de-pelagem-dupla.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Pode tosar cachorro de pelagem dupla no calor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. A pelagem dupla funciona como isolante térmico contra o calor e o frio; ao retirá-la, o animal perde essa proteção e fica exposto a queimaduras solares e superaquecimento.  * **O pelo volta a crescer normalmente depois da tosa?** Nem sempre. Em muitos casos, o subpelo e o pelo de cobertura crescem em velocidades diferentes, gerando um aspecto áspero, opaco ou causando a alopecia pós-tosa definitiva.  * **Qual é a alternativa correta para refrescar o pet no verão?** Em vez de tosar, faça escovações diárias para remover o subpelo morto, ofereça água fresca constantemente e evite passeios nos horários de pico de sol.  * **A tosa higiênica é permitida nesses cachorros?** Sim, a tosa higiênica na região da barriga, coxas e patas pode ser feita para manter a limpeza, desde que se evite raspar o corpo inteiro com máquina."
+        }
+      }
+    ]
+  }
+}

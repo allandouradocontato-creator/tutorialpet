@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como acostumar filhote de cachorro a usar coleira peitoral: guia prático",
+    "description": "Como acostumar filhote de cachorro a usar coleira peitoral: guia prático. Se você tentou colocar um apetrecho de pano no seu cachorrinho e ele virou...",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O filhote pode ficar com o peitoral o dia todo em casa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. O uso deve ser restrito ao momento do treino ou do passeio. Manter o acessório direto pode embaraçar o pelo, causar assaduras e desconforto.  - **O que fazer se o filhote morde a tira do peitoral na hora de colocar?** Troque a atenção dele para um brinquedo de morder ou um petisco alto valor logo antes de fechar o engate, redirecionando o ímpeto de mastigação.  - **Existe idade mínima para começar a usar?** Sim, assim que ele chegar na sua casa (por volta de dois meses) já pode começar a ambientação visual e o treino leve dentro de casa, sem puxões.  - **Meu filhote paralisa e não anda com o peitoral. O que está errado?** Excesso de pressão ou velocidade no processo. Volte um passo, use petiscos mais atraentes e faça sessões curtas de apenas um minuto por dia."
+        }
+      }
+    ]
+  }
+}
