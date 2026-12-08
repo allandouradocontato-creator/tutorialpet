@@ -472,7 +472,8 @@ temas:
   data: '2026-11-18'
 - termo: como lidar com a ansiedade de separacao em caes adultos recem adotados
   pilar: comportamento
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-08'
 - termo: como escolher comedouro interativo lento para gatos com ansiedade
   pilar: produtos_compras
   status: rascunho_pronto
@@ -1614,5 +1615,11 @@ temas:
   pilar: alimentacao
   status: pendente
 - termo: quais documentos sao necessarios para viajar de onibus com cachorro
+  pilar: utilidade_publica
+  status: pendente
+- termo: como evitar que gatos idosos rejeitem a nova racao senior
+  pilar: alimentacao
+  status: pendente
+- termo: quais espacos da casa podem ser integrados para caes e gatos
   pilar: utilidade_publica
   status: pendente

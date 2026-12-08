@@ -1,0 +1,46 @@
+{
+  "titulo_video": "Como Ajudar Cão Adulto com Ansiedade de Separação",
+  "gancho_3s": "Seu cachorro chora ou destrói coisas quando você sai?",
+  "cenas": [
+    {
+      "narracao": "Cachorros recém-adotados podem sofrer com choro, xixi fora do lugar e destruição ao ficarem sozinhos.",
+      "visual_busca_banco_livre": "sad dog alone indoors",
+      "texto_na_tela": "Sinais de desespero"
+    },
+    {
+      "narracao": "Evite fazer festa ao sair ou chegar. Saia e entre com total naturalidade sem reforçar o drama.",
+      "visual_busca_banco_livre": "dog sitting near front door",
+      "texto_na_tela": "Saia sem drama"
+    },
+    {
+      "narracao": "Pratique a dessensibilização saindo por apenas dez segundos e voltando antes do choro começar.",
+      "visual_busca_banco_livre": "dog waiting looking at door",
+      "texto_na_tela": "Micropassos de saída"
+    },
+    {
+      "narracao": "Aumente o tempo gradualmente para trinta segundos, um minuto e dois minutos.",
+      "visual_busca_banco_livre": "curious dog looking up",
+      "texto_na_tela": "Aumente aos poucos"
+    },
+    {
+      "narracao": "Use enriquecimento ambiental com brinquedos recheados e deixe uma roupa com seu cheiro na caminha.",
+      "visual_busca_banco_livre": "dog chewing interactive toy",
+      "texto_na_tela": "Ocupe a mente do pet"
+    },
+    {
+      "narracao": "Em casos severos de pânico extremo, procure orientação profissional e consulte um médico veterinário.",
+      "visual_busca_banco_livre": "dog resting calm on floor",
+      "texto_na_tela": "Consulte o veterinário"
+    }
+  ],
+  "chamada_final": "Leia o artigo completo no blog para ver o passo a passo detalhado!",
+  "hashtags": [
+    "#cachorro",
+    "#adocaopet",
+    "#ansiedadedeseparacao",
+    "#dicaspet",
+    "#comportamentocanino"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu cachorro chora ou destrói coisas quando você sai?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-lidar-com-a-ansiedade-de-separacao-em-caes-adultos-recem-adotados\n\n#cachorro #adocaopet #ansiedadedeseparacao #dicaspet #comportamentocanino",
+  "slug": "como-lidar-com-a-ansiedade-de-separacao-em-caes-adultos-recem-adotados"
+}
