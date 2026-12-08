@@ -515,7 +515,8 @@ temas:
   data: '2026-12-02'
 - termo: o que fazer quando o cachorro come muito rapido
   pilar: primeiros_passos_filhotes
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-08'
 - termo: como organizar a rotina de exercicios para caes idosos com artrite
   pilar: cuidados_diarios
   status: pendente
