@@ -122,7 +122,7 @@ def main() -> int:
             "Não invente fatos, números, estudos nem alegue ser veterinária.\n"
             f"CTA (chamada para ação, obrigatória, sempre no fim): use ESTA, com as suas palavras mas o mesmo pedido: \"{cta}\"; depois a assinatura \"{d['assinatura']}\". Dita com sorriso, [smiling] ou [warmly].\n"
             f"TAGS de emoção (ElevenLabs): só entre {d['tags_elevenlabs_permitidas']}. Registro: {registro}. "
-            "No máximo UM [excited] no vídeo inteiro, e NUNCA no gancho (só perto do fim); o gancho NÃO promete resultado, prazo nem cura de saúde; sem risadas; sem tom triste ou dramático. Use as tags com economia (1 por trecho).\n"
+            "NÃO use [excited] em nenhum trecho (08/12/2026: o fim saía animado e alto demais); o fecho é calmo, caloroso e em tom baixo, só com [warmly] ou [smiling]; o gancho NÃO promete resultado, prazo nem cura de saúde; sem risadas; sem tom triste ou dramático. Use as tags com economia (1 por trecho).\n"
             + (f"A versão anterior foi recusada: {falha}. Corrija.\n" if falha else "")
             + f"\nROTEIRO:\n{json.dumps(base, ensure_ascii=False)}\n\n"
             'TEXTO DE DOR NA TELA (frame 0): "texto_dor", a dor do tutor em NO MÁXIMO 6 palavras, como pergunta direta sobre o pet do tema (ex.: "Seu gato destrói o sofá?"). Nunca comece com "Você sabia", "Sabia que", "Esse erro", "Aquele momento" nem "Para de".\n'
