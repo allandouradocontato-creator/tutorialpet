@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Por que o cachorro come grama: guia prático",
+    "description": "Descubra por que o cachorro come grama, desmonte mitos populares e saiba quando procurar o veterinário com este guia prático.",
+    "datePublished": "2026-11-20",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/por-que-o-cachorro-come-grama",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/por-que-o-cachorro-come-grama"
+    },
+    "image": "https://tutorialpet.com.br/imagens/por-que-o-cachorro-come-grama.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O cachorro come grama porque está doente?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Isso é mito na maioria das vezes. Apenas uma minoria dos pets vomita depois de comer verde, e o ato costuma estar associado a tédio ou preferência por texturas.  - **Falta de fibra na ração faz o cachorro comer grama?**   Isso é mito se o pet já consome um alimento comercial de qualidade nutricional adequada.   - **A grama faz mal para o estômago do cachorro?**   A grama em si não faz mal, mas o grande perigo está nos agrotóxicos, fertilizantes e parasitas presentes em gramados públicos ou quintais tratados quimicamente.  - **Quando devo me preocupar com o cachorro comendo grama?**   Procure o médico-veterinário se o comportamento for compulsivo, vier acompanhado de diarreia, vômitos frequentes, perda de apetite ou se você suspeitar de ingestão de plantas tóxicas."
+        }
+      }
+    ]
+  }
+}
