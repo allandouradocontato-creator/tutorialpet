@@ -118,6 +118,21 @@ def preflight_voz(rot: dict) -> list[str]:
                 problemas.append(f"voz da Duda ({voz_id}) não acessível nesta conta (HTTP {e.code})")
         except Exception as e:  # noqa: BLE001
             print(f"aviso: preflight não conseguiu conferir a voz ({type(e).__name__}); seguindo", flush=True)
+    # 08/12/2026 (E262): a chave podia passar nos GET acima e ainda assim recusar o text-to-speech (401 em todas as cenas,
+    # video descartado depois de gastar a rodada). Teste real e minimo: 1 palavra (~3 creditos).
+    if not problemas and voz_id:
+        try:
+            req = urllib.request.Request(
+                f"https://api.elevenlabs.io/v1/text-to-speech/{voz_id}?output_format=mp3_22050_32",
+                data=json.dumps({"text": "Oi.", "model_id": str(cfg.get("model_id") or cfg.get("modelo") or "eleven_multilingual_v2")}).encode(),
+                headers={"xi-api-key": chave, "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                r.read(64)
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                problemas.append(f"ElevenLabs recusou o TEXT-TO-SPEECH (HTTP {e.code}): a chave nao tem permissao de voz ou foi desativada")
+        except Exception as e:  # noqa: BLE001
+            print(f"aviso: teste real de TTS nao concluido ({type(e).__name__}); seguindo", flush=True)
     return problemas
 
 
