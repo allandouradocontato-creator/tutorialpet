@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como montar um espaco vertical seguro para gatos idosos com artrose: guia prático",
+    "description": "Como montar um espaco vertical seguro para gatos idosos com artrose: guia prático. Gatos continuam com o instinto de buscar lugares altos durante a...",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qual a inclinação ideal de uma rampa para gato com artrose?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A inclinação recomendada costuma ficar entre 20 e 30 graus no máximo. Ângulos superiores a isso exigem força excessiva na subida e sobrecarregam as articulações dianteiras na descida."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Arranhadores verticais de poste ainda devem ser usados por gatos idosos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, mas com adaptações. Prefira modelos horizontais de chão ou postes baixos e grossos onde o felino consiga esticar o corpo e apoiar as patas sem precisar ficar totalmente ereto sobre as articulações traseiras."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como fazer o gato sênior aceitar o novo caminho e parar de pular do jeito antigo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bloqueie temporariamente as rotas de salto direto com almofadas grandes e coloque petiscos ou sachê ao longo da nova rampa ou escada. Nunca force nem empurre o pet sobre as plataformas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como saber se a altura do circuito está machucando o pet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Se o animal hesitar mais de 10 segundos antes de avançar, miar na descida, sacudir as patas após o apoio ou passar a evitar o local elevado, a rota ainda exige esforço articular excessivo e precisa ser suavizada. Consulte o médico-veterinário para ajustar o manejo de dor."
+        }
+      }
+    ]
+  }
+}

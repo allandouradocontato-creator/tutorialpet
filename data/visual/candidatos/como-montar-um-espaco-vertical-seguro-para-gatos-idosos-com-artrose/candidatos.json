@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 4178730,
+    "url_download": "https://images.pexels.com/photos/4178730/pexels-photo-4178730.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/fluffy-cat-lying-on-concrete-floor-4178730/",
+    "fotografo": "Tom Fisk",
+    "fotografo_url": "https://www.pexels.com/@tomfisk",
+    "largura": 5472,
+    "altura": 3648,
+    "query": "senior cat resting alone",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 41083680,
+    "url_download": "https://images.pexels.com/photos/41083680/pexels-photo-41083680.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/tabby-cat-sitting-outdoors-in-natural-setting-41083680/",
+    "fotografo": "Bejan  Adrian",
+    "fotografo_url": "https://www.pexels.com/@on3sign",
+    "largura": 4847,
+    "altura": 3231,
+    "query": "senior cat resting alone",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 5836032,
+    "url_download": "https://images.pexels.com/photos/5836032/pexels-photo-5836032.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/gray-tabby-cat-sleeping-on-concrete-floor-5836032/",
+    "fotografo": "ROMAN ODINTSOV",
+    "fotografo_url": "https://www.pexels.com/@roman-odintsov",
+    "largura": 5616,
+    "altura": 3744,
+    "query": "senior cat resting alone",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 39874112,
+    "url_download": "https://images.pexels.com/photos/39874112/pexels-photo-39874112.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/relaxed-cat-on-urban-stone-steps-39874112/",
+    "fotografo": "Engin Akyurt",
+    "fotografo_url": "https://www.pexels.com/@enginakyurt",
+    "largura": 8053,
+    "altura": 6040,
+    "query": "senior cat resting alone",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 31412028,
+    "url_download": "https://images.pexels.com/photos/31412028/pexels-photo-31412028.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/relaxed-ginger-cat-resting-on-rooftop-31412028/",
+    "fotografo": "Olga Prokofjeva",
+    "fotografo_url": "https://www.pexels.com/@olga-prokofjeva-2150816757",
+    "largura": 3600,
+    "altura": 2700,
+    "query": "senior cat resting alone",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 10790434,
+    "url_download": "https://images.pexels.com/photos/10790434/pexels-photo-10790434.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/photo-of-a-cat-10790434/",
+    "fotografo": "Alberta Studios",
+    "fotografo_url": "https://www.pexels.com/@iamabdullahsheik",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "old cat indoor portrait",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-montar-um-espaco-vertical-seguro-para-gatos-idosos-com-artrose/5.jpg"
+  }
+]
