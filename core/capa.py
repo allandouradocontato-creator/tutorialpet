@@ -98,6 +98,12 @@ def escolher(slug: str) -> tuple[int | None, str]:
                 res = _clip([f.read_bytes() for f in livres], [mapa.get(int(f.stem)) or slug.replace("-", " ") for f in livres])
             except Exception as e3:  # noqa: BLE001
                 return None, f"visao indisponivel: {str(e3)[:80]}"
+    # 08/12/2026 (E262): se TODOS os avaliadores cairam (Gemini 503/429 + Cloudflare 410), o motivo vem "indisponivel"/"sem descricao":
+    # isso e falha de infraestrutura, nao reprovacao da foto. Sinaliza "visao indisponivel" para o publicador seguir com a
+    # foto escolhida pelo Publicador (que ja a viu) em vez de travar o blog inteiro.
+    _mot = [str(r.get("motivo", "")).lower() for r in (res or []) if isinstance(r, dict)]
+    if _mot and all(("indisponivel" in m or "sem descricao" in m) for m in _mot):
+        return None, "visao indisponivel: todos os avaliadores de capa fora do ar (" + _mot[0][:60] + ")"
     bons = [(f, r) for f, r in zip(livres, res) if isinstance(r, dict) and r.get("mostra_o_tema") and r.get("bonita_agradavel") and not r.get("agressiva_ou_triste")]
     # regra do Juiz (22/10): pontuar TODAS as candidatas e escolher a de maior nota, nunca a primeira por padrao
     bons.sort(key=lambda fr: -float(fr[1].get("nota", 5) or 5))
