@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como lidar com a ansiedade de separacao em caes adultos recem adotados: guia prático",
+    "description": "Como lidar com a ansiedade de separacao em caes adultos recem adotados: guia prático. Se você acabou de trazer um cachorro adulto para casa e percebeu...",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-lidar-com-a-ansiedade-de-separacao-em-caes-adultos-recem-adotados",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-lidar-com-a-ansiedade-de-separacao-em-caes-adultos-recem-adotados"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-lidar-com-a-ansiedade-de-separacao-em-caes-adultos-recem-adotados.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quanto tempo leva para o cachorro superar a ansiedade de separação?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Costuma variar de poucas semanas a alguns meses, dependendo do histórico do animal e da consistência dos treinos diários.  * **Devo dar bronca se encontrar xixi ou estrago ao voltar para casa?**   Nunca. O cachorro não associa a bronca ao que fez minutos atrás; ele só entende que você ficou bravo ao voltar, o que aumenta a ansiedade dele em relação à sua chegada.  * **Castigar ou isolar o pet em um quarto resolve o problema?**   Pelo contrário. O isolamento em espaços restritos costuma intensificar o pânico e gerar machucados nas patas ou focinho devido às tentativas de fuga.  * **Preciso procurar um médico-veterinário ou especialista?**   Sim. Em casos severos com autoescoriação ou pânico extremo, procure orientação profissional e consulte o médico-veterinário para avaliar suporte comportamental adequado."
+        }
+      }
+    ]
+  }
+}
