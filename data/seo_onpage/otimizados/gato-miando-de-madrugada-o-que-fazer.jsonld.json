@@ -1,0 +1,20 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Gato miando de madrugada o que fazer: guia prático",
+    "description": "Gato miando de madrugada o que fazer: guia prático. O gato miando de madrugada pode ser um problema frustrante para muitos tutores. Embora seja natural...",
+    "datePublished": "2026-11-25",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/gato-miando-de-madrugada-o-que-fazer",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/gato-miando-de-madrugada-o-que-fazer"
+    },
+    "image": "https://tutorialpet.com.br/imagens/gato-miando-de-madrugada-o-que-fazer.jpg"
+  }
+}
