@@ -66,3 +66,11 @@
 16/11/2026 | FB/IG | sinais de envelhecimento gato (Agendador, 56 s) | "Seu gato idoso mudou e você não sabe se é normal?" | FB 245 (6,2 s) / IG 111 (7,3 s, skip 66%) | FB 200-999: ok; IG <200: não repetir; gato em FB segue ~210-400, IG ~110
 16/11/2026 | FB/IG | regra 3-3-3 pet adotado (extra, cachorro, 44 s) | "Seu cachorro adotado não para de chorar?" | agendado FB 14:00 / IG 15:00 | leitura 17/11
 16/11/2026 | TikTok | todos | conta banida | sem leitura nova | E243/E247 abertas
+
+08/12/2026 | (lacuna) | 17/11-07/12: rotinas em ACCESS_DENIED (V-ACESSO), sem Operador nem leitura; só 7 posts FB nesse período (imagens de artigo + 2 Reels) | — | n/a | leitura retroativa abaixo
+17/11/2026 | TikTok | cachorro idoso cansa rápido | "Seu cachorro idoso cansa muito rápido em casa?" | 470 (25 curtidas, 2 compart.) | 200-999; melhor TikTok do período; TikTok voltou a publicar (16-18/11), n=3, direção
+16/11/2026 | TikTok | tutor ajuda cachorro (react/série) | "Se você é tutor e quer ajudar seu cachorro..." | 340 (16 curtidas) | 200-999
+18/11/2026 | TikTok | coceira após banho | "Seu cachorro se coça muito depois do banho?" | 218 (6 curtidas) | 200-999
+16-18/11/2026 | FB | cachorro medroso / adotado chorando / pet idoso adoção / coceira banho | ganchos de dor do tutor | FB 213 / 220 / 214 / 210 (retenção FB 3,6 s) | 200-999 estável ~210-220; nenhum ≥1.000
+16-18/11/2026 | IG | mesmos 4 vídeos (14:04, 18:08, 14:01, 14:06 Fortaleza... horários fora da grade) | mesmos | IG 11 / 24 / 13 / 23 | <200 todos: IG só entrega a seguidor (9); não repetir esforço de volume no IG sem distribuição nova
+26-27/11/2026 | FB | Reel "quanto tempo cachorro pode ficar sozinho" (2 postagens) | "Seu cachorro aguenta quantas horas sozinho?" | 1 view cada | <200: não repetir; reaproveitar o mesmo vídeo 2 dias seguidos queimou o alcance; legenda com link de venda Kiwify (ver painel)

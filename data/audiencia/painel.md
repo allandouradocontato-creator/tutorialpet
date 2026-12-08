@@ -157,3 +157,15 @@ Meta: IG 9/500 = 1,8%; FB 14.
 Views 24 h (Zernio, sync 16/11): gato idoso sinais FB 245 (6,2 s) / IG 111 (7,3 s, skip 66%) | adotar gato adulto FB 406 (5,8 s, 16 curtidas, 26 replays; maior do mês no FB) / IG 118 (7,3 s, skip 58%).
 Hoje (Zernio, URL 200): FB 10:00 + IG 11:00 cachorro medroso (Agendador) | EXTRA FB 14:00 (6afade98315c98ee2d87b70b) e IG 15:00 (6afade9a51bb39241c42b3a5) regra 3-3-3 do pet adotado (cachorro, 44 s). FB 19:00/IG 20:00 vazios: sem estoque aprovado de gato (E258). Total: FB 2 de 3, IG 2 de 3; TikTok 0.
 Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados.
+
+## Rodada 08/12 07:41 (Operador de Audiência, nuvem; 1ª rodada desde 16/11: rotinas em ACCESS_DENIED até hoje)
+ALERTA TOPO: (1) lacuna de 22 dias sem Operador/Agendador (V-ACESSO); só 7 posts no FB entre 24/11 e 07/12, a maioria imagem de artigo. (2) TikTok: último post Buffer enviado 18/11 (340/470/218 views em 16-18/11); sem agendamento desde então; Buffer não entrega seguidores (SEM DADO, E184); conferir banimento E243 na sessão PC. (3) Posts de 26-27/11 no FB têm preço antigo (R$ 9,90 Kiwify) e os pacotes da branch media trazem legenda com "R$ 97 por R$ 27": não reutilizar a legenda do pacote, escrever nova. (4) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados.
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 17 | 0 hoje (+1 em 07/12; 14 → 17 desde 16/11) |
+| Instagram | 9 (141 posts) | 0 (parado em 9 desde 16/11) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 9/500 = 1,8%; FB 17; TikTok sem leitura.
+Views 24 h+: FB 16-18/11 ~210-220 por Reel; IG 11-24; Reels FB 26-27/11 = 1 view. Nenhum ≥1.000.
+Hoje já na fila (Buffer, Fortaleza): FB 19:00 e IG 20:00 Reel "gato mia de madrugada" (Retomada). Faltam 10:00/11:00 (passados) e 14:00/15:00.
+Extras do Operador 08/12 (confirmados na fila): cachorro come grama (pacote media, 36 s, URL 200, quadros conferidos, legenda nova sem preço): FB 14:00 (Zernio 6b18218830adfa59b81c6f17) | IG 15:00 (6b18218999be95f457dfdc3c) | TikTok 14:20 (Buffer 6b18218a6dfcee8b4c84c28f). Total hoje: FB 2 (14:00, 19:00), IG 2 (15:00, 20:00), TikTok 2 (14:20, 20:20); falta 1 por rede (sem estoque aprovado conferível; ver execucao.md).
