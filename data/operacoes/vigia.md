@@ -1,10 +1,10 @@
-Dados até 2026-12-08 19:25 (Fortaleza) | CORRIGI: 0 | PRECISO DO ALLAN: 1 | Número do dia: rotinas falhando = 7 (meta 0)
+Dados até 2026-12-09 07:50 (Fortaleza) | CORRIGI: 0 (1 em andamento) | PRECISO DO ALLAN: 1 | Número do dia: rotinas falhando = 5 (meta 0)
 | rotina | estado | último run | idade | problema | correção |
 |---|---|---|---|---|---|
-| Agendador, 1+1, Operador Audiência, Dir. Operação, Dir. Produto, Vigia comentários, Vigia | ok | 08/12 SUCCEEDED | <5 h | - | - |
-| Dir. Conteúdo (30/11), Dir. Audiência (01/12), Medidor (02/12), Segurança (25/11), Estrategista (30/11), Auditor Anúncios (01/12), Vigia Tarefas FB (01/12) | FALHA | FAILED ACCESS_DENIED | 6-13 dias | sem disparo desde a falha (Dir. Conteúdo e Audiência nem rodaram nos dias agendados seguintes) | fire_trigger bloqueado pela regra auto (só com pedido do Allan); ficha V-DISPARO aberta |
-| fabrica.yml | verde | 08/12 18:43 F (48168321536) | <1 h | issues antigas 60-89 (históricas) | - |
-| publicar_blog.yml | verde | 08/12 18:43 F (48168374412) | <1 h | 3 cancelados por push seguido (normal) | - |
-| Blog | ok | 5 publicações hoje, último 19:04 F; por-que-o-cachorro-come-grama 200 | <1 h | AdSense 2 FALHA: buraco 25/11-08/12 (histórico), capas repetidas (4 artigos) | ritmo 1/dia vigente; capas: ver ação |
-| FB/IG (Zernio) | ok | publicado hoje (grama); 3 agendados à frente | <24 h | - | - |
-| TikTok (Buffer) | ok | 4 agendados até 11/12 | - | fila cheia | - |
+| Medidor, Vigia FB, Dir. Operação, Dir. Produto, Agendador, 1+1, Op. Audiência, Vigia comentários | ok | 08-09/12 SUCCEEDED | <20 h | - | - |
+| Dir. Conteúdo (30/11), Dir. Audiência (01/12), Auditor Anúncios (01/12), Segurança (25/11), Estrategista (30/11) | FALHA | FAILED ACCESS_DENIED | 8-14 dias | sem disparo; fire_trigger bloqueado pela regra auto (V-DISPARO) | Allan: 'dispare agora' nessas 5 |
+| fabrica.yml | verde | 08/12 18:43 F | 13 h | - | - |
+| publicar_blog.yml | FALHOU 09/12 23:06 F (48210375802) | push | 8 h | blog_imagens_nuvem: Gemini HTTP 429 (cota); slug o-que-fazer-quando-o-cachorro-come-muito-rapido saiu de blog_aprovados e NÃO foi ao ar (404); issue #90 | dispatch REST com slug+indice 0 (run 48280513119, em andamento às 07:50 F) |
+| Blog | ALERTA | 0 artigos hoje | - | piso 1/dia; aguarda run acima | conferir E34 na ronda 11:19 (curl 200) |
+| FB/IG (Zernio) | ok | publicado 08/12 | <24 h | 8 posts em falha, todos de 06-08/12 (mídia 422/URL), sem novo | Agendador refaz |
+| TikTok (Buffer) | fila ok | 9 agendados até 13/12 | - | conta TikTok banida (E232, só Allan) | - |
