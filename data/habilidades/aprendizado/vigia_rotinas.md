@@ -110,3 +110,4 @@
 2026-12-08 19:30 | ronda 19:19 F: 7 rotinas ACCESS_DENIED seguem sem disparo; blog/fabrica/redes ok; AdSense 2 FALHA históricas | fire_trigger não feito (regra auto); V-DISPARO segue aberta | conferir 09/12 07:19 F (E34: last_run das 7) | mantém
 2026-12-09 07:50 | ronda 07:19 F: blog 0 hoje (publicar_blog 02:06 falhou por Gemini 429), 5 rotinas ACCESS_DENIED | dispatch publicar_blog slug+indice (run 48280513119); fire_trigger não feito (regra auto) | conferir 11:19 F (E34: curl 200) | mantém
 2026-12-09 11:25 | ronda 11:19 F: blog 0 hoje (capa travada), 2 rotinas ACCESS_DENIED | capas_refazer.txt + push 44c3d78; fire_trigger não feito (regra auto) | conferir 15:19 F (E34: curl 200) | mantém
+2026-12-09 15:30 | ronda 15:19 F: blog 1 hoje (ok), 2 rotinas ACCESS_DENIED (Dir. Conteúdo, Estrategista), capa repetida 3 pares | +3 slugs em capas_refazer.txt; fire_trigger não feito (regra auto) | conferir 19:19 F (E34: auditoria sem FALHA de capa) | mantém
