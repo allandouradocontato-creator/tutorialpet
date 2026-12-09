@@ -214,3 +214,4 @@ Contagem: decididas abertas dentro do prazo 6 (E255, E258, E259, E257, E239, E26
 - 11/12: manhã gato idoso com artrose (FB ~10:00, TikTok 10:45, IG ~11:00). Faltam noite de 11/12 e 12 e 13/12 (fábrica rodando em cadeia).
 - Lição: antes de agendar, listar Zernio E Buffer: o Agendador já tinha posts de "banho" no mesmo horário dos meus (colados); resolvi movendo os meus para a noite.
 - Comentário de tom da voz ("final animado demais") era de outra conversa e foi desfeito (nada mudou na voz).
+- 08/12 noite: agenda fechada até 13/12 (2 vídeos/dia nas 3 redes). 11/12 noite gato idoso perdendo peso; 12/12 manhã filhote e peitoral, noite tosar pelagem dupla; 13/12 manhã gato passeio, noite cachorro come rápido. FB/IG pelo Zernio, TikTok pelo Buffer (TikTok voltou a publicar). 8 artigos aprovados e no ar. Falta ainda: posts de 26–27/11 com preço antigo (depende do login no Facebook), tarefa do PC, leituras de Ads/Kiwify.
