@@ -121,3 +121,9 @@
 1. **"Gato ou cachorro: quem manda na casa?" (enquete de 1 palavra, Reel)** — dilema leve que cada tutor responde em 1 palavra. Risco: baixo. Custo: baixo.
 2. **"Dúvida do tutor da semana" (série numerada, 3 Reels)** — pergunta real de comentário/grupo respondida em série; motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
 3. **"Nome do pet na legenda" (UGC sem prêmio)** — tutor comenta o nome e a página responde com 1 dica; vira lista de engajados. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
+| 2026-12-09 09:30 | Diretor de Audiência | 1ª rodada desde 16/11 (ACCESS_DENIED até hoje): FB 18, IG 10 (+1 hoje), TikTok SEM DADO (banido/E184); comentário de terceiro 0, DM 0; gato madrugada FB 354 = maior do mês, grama <200; decisão: priorizar comportamento de gato, corte 12/12; ficha 2026-12-09_audiencia_rodada.md; E269; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 09/12/2026
+1. **"Gato acorda você de manhã?" (série de comportamento felino, Reel)** — tema irmão do que mais rendeu no FB; pergunta de 1 palavra. Risco: baixo. Custo: baixo.
+2. **"Parte 1/2" de gato (série numerada)** — promessa dita no fim dá motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
+3. **"Qual o nome do seu gato? Conta aqui" (UGC no FB)** — página responde com 1 dica; destrava comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo.

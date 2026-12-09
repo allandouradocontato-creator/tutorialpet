@@ -50,3 +50,4 @@ Skill: biblioteca/habilidades/plataforma_meta_organico.md (v1.0, 22/10/2026). Um
 2026-11-15 | skill lida (comentário de terceiro >= 1 a cada 5 posts; TikTok banido; YouTube sem canal ativo) | n=0 novos além da ficha | mantém
 2026-11-16 | meta orgânico: pergunta genuína no fecho do Reel (jogada 2) | n=0 lidos; comentário de terceiro 0 em ~120 posts | mantém até 18/11
 2026-12-08 | rodada 16:15 so conferencia: hoje 1 video (grama) FB/IG/TikTok publicado, 09/12 banho agendado nas 3 redes | n=3 redes ok | mantem; estoque alvo 2 dias nao atingido, fabrica disparada
+2026-12-09 | regra aplicada: Reel curto de dor + tema com melhor retenção (gato) | FB 354 vs grama 133 (n=2 temas), comentário de terceiro 0 | mantém; corte 12/12

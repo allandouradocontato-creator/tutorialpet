@@ -1,0 +1,13 @@
+# Ficha — audiência 09/12/2026 09:30 (Diretor de Audiência)
+- Departamento / Diretor / data-hora: Audiência e Redes / Diretor / 09/12 09:30 Fortaleza (1ª rodada do Diretor desde 16/11; rotina estava ACCESS_DENIED desde 01/12)
+- Assunto e objetivo: audiência real; meta nº 1 TikTok 1.000 (sem leitura: banimento E243/E247 e Buffer não entrega seguidores, E184); meta operacional IG 500.
+- Público: tutor adulto de gato/cachorro.
+- Dados (Zernio, 09/12 06:34Z): FB 18 (+2 em 5 dias; 14 → 18 desde 16/11), IG 10 (+1 hoje, parado em 9 de 16/11 a 08/12), TikTok SEM DADO. Comentário de terceiro 0 (4 posts de 08/12), DM 0, contatos ManyChat 0.
+- Pareceres: Operador (09/12 07:41): gato madrugada FB 354 (maior do mês, 2 follows), IG 131, TikTok 72; grama <200 nas 3. Estrategista/Vigia comunidade/TikTok: sem parecer (rotinas paradas).
+- Divergências: nenhuma.
+- DECISÃO: (1) caminho mantido: Reel curto de dor do tutor, FB+IG; tema de COMPORTAMENTO DE GATO tem prioridade (gato FB > cachorro, n=3 dias, direção não causa); não repetir gancho de cachorro/grama. (2) Fecho com pergunta de 1 palavra continua; nada de 'comenta GUIA', nada ao vivo no ManyChat. (3) TikTok: só Allan pode conferir banimento/seguidores na sessão PC (E243/E247); não gastar mais rodada nisso. (4) Corte 12/12: se FB não passar de 20 seguidores e comentário de terceiro seguir 0, trocar para série numerada "Parte 1/2" de gato (CTA seguir).
+- Textos aprovados: nenhum novo (usar legendas já aprovadas do Operador, sem preço, sem Fortaleza).
+- Métrica: GANHOU = FB ≥ 21 ou 1 comentário de terceiro até 12/12; NEUTRO n<3; PERDEU = igual a hoje.
+- Ações: E269 (Operador, 10-12/12).
+- Pedido ao Allan: nenhum novo (TikTok banido e chave ElevenLabs já pedidos).
+- Status: aprovada pelo Diretor
