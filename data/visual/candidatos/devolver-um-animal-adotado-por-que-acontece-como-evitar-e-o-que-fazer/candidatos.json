@@ -66,15 +66,48 @@
   },
   {
     "fonte": "pexels",
-    "id": 14336463,
-    "url_download": "https://images.pexels.com/photos/14336463/pexels-photo-14336463.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/a-cute-dalmatian-dog-looking-14336463/",
-    "fotografo": "Jozef Fehér",
-    "fotografo_url": "https://www.pexels.com/@jozef-feher-356581",
-    "largura": 6326,
-    "altura": 4217,
+    "id": 7123276,
+    "url_download": "https://images.pexels.com/photos/7123276/pexels-photo-7123276.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/husky-dog-in-sunlight-7123276/",
+    "fotografo": "Valeriia Miller",
+    "fotografo_url": "https://www.pexels.com/@valeriiamiller",
+    "largura": 6240,
+    "altura": 4160,
     "query": "dog resting indoors",
     "indice": 5,
     "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/5.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia0",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 6,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/6.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia1",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 7,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/7.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia2",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 8,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/8.jpg"
   }
 ]

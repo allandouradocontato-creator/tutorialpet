@@ -14,19 +14,6 @@
   },
   {
     "fonte": "pexels",
-    "id": 616,
-    "url_download": "https://images.pexels.com/photos/616/animal-dog-pet-bulldog.jpg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/animal-dog-pet-bulldog-616/",
-    "fotografo": "ClickerHappy",
-    "fotografo_url": "https://www.pexels.com/@clickerhappy",
-    "largura": 4004,
-    "altura": 2966,
-    "query": "puppy close up",
-    "indice": 1,
-    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/1.jpg"
-  },
-  {
-    "fonte": "pexels",
     "id": 5372606,
     "url_download": "https://images.pexels.com/photos/5372606/pexels-photo-5372606.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "url_pagina": "https://www.pexels.com/photo/close-up-view-of-puppy-5372606/",
@@ -35,8 +22,8 @@
     "largura": 6240,
     "altura": 4160,
     "query": "puppy close up",
-    "indice": 2,
-    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/2.jpg"
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/1.jpg"
   },
   {
     "fonte": "pexels",
@@ -48,8 +35,8 @@
     "largura": 5902,
     "altura": 4070,
     "query": "puppy close up",
-    "indice": 3,
-    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/3.jpg"
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/2.jpg"
   },
   {
     "fonte": "pexels",
@@ -60,6 +47,19 @@
     "fotografo_url": "https://www.pexels.com/@introspectivedsgn",
     "largura": 5472,
     "altura": 3648,
+    "query": "puppy close up",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 34762859,
+    "url_download": "https://images.pexels.com/photos/34762859/pexels-photo-34762859.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/brown-dog-and-puppies-in-outdoor-setting-34762859/",
+    "fotografo": "Sudhir Sangwan",
+    "fotografo_url": "https://www.pexels.com/@sudhirsangwan",
+    "largura": 5328,
+    "altura": 4000,
     "query": "puppy close up",
     "indice": 4,
     "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/4.jpg"
@@ -76,5 +76,38 @@
     "query": "puppy resting indoors",
     "indice": 5,
     "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/5.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia0",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 6,
+    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/6.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia1",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 7,
+    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/7.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia2",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 8,
+    "arquivo": "data/visual/candidatos/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral/8.jpg"
   }
 ]
