@@ -74,3 +74,6 @@
 16-18/11/2026 | FB | cachorro medroso / adotado chorando / pet idoso adoção / coceira banho | ganchos de dor do tutor | FB 213 / 220 / 214 / 210 (retenção FB 3,6 s) | 200-999 estável ~210-220; nenhum ≥1.000
 16-18/11/2026 | IG | mesmos 4 vídeos (14:04, 18:08, 14:01, 14:06 Fortaleza... horários fora da grade) | mesmos | IG 11 / 24 / 13 / 23 | <200 todos: IG só entrega a seguidor (9); não repetir esforço de volume no IG sem distribuição nova
 26-27/11/2026 | FB | Reel "quanto tempo cachorro pode ficar sozinho" (2 postagens) | "Seu cachorro aguenta quantas horas sozinho?" | 1 view cada | <200: não repetir; reaproveitar o mesmo vídeo 2 dias seguidos queimou o alcance; legenda com link de venda Kiwify (ver painel)
+
+09/12/2026 | FB/IG/TikTok | gato miando de madrugada (51 s) | "Seu gato mia muito de madrugada?" | FB 354 (7,7 s, 14 curtidas, 2 follows) / IG 131 (7,5 s, skip 65,5%) / TikTok 72 (~8 h, 6,2 s) | FB 200-999 (maior do mês): repetir 1x com ajuste (outro tema de comportamento de gato, hoje gatos idosos dormem); IG 100-130 segue <200: não repetir gancho no IG; n=1, direção não causa
+09/12/2026 | FB/IG/TikTok | cachorro come grama (36 s, extra 08/12) | "Seu cachorro vive comendo grama?" | FB 133 (3,9 s) / IG 80 (5,9 s, skip 58%) / TikTok 181 (3,5 s, 13 curtidas) | <200 nas 3: não repetir gancho; gato rende mais que cachorro em FB (n=3 dias, direção)

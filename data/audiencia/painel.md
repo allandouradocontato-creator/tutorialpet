@@ -169,3 +169,14 @@ Meta: IG 9/500 = 1,8%; FB 17; TikTok sem leitura.
 Views 24 h+: FB 16-18/11 ~210-220 por Reel; IG 11-24; Reels FB 26-27/11 = 1 view. Nenhum ≥1.000.
 Hoje já na fila (Buffer, Fortaleza): FB 19:00 e IG 20:00 Reel "gato mia de madrugada" (Retomada). Faltam 10:00/11:00 (passados) e 14:00/15:00.
 Extras do Operador 08/12 (confirmados na fila): cachorro come grama (pacote media, 36 s, URL 200, quadros conferidos, legenda nova sem preço): FB 14:00 (Zernio 6b18218830adfa59b81c6f17) | IG 15:00 (6b18218999be95f457dfdc3c) | TikTok 14:20 (Buffer 6b18218a6dfcee8b4c84c28f). Total hoje: FB 2 (14:00, 19:00), IG 2 (15:00, 20:00), TikTok 2 (14:20, 20:20); falta 1 por rede (sem estoque aprovado conferível; ver execucao.md).
+
+## Rodada 09/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184); gato madrugada 08/12 23:21 = 72 views com ~8 h, grama 181. Fila TikTok no teto grátis (10): Agendador já pôs 9 até 13/12, só coube 1 extra hoje. (2) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados.
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 18 | +1 (17 → 18; 14 → 18 desde 16/11) |
+| Instagram | 10 (143 posts) | +1 (9 → 10; parado em 9 de 16/11 a 08/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 18; TikTok sem leitura.
+Views 24 h+ (Zernio/Buffer): gato madrugada FB 354 (7,7 s, 14 curtidas, 2 follows; maior do mês) / IG 131 (7,5 s, skip 65,5%) / TikTok 72 (~8 h, 6,2 s, 9 curtidas) | grama FB 133 (3,9 s) / IG 80 (5,9 s, skip 58%) / TikTok 181 (3,5 s, 13 curtidas).
+Hoje (horário Fortaleza): FB 10:00 banho (Agendador) | EXTRA FB 14:00 gatos idosos dormem (Zernio 6b19319d3a2b00e56a8ecb4c) | FB 19:00 chora/destrói (Agendador) | IG 11:00 banho | EXTRA IG 15:00 gatos idosos dormem (6b19319f0241bea10ab88286) | IG 20:00 chora/destrói | TikTok 10:20 banho (Agendador) | EXTRA TikTok 14:20 gatos idosos dormem (Buffer 6b1931ab808edac83a926213). FB 3 de 3, IG 3 de 3, TikTok 2 de 3 (20:20 sem vaga: teto 10 do Buffer). Pacote com quadros conferidos (gatos domésticos), artigo 200, vídeo 200, legenda nova sem preço.
