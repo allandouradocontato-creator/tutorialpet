@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "O que fazer quando o cachorro come muito rapido: guia prático",
+    "description": "O que fazer quando o cachorro come muito rapido: guia prático. Ver seu melhor amigo devorar a comida em segundos assusta qualquer tutor. Essa pressa...",
+    "datePublished": "2026-12-08",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/o-que-fazer-quando-o-cachorro-come-muito-rapido",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/o-que-fazer-quando-o-cachorro-come-muito-rapido"
+    },
+    "image": "https://tutorialpet.com.br/imagens/o-que-fazer-quando-o-cachorro-come-muito-rapido.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O comedouro lento funciona para qualquer cachorro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, mas existem modelos específicos para diferentes formatos de focinho. Se você tem um pet de focinho achatado, vale a pena pesquisar [como escolher comedouro lento ideal para cachorros de focinho curto](/como-escolher-comedouro-lento-ideal-para-caes-de-focinho-curto)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso dar a comida na mão para desacelerar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Usar a ração como petisco durante treinos de obediência faz o cachorro comer devagar e ainda fortalece a obediência e o vínculo com você."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Dar comida em vários horários ajuda?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Em vez de duas refeições grandes, dividir a quantidade diária em quatro ou cinco porções menores diminui a sensação de fome extrema."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Meu cachorro come rápido e depois vomita, o que fazer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Remova o pote imediatamente após o episódio, aguarde acalmar e ofereça apenas pequenas porções fracionadas. Se o problema persistir, procure o médico-veterinário."
+        }
+      }
+    ]
+  }
+}
