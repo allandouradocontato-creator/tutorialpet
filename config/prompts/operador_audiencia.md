@@ -22,7 +22,7 @@ B) DÚVIDA REAL DE TUTOR (20 a 30 s): tema vem de data/social/fila_duvidas_reais
 Séries de 3-4 partes com final em gancho ("segue para ver o final") valem para os dois formatos.
 
 ## Todo vídeo leva
-- CTA de seguir + isca ("comenta GUIA" → ManyChat já existe; confira que a palavra GUIA ainda responde antes de usar). CTA muda de vídeo para vídeo.
+- CTA de seguir + pergunta de 1 palavra; NÃO usar "comenta GUIA" (E255: GUIA suspenso pelo Allan em 21/10, sem fluxo ManyChat ligado, 0 comentários em 6 posts; ver cta_proibido em config/estrategia_social.yaml). CTA muda de vídeo para vídeo.
 - Legenda educativa útil (sem alegação médica; saúde → procurar veterinário) + "Confira o artigo completo em tutorialpet.com.br". NUNCA "link no perfil/na bio" (E03). O tema vira artigo do blog: acrescente em data/audiencia/ideias.md "tema para fila_temas" (só proposta; quem edita a fila é a fábrica).
 - Link no 1º comentário (Zernio suporta; TikTok não: lá, "busque no blog").
 - Hashtags 3-5 (IG/TikTok), 0-3 (FB), do config/estrategia_social.yaml; nunca #fyp #viral.

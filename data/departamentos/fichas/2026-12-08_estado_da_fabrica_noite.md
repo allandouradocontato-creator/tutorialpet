@@ -1,0 +1,11 @@
+# Ficha — estado da fábrica 08/12/2026 21:42 (Diretor de Operação e Qualidade, rodada noturna)
+- Departamento / Diretor: Operação e Qualidade / 08/12 21:42 Fortaleza
+- Assunto: fechar o dia depois do apagão: blog, Fábrica, rotinas ACCESS_DENIED, livro de execução.
+- Pareceres: Vigia 08/12 19:19 (promoveu aprovados); ficha diurna 11:55; sem parecer do Medidor sobre testes (rodou 00:11Z, sem leitura nova aqui).
+- Anti-gap blog: 7 commits "blog: publica artigo" em 24 h (14:27-22:04), curl -L 200 (como-dar-banho-em-gato, arranhador-para-gato-qual-escolher); Publicar Blog 21:43Z success (cancelled #…5820106/…3204540/…9510558 são só concorrência de push). Sem ALERTA. Fábrica: 8 últimos runs success (1 cancelled), 0 failure.
+- Rotinas (list_triggers): SUCCEEDED: Vigia, Vigia comentários, Vigia FB (20:43Z), 1+1, Agendador, Operador, Dir. Produto, Medidor (00:11Z). FAILED ACCESS_DENIED sem novo disparo: Dir. Conteúdo (30/11), Dir. Audiência (01/12), Auditor (01/12), Segurança (25/11), Estrategista (30/11). Próximos horários: Segurança 09/12 08:23, Audiência 09:17, Auditor 09:34, Conteúdo 10/12 11:37, Estrategista 14/12.
+- Divergência: E263 pedia disparo pelo Vigia; fire_trigger é bloqueado pela regra do modo auto, então o conserto real é o próximo horário agendado ou o Allan dizer "dispare agora" (V-DISPARO). Tinha razão a leitura de last_run: 3 das 8 já voltaram sozinhas.
+- DECISÃO: sem disparo manual; conferir last_run em 09/12 11:19 (Vigia) depois dos horários da manhã; se seguirem FAILED, ficam como pedido ao Allan (V-DISPARO).
+- Ações: E255 fechada (operador_audiencia.md); E264 feita; E263 parcial; E267 (Vigia 09/12: limpar linhas obsoletas do livro); E265/E266 vencem 09/12.
+- Pedido ao Allan: chave ElevenLabs com TTS (E262) e, se quiser pressa, "dispare agora" para as 5 rotinas (V-DISPARO). Nenhum pedido novo.
+- Status: executada
