@@ -289,3 +289,6 @@ Idade x sexo: mulher 25-34 R$ 23,35/36 cliques/5 inícios (R$ 4,67) · 35-44 17,
 Por anúncio: só "— Cópia" tem início (14/14); original 09/11 R$ 9,37/14 cliques/0.
 Eventos do vídeo explicativo (Explicativo_Play/Som/25/50/75/100): UNKNOWN; o Windsor só devolve o total de eventos personalizados do pixel (0) e visualizações de vídeo (2.688 no período), sem quebra por nome.
 **Recomendação (sem executar, direção, n=14)**: cortar feed do Facebook, Stories e in-stream já está cumprido (Reels 100% desde 10/11); 65+ já sem entrega; mulher 25-34 é o melhor custo, mas homem 25-34 também (R$ 6,95), então concentrar em 25-34 e testar tirar 45-54 (R$ 13,91) em vez de só "mulheres". Se religar: mesmo teto R$ 30/dia, sem subir verba. Antes disso, o Allan confirma se a pausa foi dele.
+
+## Perfil que clica - 09/12 (Auditor, rodada 09/12 09:35 Fortaleza; Windsor facebook, só conta 1956794111415592)
+EXTRA do Allan (31/10) valia para 01/11, já está em 01-04/11 e foi atualizado até 15/11; não repeti os cortes. Campanha PAUSED, R$ 0,00 de 14/11 a 09/12; total 09-13/11 R$ 137,99 · 223 cliques · 14 inícios · 0 compras (n=14: direção, não veredito). Recomendação (sem executar) inalterada: Reels, SP, 25-34, sem Feed e sem 65+, só se o Allan religar; antes, conferir vendas na Kiwify.
