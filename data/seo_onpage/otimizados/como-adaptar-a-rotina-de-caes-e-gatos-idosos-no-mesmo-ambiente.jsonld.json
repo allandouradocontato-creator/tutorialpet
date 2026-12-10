@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como adaptar a rotina de caes e gatos idosos no mesmo ambiente: guia prático",
+    "description": "Como adaptar a rotina de caes e gatos idosos no mesmo ambiente: guia prático. Muita gente acredita que animais idosos que dividem a mesma casa desde...",
+    "datePublished": "2026-12-09",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Como saber se o cachorro idoso está estressado com o gato?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O estresse costuma aparecer através de lambedura excessiva de patas, mudanças repentinas no sono, irritabilidade ao ser tocado e rosnados frequentes quando o gato se aproxima.  - **Preciso separar os pets idosos quando eu sair de casa?** Se houver histórico de atritos ou se um deles apresentar dor crônica e instabilidade, o mais seguro é mantê-los em cômodos separados ou em áreas delimitadas por portões durante a sua ausência.  - **Gatos idosos mudam o hábito de usar a caixa de areia por causa do cachorro?** Sim. Se o cachorro bloquear a visão ou o acesso à caixa, o gato pode começar a evitar o local e urinar em lugares inadequados pela casa.  - **Qual a melhor forma de diminuir o atrito entre eles?** Respeitar o ritmo individual de descanso, fornecer múltiplos pontos de água e comida espalhados pela casa e garantir atendimento veterinário regular para controle de dores."
+        }
+      }
+    ]
+  }
+}

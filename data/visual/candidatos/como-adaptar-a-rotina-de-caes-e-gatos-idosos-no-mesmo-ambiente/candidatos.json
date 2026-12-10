@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 5731875,
+    "url_download": "https://images.pexels.com/photos/5731875/pexels-photo-5731875.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/yorkshire-terrier-dogs-looking-in-different-directions-on-white-background-5731875/",
+    "fotografo": "Sam Lion",
+    "fotografo_url": "https://www.pexels.com/@sam-lion",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "senior dog isolated on white background",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 16948018,
+    "url_download": "https://images.pexels.com/photos/16948018/pexels-photo-16948018.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/portrait-of-black-dog-with-brown-eyes-16948018/",
+    "fotografo": "Marlon Costa",
+    "fotografo_url": "https://www.pexels.com/@marlon-costa-275585828",
+    "largura": 4114,
+    "altura": 2743,
+    "query": "senior dog isolated on white background",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 16621745,
+    "url_download": "https://images.pexels.com/photos/16621745/pexels-photo-16621745.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/black-and-white-portrait-of-a-dog-16621745/",
+    "fotografo": "Anya  Juárez Tenorio",
+    "fotografo_url": "https://www.pexels.com/@anyajuarez",
+    "largura": 4000,
+    "altura": 3807,
+    "query": "senior dog isolated on white background",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 34424159,
+    "url_download": "https://images.pexels.com/photos/34424159/pexels-photo-34424159.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/senior-dog-relaxing-on-green-lawn-34424159/",
+    "fotografo": "大 董",
+    "fotografo_url": "https://www.pexels.com/@724211268",
+    "largura": 6016,
+    "altura": 4016,
+    "query": "senior dog isolated on white background",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 37909883,
+    "url_download": "https://images.pexels.com/photos/37909883/pexels-photo-37909883.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cute-calico-cat-portrait-with-fluffy-fur-37909883/",
+    "fotografo": "Nikolett Emmert",
+    "fotografo_url": "https://www.pexels.com/@nikiemmert",
+    "largura": 5927,
+    "altura": 3951,
+    "query": "senior cat isolated on white background",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 37909882,
+    "url_download": "https://images.pexels.com/photos/37909882/pexels-photo-37909882.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-portrait-of-black-and-white-cat-on-pink-background-37909882/",
+    "fotografo": "Nikolett Emmert",
+    "fotografo_url": "https://www.pexels.com/@nikiemmert",
+    "largura": 5788,
+    "altura": 3859,
+    "query": "senior cat isolated on white background",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente/5.jpg"
+  }
+]
