@@ -1636,7 +1636,8 @@ temas:
   status: pendente
 - termo: como planejar a adocao de um segundo pet tendo um caes senior
   pilar: adocao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-09'
 - termo: como escolher petiscos naturais seguros para caes com estomago sensivel
   pilar: alimentacao
   status: pendente
@@ -1654,4 +1655,10 @@ temas:
   status: pendente
 - termo: como planejar a adocao de um pet senior para familia com criancas
   pilar: adocao
+  status: pendente
+- termo: como ensinar o cachorro a nao pular nas visitas
+  pilar: comportamento
+  status: pendente
+- termo: como amolecer racao seca para cachorro idoso sem dentes
+  pilar: alimentacao
   status: pendente
