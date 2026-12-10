@@ -127,3 +127,9 @@
 1. **"Gato acorda você de manhã?" (série de comportamento felino, Reel)** — tema irmão do que mais rendeu no FB; pergunta de 1 palavra. Risco: baixo. Custo: baixo.
 2. **"Parte 1/2" de gato (série numerada)** — promessa dita no fim dá motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
 3. **"Qual o nome do seu gato? Conta aqui" (UGC no FB)** — página responde com 1 dica; destrava comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
+| 2026-12-10 09:30 | Diretor de Audiência | SEM MUDANÇA: FB 19 (+1), IG 10, TikTok sem dado (banido); terceiro 0 (comentários dos Reels de banho são do próprio perfil), DM 0; gato FB 277-483 > cachorro 134-214; corte 12/12 mantido (E269); ficha 2026-12-10_audiencia_rodada.md; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 10/12/2026
+1. **"Dia ou noite: quando seu gato apronta mais?" (enquete de 1 palavra, Reel FB)** — liga ao tema gato que mais rendeu; resposta fácil. Risco: baixo. Custo: baixo.
+2. **"Primeira semana do pet adotado" (série numerada, 3 Reels)** — adoção já atrai (ansiedade de separação FB 210); motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
+3. **"Foto do pet dormindo em posição estranha" (UGC no FB)** — tutor comenta/posta, página responde com 1 curiosidade. Risco: baixo (só pet, sem dado de menor). Custo: baixo.

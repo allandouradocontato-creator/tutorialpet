@@ -42,3 +42,4 @@ Skill: biblioteca/habilidades/audiencia_ganchos_e_cadencia.md (v2, 22/10/2026). 
 2026-11-15 | regra 5/6 e cadência (molde gato idoso + CTA seguir/GUIA, IG 1 Reel/dia) | n=3 dias: IG 8→8→8, 0 comentário de terceiro = PERDEU no corte | altera (pergunta de 1 palavra FB/IG, E252)
 2026-11-16 | regra 5/6 e cadência (pergunta de 1 palavra como fecho de Reel, E256) | n=0 posts do teste lidos; IG 9 (+1, n=1) = NEUTRO | mantém até corte 18/11
 2026-12-09 | regra aplicada: Reel curto de dor + tema com melhor retenção (gato) | FB 354 vs grama 133 (n=2 temas), comentário de terceiro 0 | mantém; corte 12/12
+2026-12-10 | regra aplicada: priorizar tema com maior FB e fechar com pergunta de 1 palavra | FB gato 277-483 vs cachorro 134-214 (n=5), FB 19 (+1), terceiro 0 | mantém
