@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como planejar a adocao de um segundo pet tendo um caes senior: guia prático",
+    "description": "Como planejar a adocao de um segundo pet tendo um caes senior: guia prático. Os pelos brancos ao redor do focinho contam histórias de anos de...",
+    "datePublished": "2026-12-10",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-planejar-a-adocao-de-um-segundo-pet-tendo-um-caes-senior",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-planejar-a-adocao-de-um-segundo-pet-tendo-um-caes-senior"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-planejar-a-adocao-de-um-segundo-pet-tendo-um-caes-senior.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Adotar um pet mais jovem pode renovar a energia do meu cachorro idoso?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pode acontecer, mas não deve ser uma regra. Alguns animais realmente se animam com uma companhia nova, enquanto outros se sentem sobrecarregados e doloridos com o excesso de agitação. A compatibilidade de energia é o fator mais determinante."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que fazer se o meu cachorro sênior rosnar para o novo adotado?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O rosnado é uma forma saudável de comunicação dizendo \"respeite meu espaço\". Não repreenda nem brigue com o idoso; em vez disso, intervenha com calma chamando a atenção do novato e afastando-o com delicadeza para proteger a paz do veterano."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Eles podem comer juntos no mesmo ambiente desde o primeiro dia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não é recomendado. A alimentação deve acontecer em cômodos separados ou com boa distância física e supervisão total, evitando qualquer tipo de proteção de recursos ou ingestão acidental de dietas terapêuticas do idoso."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto tempo costuma demorar a adaptação completa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O processo varia conforme a personalidade de cada animal. Em média, a adaptação inicial costuma levar cerca de três a quatro semanas, mas a construção de uma relação sólida e harmoniosa pode levar alguns meses."
+        }
+      }
+    ]
+  }
+}
