@@ -77,3 +77,8 @@
 
 09/12/2026 | FB/IG/TikTok | gato miando de madrugada (51 s) | "Seu gato mia muito de madrugada?" | FB 354 (7,7 s, 14 curtidas, 2 follows) / IG 131 (7,5 s, skip 65,5%) / TikTok 72 (~8 h, 6,2 s) | FB 200-999 (maior do mês): repetir 1x com ajuste (outro tema de comportamento de gato, hoje gatos idosos dormem); IG 100-130 segue <200: não repetir gancho no IG; n=1, direção não causa
 09/12/2026 | FB/IG/TikTok | cachorro come grama (36 s, extra 08/12) | "Seu cachorro vive comendo grama?" | FB 133 (3,9 s) / IG 80 (5,9 s, skip 58%) / TikTok 181 (3,5 s, 13 curtidas) | <200 nas 3: não repetir gancho; gato rende mais que cachorro em FB (n=3 dias, direção)
+10/12/2026 | FB/IG/TikTok | gato madrugada (51 s) | "Seu gato mia muito de madrugada?" | FB 483 (7,6 s, 19 curtidas, +2 seguidores) / IG 132 / TikTok 240 (8,65 s, 26 curtidas) | 200-999: repetir 1x com ajuste (outro tema de comportamento noturno de gato); melhor FB e TikTok desde 16/11; n=1, direção
+10/12/2026 | FB/IG | cachorro come grama (36 s) | "Seu cachorro vive comendo grama?" | FB 134 / IG 99 (skip 60%) | <200: não repetir gancho
+10/12/2026 | FB/IG/TikTok | banho semanal (43 s) | "Banho toda semana faz bem pro seu cachorro?" | FB 214 / IG 73 / TikTok 146 (3,6 s) | FB 200+, IG e TikTok <200: não repetir no IG/TikTok
+10/12/2026 | FB/IG/TikTok | gato idoso dorme (40 s) | "Seu gato dorme o dia todo?" | FB 274 / IG 78 / TikTok 87 | FB 200+, IG/TikTok <200: não repetir gancho (já usado em 12/11)
+10/12/2026 | FB/IG | cachorro chora ao sair (42 s) | "Seu cachorro chora ou destrói coisas quando você sai?" | FB 210 / IG 117 (skip 67%) | FB 200+, IG <200; padrão do mês: FB ~200-480, IG ~70-130

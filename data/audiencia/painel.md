@@ -180,3 +180,14 @@ ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184); gato m
 Meta: IG 10/500 = 2%; FB 18; TikTok sem leitura.
 Views 24 h+ (Zernio/Buffer): gato madrugada FB 354 (7,7 s, 14 curtidas, 2 follows; maior do mês) / IG 131 (7,5 s, skip 65,5%) / TikTok 72 (~8 h, 6,2 s, 9 curtidas) | grama FB 133 (3,9 s) / IG 80 (5,9 s, skip 58%) / TikTok 181 (3,5 s, 13 curtidas).
 Hoje (horário Fortaleza): FB 10:00 banho (Agendador) | EXTRA FB 14:00 gatos idosos dormem (Zernio 6b19319d3a2b00e56a8ecb4c) | FB 19:00 chora/destrói (Agendador) | IG 11:00 banho | EXTRA IG 15:00 gatos idosos dormem (6b19319f0241bea10ab88286) | IG 20:00 chora/destrói | TikTok 10:20 banho (Agendador) | EXTRA TikTok 14:20 gatos idosos dormem (Buffer 6b1931ab808edac83a926213). FB 3 de 3, IG 3 de 3, TikTok 2 de 3 (20:20 sem vaga: teto 10 do Buffer). Pacote com quadros conferidos (gatos domésticos), artigo 200, vídeo 200, legenda nova sem preço.
+## Rodada 10/12 07:41 (Operador de Audiência, nuvem)
+Lacuna: sem rodada registrada entre 17/11 e 09/12. TikTok VOLTOU (Buffer: envios 08/12 20:00 e 09/12 10:20/14:20 status sent; ban de 10/11 não aparece mais).
+| rede | seguidores | ganho |
+|---|---|---|
+| Facebook | 19 | +4 em 3 semanas (15 → 19; 16 → 18 só na semana de 07/12) |
+| Instagram | 10 (146 posts) | +1 (9 → 10 em 07/12) |
+| TikTok | SEM DADO de seguidores (Buffer só views; E184) | ? |
+Meta: IG 10/500 = 2%; FB 19. TikTok 1.000: sem leitura, ficha para a sessão PC.
+Views 24 h+ (Zernio/Buffer): gato madrugada 08/12 FB 483 (7,6 s, 19 curtidas, 2 seguidores) | IG 132 (7,5 s) | TikTok 240 (8,65 s, 26 curtidas); grama 08/12 FB 134 | IG 99; banho 09/12 FB 214 | IG 73 | TikTok 146 (3,6 s); gato dorme 09/12 FB 274 | IG 78 | TikTok 87 (3,5 s); cachorro chora 09/12 FB 210 | IG 117 (skip 67%).
+Fila hoje (Agendador, URL 200 conferida): TikTok 10:45 condomínio e 19:50 caminha ortopédica; FB/IG condomínio e caminha (2 de 3). 3º vídeo do dia NÃO agendado: sem estoque verificável (git fetch da branch media estoura o tempo na nuvem) e Buffer TikTok em 8/10.
+Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados.
