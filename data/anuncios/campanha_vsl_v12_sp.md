@@ -292,3 +292,6 @@ Eventos do vídeo explicativo (Explicativo_Play/Som/25/50/75/100): UNKNOWN; o Wi
 
 ## Perfil que clica - 09/12 (Auditor, rodada 09/12 09:35 Fortaleza; Windsor facebook, só conta 1956794111415592)
 EXTRA do Allan (31/10) valia para 01/11, já está em 01-04/11 e foi atualizado até 15/11; não repeti os cortes. Campanha PAUSED, R$ 0,00 de 14/11 a 09/12; total 09-13/11 R$ 137,99 · 223 cliques · 14 inícios · 0 compras (n=14: direção, não veredito). Recomendação (sem executar) inalterada: Reels, SP, 25-34, sem Feed e sem 65+, só se o Allan religar; antes, conferir vendas na Kiwify.
+
+## Perfil que clica - 10/12 (Auditor, rodada 10/12 09:37 Fortaleza; Windsor facebook, só conta 1956794111415592; 14/11-10/12)
+EXTRA do Allan (31/10) valia para 01/11 e está em 01-15/11; não refiz idade/sexo/região/posicionamento: não há gasto novo (campanha PAUSED, R$ 0,00 de 14/11 a 10/12). Dia 01/11 x 31/10 já registrado acima. Eventos Explicativo_*: UNKNOWN. Última direção (n=14, não veredito, sem executar): Reels FB, SP, 25-34, sem Feed e sem 65+, só se o Allan religar; antes, conferir vendas na Kiwify.
