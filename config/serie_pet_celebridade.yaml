@@ -87,12 +87,14 @@ serie:
     artista: Ana Castela
     pet: filhote resgatado na estrada (nome a confirmar)
     raca: sem raça definida (a confirmar)
+    status: descartado_10_12   # notícia é do PAI da artista (Band/Correio 24h, dez/2025), não pet dela
     fonte: https://midiamax.com.br/midiamais/famosos/2026/iam-passar-cima-ana-castela-adota-filhote-abandonado-estrada/
     observacao: "Candidato novo 16/11 (Midiamax; página bloqueou leitura): conferir data, nome e 2ª fonte (g1/Quem/Instagram oficial) antes de escrever; encaixa em Adoção."
   - ordem: 11
     artista: Zezé Di Camargo
     pet: pet resgatado (a confirmar)
     raca: a confirmar
+    status: rascunho_pronto_10_12   # data/content_writer/rascunhos/adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor.md
     fonte: https://www.bnews.com.br/noticias/bnews-pet/de-pet-resgatado-por-zeze-di-camargo-gata-de-r-540-milhoes-de-taylor-swift-conheca-os-animais-de-estimacao-adotados-por-celebridades.html
     observacao: "Candidato novo 16/11 (BNews; página bloqueou leitura): conferir nome, data e 2ª fonte antes de escrever."
   ligacao_com_produto: "cada edição aponta para o artigo do blog da raça/tema e para o produto do catálogo (config/catalogo_tema_produto.yaml)"

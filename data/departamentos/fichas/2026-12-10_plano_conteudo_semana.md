@@ -1,0 +1,11 @@
+# FICHA — Plano de conteúdo da semana — Diretor de Conteúdo e Blog / 2026-12-10 11:40 (Fortaleza)
+- Assunto e objetivo: blog saudável para AdSense; manter ritmo (1/dia, ritmo_blog); retomar a série Pet Celebridade parada desde 05/11.
+- Pareceres: sem parecer novo de SEO (seo.md), Conferente, Revisor de Coerência, Humorista, Utilidade Pública e Editor de Afiliados (rodada sem leitura de relatórios novos).
+- Anti-gap: (a) 24 h: 2 publicações (a993f34 09/12 15:28Z; 1117465 10/12 09:52Z); 72 h: 6 (commits "publica artigo"). (b) 1 slug aprovado sem página: como-planejar-a-adocao-de-um-segundo-pet-tendo-um-caes-senior, aprovado por 836b46a às 11:08Z de hoje (~3,5 h, abaixo de 6 h; rascunho existe, não está em reprovados). Se seguir 404 após o próximo Publicar Blog, vira ALERTA (E272). (c) 196 rascunhos; 166 páginas em site/build. SEM ALERTA de gap.
+- ALERTA Pet Celebridade: última edição 05/11 (35 dias sem edição; quintas 12/11, 19/11, 26/11, 03/12 sem rascunho). Candidatos: Ana Castela DESCARTADO (a notícia é do PAI dela adotar cachorra em Sete Quedas, Band/Correio 24h dez/2025; não é pet da artista). Zezé Di Camargo ADOTADO: 3 fontes lidas (Band 17/12/2025, Caras 24/10/2026, CNN 28/02/2024), sem menores, sem aspas de Zezé além de fala curta da Band; edição "vira-lata/adoção" (não há raça). Rascunho: data/content_writer/rascunhos/adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor.md (foto_ilustrativa: true, sem foto do artista). Pendentes na fila: Sonza/gatas, Anitta/Petrúquio (caso de 2020), Latino (decisão do Allan já aberta, não trava). Fila de candidatos novos: faltam 2 para chegar a 3 (E272).
+- Conflito SEO x humor x utilidade pública: nenhum identificado.
+- Lote vet: só rodada de segunda (09/12 não consta lote novo; gerar na segunda 14/12).
+- V31 (capas repetidas, 3 pares): fica com o Executor; nesta rodada sem troca de foto.
+- Ações: E272 (aprovar rascunho Zezé; repor candidatos; conferir slug sem página).
+- Pedido ao Allan: nenhum novo.
+- Status: aprovada pelo Diretor
