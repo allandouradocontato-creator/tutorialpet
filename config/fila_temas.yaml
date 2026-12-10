@@ -508,7 +508,8 @@ temas:
   data: '2026-12-08'
 - termo: rotina de exercicios mentais para caes de raca gigante
   pilar: cuidados_diarios
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-10'
 - termo: como fazer transicao de racao senior para caes idosos
   pilar: alimentacao
   status: rascunho_pronto
@@ -1661,4 +1662,7 @@ temas:
   status: pendente
 - termo: como amolecer racao seca para cachorro idoso sem dentes
   pilar: alimentacao
+  status: pendente
+- termo: como usar petiscos naturais para adestramento de caes adultos
+  pilar: primeiros_passos_filhotes
   status: pendente

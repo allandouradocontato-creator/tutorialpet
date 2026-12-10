@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Exercícios mentais para cachorros gigantes",
+  "gancho_3s": "Seu cachorro gigante quer gastar energia, assiste isso.",
+  "cenas": [
+    {
+      "narracao": "Seu cachorro gigante quer gastar energia, assiste isso.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro gigante destrói tudo?"
+    },
+    {
+      "narracao": "Quinze minutos de treino mental cansam mais que uma caminhada longa.",
+      "visual_busca_banco_livre": "large dog lying on floor looking bored",
+      "texto_na_tela": "Tédio em cães gigantes"
+    },
+    {
+      "narracao": "De manhã, use comedouros interativos para ele comer devagar.",
+      "visual_busca_banco_livre": "large dog eating from puzzle feeder",
+      "texto_na_tela": "Manhã: Desafio alimentar"
+    },
+    {
+      "narracao": "À tarde, pratique comandos básicos como sentar e ficar.",
+      "visual_busca_banco_livre": "great dane dog sitting patiently",
+      "texto_na_tela": "Tarde: Foco e comandos"
+    },
+    {
+      "narracao": "À noite, esconda petiscos para ele farejar e relaxar.",
+      "visual_busca_banco_livre": "large dog sniffing searching floor",
+      "texto_na_tela": "Noite: Relaxamento olfativo"
+    },
+    {
+      "narracao": "O estímulo mental ajuda muito, mas não substitui o passeio.",
+      "visual_busca_banco_livre": "mastiff dog chewing large tough toy",
+      "texto_na_tela": "Brinquedos seguros e resistentes"
+    },
+    {
+      "narracao": "[thoughtful] Consulte sempre o médico-veterinário antes de mudar a rotina.",
+      "visual_busca_banco_livre": "giant breed dog sleeping calmly",
+      "texto_na_tela": "Consulte o veterinário"
+    }
+  ],
+  "chamada_final": "Quer aprender mais? Tem muito conteúdo no tutorialpet.com.br, vem com a gente. [warmly] Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "caesgigantes",
+    "enriquecimentomental",
+    "cachorrogigante",
+    "adestramentopositivo",
+    "caesdegrandeporte"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu cachorro gigante destrói tudo por puro tédio?\n\n📖 Artigo completo: https://tutorialpet.com.br/rotina-de-exercicios-mentais-para-caes-de-raca-gigante\n\n#caesgigantes #enriquecimentomental #cachorrogigante #adestramentopositivo #caesdegrandeporte",
+  "slug": "rotina-de-exercicios-mentais-para-caes-de-raca-gigante",
+  "molde_gancho": "abertura_chamada_direta",
+  "cta_indice": 6
+}
