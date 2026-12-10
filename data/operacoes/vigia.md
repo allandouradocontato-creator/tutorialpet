@@ -1,14 +1,14 @@
-# Vigia de Rotinas — Dados até 2026-12-10 07:20 (Fortaleza)
-CORRIGI: 3 | PRECISO DO ALLAN: 1 | Rotinas falhando hoje: 2 (meta zero)
-| rotina | estado | último run | problema | correção |
+# Vigia de Rotinas — Dados até 2026-12-10 11:30 (Fortaleza)
+CORRIGI: 0 | PRECISO DO ALLAN: 1 | Rotinas falhando hoje: 2 (meta zero)
+| rotina | estado | último run | problema | idade do último resultado / correção |
 |---|---|---|---|---|
-| Diretor de Conteúdo e Blog | FALHA | 30/11 FAILED ACCESS_DENIED | não rodou 03/12 e 07/12; próximo 10/12 11:37 F | fire_trigger bloqueado (regra auto); decide o Allan |
-| Estrategista de Redes v2 | FALHA | 30/11 FAILED ACCESS_DENIED | próximo 14/12 | idem |
-| Medidor de Testes / Vigia comentários | ok | SUCCEEDED 10/12 | E271 (device_absent) já voltou | E271 encerrada |
-| Demais 11 ativas | ok | SUCCEEDED | - | - |
-| Desligadas por decisão antiga | off | - | Executor, Humorista etc. | sem ação |
-| fabrica.yml | verde | 10/12 00:18Z | idade 10 h | issues antigas fechadas |
-| publicar_blog.yml | verde | 10/12 09:46Z | idade 1 h | issues #53-#91 fechadas (E34: home 200) |
-| Blog | ok | 1 artigo hoje 09:52Z | AdSense: capa repetida (4 grupos), buraco 25/11-08/12 histórico | V31 aberta |
-| FB / IG / TikTok | ok | FB 09/12 21:59Z, IG 14:02Z, TT 17:20Z | idade 12/20/17 h; TikTok 2 agendados nas próximas 24 h (teto Buffer) | E268 |
-| Posts em erro (Zernio) | 8 antigos | nov | mídia não encontrada, sem novos | nenhuma |
+| Diretor de Conteúdo e Blog | FALHA | 30/11 FAILED ACCESS_DENIED | próxima 10/12 11:37 F (cron normal) | fire_trigger bloqueado (regra auto); decide o Allan |
+| Estrategista de Redes v2 | FALHA | 30/11 FAILED ACCESS_DENIED | próxima 14/12 | idem |
+| Demais ativas (Agendador, Operador, Auditor, Diretores, Medidor, Vigias, Segurança, Rotina 1+1) | ok | SUCCEEDED 09-10/12 | - | - |
+| Desligadas por decisão antiga | off | - | - | sem ação |
+| fabrica.yml | verde | 10/12 10:52Z | - | idade 3,5 h |
+| publicar_blog.yml | verde | 10/12 09:46Z | - | idade 4,5 h |
+| Blog | ok | 1 artigo hoje 09:52Z (piso 1/dia) | AdSense 2 FALHA: capa repetida (4 grupos), buraco 25/11-08/12 (histórico) | V31 aberta |
+| FB / IG / TikTok | ok | FB/IG publicados 09-10/12; TikTok 10/12 13:47Z | >=10 posts agendados FB/IG e 7 TikTok nas próximas dias | idade <24 h |
+| Posts em erro (Zernio) | 8 antigos | mídia não encontrada | sem novos; Buffer sem erro | nenhuma |
+| Issues abertas | #52 #85 (SAUDE automáticas) | - | sem 'falhou/nao publicou' | - |
