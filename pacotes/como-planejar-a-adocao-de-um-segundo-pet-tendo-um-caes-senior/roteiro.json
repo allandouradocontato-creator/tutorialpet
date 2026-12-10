@@ -1,0 +1,48 @@
+{
+  "titulo_video": "Como Adotar um Segundo Pet Tendo um Cão Sênior",
+  "gancho_3s": "4 coisas que ninguém te conta sobre cachorro idoso.",
+  "cenas": [
+    {
+      "narracao": "4 coisas que ninguém te conta sobre cachorro idoso.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro idoso aceita outro?"
+    },
+    {
+      "narracao": "[warmly] Quer trazer outro bichinho, mas já tem um cachorro idoso em casa?",
+      "visual_busca_banco_livre": "senior dog sleeping on rug close up",
+      "texto_na_tela": "Novo pet com cão idoso?"
+    },
+    {
+      "narracao": "[thoughtful] Primeiro, faça um check-up no veterinário pra checar as dores e limites dele.",
+      "visual_busca_banco_livre": "senior dog walking slowly grass",
+      "texto_na_tela": "Consulte o veterinário"
+    },
+    {
+      "narracao": "[short pause] Na escolha, prefira um mais calmo ou adulto, com energia parecida.",
+      "visual_busca_banco_livre": "calm adult dog sitting looking around",
+      "texto_na_tela": "Escolha energia compatível"
+    },
+    {
+      "narracao": "Em casa, crie um cantinho exclusivo pro mais velho descansar e separe os potes.",
+      "visual_busca_banco_livre": "dog resting in cozy dog bed",
+      "texto_na_tela": "Cantinho exclusivo e seguro"
+    },
+    {
+      "narracao": "[smiling] E faça o primeiro encontro em território neutro, ao ar livre e com calma.",
+      "visual_busca_banco_livre": "two dogs sniffing each other grass park",
+      "texto_na_tela": "Primeiro encontro neutro"
+    }
+  ],
+  "chamada_final": "[warmly] Manda pra aquele amigo que acabou de adotar um pet, ele vai agradecer! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#caoidoso",
+    "#caosenior",
+    "#adocaoperfeita",
+    "#adocaoconsciente",
+    "#bemestaranimal"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nQuer adotar outro pet, mas já tem um cão idoso em casa?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-planejar-a-adocao-de-um-segundo-pet-tendo-um-caes-senior\n\n#caoidoso #caosenior #adocaoperfeita #adocaoconsciente #bemestaranimal",
+  "slug": "como-planejar-a-adocao-de-um-segundo-pet-tendo-um-caes-senior",
+  "molde_gancho": "abertura_lista_ninguem_conta",
+  "cta_indice": 5
+}
