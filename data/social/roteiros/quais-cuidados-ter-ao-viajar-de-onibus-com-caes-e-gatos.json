@@ -1,0 +1,41 @@
+{
+  "titulo_video": "Como viajar de ônibus com cachorro ou gato",
+  "gancho_3s": "Vai viajar de ônibus com seu pet? Não seja barrado no embarque!",
+  "cenas": [
+    {
+      "narracao": "Primeiro, tenha em mãos a carteira com a vacina antirrábica em dia e o atestado sanitário emitido pelo veterinário.",
+      "visual_busca_banco_livre": "dog sitting looking attentively",
+      "texto_na_tela": "Vacina e atestado sanitário"
+    },
+    {
+      "narracao": "O animal deve viajar dentro de uma caixa de transporte resistente, ventilada e à prova de vazamentos durante todo o percurso.",
+      "visual_busca_banco_livre": "cat inside carrier looking through mesh",
+      "texto_na_tela": "Caixa de transporte adequada"
+    },
+    {
+      "narracao": "Para evitar vômitos e enjoos na estrada, faça jejum alimentar de três a seis horas. Nunca use remédios sem indicação veterinária.",
+      "visual_busca_banco_livre": "dog resting head on paws sleepy",
+      "texto_na_tela": "Jejum alimentar de 3 a 6 horas"
+    },
+    {
+      "narracao": "Nas paradas da viagem, desça com o cachorro utilizando guia e peitoral bem ajustados para ele se aliviar.",
+      "visual_busca_banco_livre": "dog wearing harness standing on grass",
+      "texto_na_tela": "Passeio na guia durante paradas"
+    },
+    {
+      "narracao": "Com gatos o cuidado é redobrado: nunca abra a caixa de transporte em áreas abertas na estrada para evitar fugas.",
+      "visual_busca_banco_livre": "cat looking scared wide eyes close up",
+      "texto_na_tela": "Nunca abra a caixa do gato"
+    }
+  ],
+  "chamada_final": "Salve este vídeo para planejar a próxima viagem com seu melhor amigo!",
+  "hashtags": [
+    "#viagemcompet",
+    "#cachorro",
+    "#gatos",
+    "#dicaspet",
+    "#viagemdeonibus"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nVai viajar de ônibus com seu pet? Não seja barrado no embarque!\n\n📖 Artigo completo: https://tutorialpet.com.br/quais-cuidados-ter-ao-viajar-de-onibus-com-caes-e-gatos\n\n#viagemcompet #cachorro #gatos #dicaspet #viagemdeonibus",
+  "slug": "quais-cuidados-ter-ao-viajar-de-onibus-com-caes-e-gatos"
+}
