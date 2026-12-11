@@ -133,3 +133,9 @@
 1. **"Dia ou noite: quando seu gato apronta mais?" (enquete de 1 palavra, Reel FB)** — liga ao tema gato que mais rendeu; resposta fácil. Risco: baixo. Custo: baixo.
 2. **"Primeira semana do pet adotado" (série numerada, 3 Reels)** — adoção já atrai (ansiedade de separação FB 210); motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
 3. **"Foto do pet dormindo em posição estranha" (UGC no FB)** — tutor comenta/posta, página responde com 1 curiosidade. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
+| 2026-12-11 09:30 | Diretor de Audiência | SEM MUDANÇA: FB 19 (+0), IG 10 (+0), TikTok sem dado (banido/E184); terceiro 0, DM 0; Operador 07:44 ok (FB 3/3, IG 3/3, TikTok 2/3; E274 Buffer sem upload aberta); ficha 2026-12-10 vale, corte 12/12 mantido (FB >= 21 ou terceiro, senão série "Parte 1/2" de gato); add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 11/12/2026
+1. **"Seu gato derruba coisas da mesa de propósito?" (enquete sim/não, Reel FB)** — comportamento de gato é o tema que mais rende; resposta de 1 palavra. Risco: baixo. Custo: baixo.
+2. **"Mitos de gato — verdade ou mito?" (série numerada, 3 Reels)** — formato de fácil comentário e motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
+3. **"Qual o lugar favorito do seu pet na casa?" (UGC no FB)** — tutor comenta, página responde com 1 curiosidade. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
