@@ -60,7 +60,7 @@ imagem_fonte: ia-flux
 imagem_fotografo: Tutorial Pet (imagem gerada por IA)
 imagem_fotografo_url: https://www.tutorialpet.com.br
 imagem_url_pagina: https://www.tutorialpet.com.br
-imagem_selecionada_em: '2026-12-11T18:27:49+00:00'
+imagem_selecionada_em: '2026-12-11T22:25:26+00:00'
 ---
 
 # Como acostumar gato adulto com coleira e passeio externo: guia prático
