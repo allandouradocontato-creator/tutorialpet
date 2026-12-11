@@ -56,11 +56,11 @@ sugestoes_links_internos:
   aplicar_somente_se: o artigo de destino já estiver publicado no site
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-acostumar-gato-adulto-com-coleira-e-passeio-externo.jsonld.json
 imagem_capa: imagens/como-acostumar-gato-adulto-com-coleira-e-passeio-externo.jpg
-imagem_fonte: pexels
-imagem_fotografo: Nathan J Hilton
-imagem_fotografo_url: https://www.pexels.com/@nathanjhilton
-imagem_url_pagina: https://www.pexels.com/photo/close-up-portrait-of-a-ginger-tabby-cat-32762928/
-imagem_selecionada_em: '2026-12-08T22:04:04+00:00'
+imagem_fonte: ia-flux
+imagem_fotografo: Tutorial Pet (imagem gerada por IA)
+imagem_fotografo_url: https://www.tutorialpet.com.br
+imagem_url_pagina: https://www.tutorialpet.com.br
+imagem_selecionada_em: '2026-12-11T18:27:49+00:00'
 ---
 
 # Como acostumar gato adulto com coleira e passeio externo: guia prático
