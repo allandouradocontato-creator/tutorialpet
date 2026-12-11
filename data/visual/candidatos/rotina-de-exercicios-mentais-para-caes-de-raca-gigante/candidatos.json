@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 30810891,
+    "url_download": "https://images.pexels.com/photos/30810891/pexels-photo-30810891.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/golden-retriever-portrait-outdoors-in-nature-30810891/",
+    "fotografo": "Masood Aslami",
+    "fotografo_url": "https://www.pexels.com/@masoodaslami",
+    "largura": 7008,
+    "altura": 4672,
+    "query": "giant dog breed close up portrait",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/rotina-de-exercicios-mentais-para-caes-de-raca-gigante/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 39740974,
+    "url_download": "https://images.pexels.com/photos/39740974/pexels-photo-39740974.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-portrait-of-a-mastiff-dog-in-sepia-tone-39740974/",
+    "fotografo": "Bil Hinton",
+    "fotografo_url": "https://www.pexels.com/@bil-hinton-62574525",
+    "largura": 3381,
+    "altura": 2258,
+    "query": "giant dog breed close up portrait",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/rotina-de-exercicios-mentais-para-caes-de-raca-gigante/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 30121083,
+    "url_download": "https://images.pexels.com/photos/30121083/pexels-photo-30121083.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/portrait-of-bernese-mountain-dog-by-a-window-30121083/",
+    "fotografo": "massimo trovati",
+    "fotografo_url": "https://www.pexels.com/@massimo-trovati-2148224759",
+    "largura": 3872,
+    "altura": 2592,
+    "query": "giant dog breed close up portrait",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/rotina-de-exercicios-mentais-para-caes-de-raca-gigante/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 8368960,
+    "url_download": "https://images.pexels.com/photos/8368960/pexels-photo-8368960.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-photo-of-a-dog-on-leash-8368960/",
+    "fotografo": "Saeed Khokhar",
+    "fotografo_url": "https://www.pexels.com/@vip-foto",
+    "largura": 4288,
+    "altura": 2848,
+    "query": "giant dog breed close up portrait",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/rotina-de-exercicios-mentais-para-caes-de-raca-gigante/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 33291180,
+    "url_download": "https://images.pexels.com/photos/33291180/pexels-photo-33291180.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/majestic-kangal-dog-relaxing-outdoors-33291180/",
+    "fotografo": "Dogs Devotion",
+    "fotografo_url": "https://www.pexels.com/@dogs-devotion-452612438",
+    "largura": 5796,
+    "altura": 3870,
+    "query": "giant dog breed close up portrait",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/rotina-de-exercicios-mentais-para-caes-de-raca-gigante/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 11740792,
+    "url_download": "https://images.pexels.com/photos/11740792/pexels-photo-11740792.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/dogs-playing-while-lying-on-the-grass-11740792/",
+    "fotografo": "Magda Ehlers",
+    "fotografo_url": "https://www.pexels.com/@magda-ehlers-pexels",
+    "largura": 4325,
+    "altura": 2803,
+    "query": "large dog solving puzzle toy solo",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/rotina-de-exercicios-mentais-para-caes-de-raca-gigante/5.jpg"
+  }
+]
