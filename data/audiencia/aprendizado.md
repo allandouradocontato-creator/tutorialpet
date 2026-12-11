@@ -82,3 +82,9 @@
 10/12/2026 | FB/IG/TikTok | banho semanal (43 s) | "Banho toda semana faz bem pro seu cachorro?" | FB 214 / IG 73 / TikTok 146 (3,6 s) | FB 200+, IG e TikTok <200: não repetir no IG/TikTok
 10/12/2026 | FB/IG/TikTok | gato idoso dorme (40 s) | "Seu gato dorme o dia todo?" | FB 274 / IG 78 / TikTok 87 | FB 200+, IG/TikTok <200: não repetir gancho (já usado em 12/11)
 10/12/2026 | FB/IG | cachorro chora ao sair (42 s) | "Seu cachorro chora ou destrói coisas quando você sai?" | FB 210 / IG 117 (skip 67%) | FB 200+, IG <200; padrão do mês: FB ~200-480, IG ~70-130
+
+11/12/2026 | FB/IG/TikTok | banho semanal (09/12) | "Banho toda semana faz bem pro seu cachorro?" | FB 223 / IG 78 / TikTok 167 (4,8 s) | FB 200+, IG e TikTok <200: não repetir gancho no IG/TikTok
+11/12/2026 | FB/IG/TikTok | gato idoso dorme (09/12) | "Seu gato dorme o dia todo?" | FB 282 / IG 113 / TikTok 271 (4,8 s, 20 curtidas) | FB e TikTok 200-999: ok, mas gancho já usado duas vezes, não repetir; melhor TikTok do período; gato segue à frente de cachorro (n pequeno, direção)
+11/12/2026 | FB/IG | cachorro chora ao sair (09/12) | "Seu cachorro chora ou destrói coisas quando você sai?" | FB 212 / IG 117 | FB 200+, IG <200: não repetir no IG
+11/12/2026 | FB/IG/TikTok | condomínio e caminha ortopédica (10/12, <24 h) | "Proibir pet no condomínio é permitido?" / "Cachorro grande precisa de suporte..." | cond FB 206 / IG 31 / TT 180; caminha FB 95 / IG 61 / TT 47 (1,7 s) | sem fechamento (<24 h); tempo médio do TikTok caiu para 1,7 s na caminha (produto): leitura em 12/12
+11/12/2026 | FB/IG | gato adulto adoção (extra, reaproveitado) | "Adotar gato dá muito trabalho?" | agendado FB 14:00 / IG 15:00 | decisão de 16/11 (adoção de gato = FB 406); leitura em 12/12

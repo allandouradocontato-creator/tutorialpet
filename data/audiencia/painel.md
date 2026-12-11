@@ -191,3 +191,15 @@ Meta: IG 10/500 = 2%; FB 19. TikTok 1.000: sem leitura, ficha para a sessão PC.
 Views 24 h+ (Zernio/Buffer): gato madrugada 08/12 FB 483 (7,6 s, 19 curtidas, 2 seguidores) | IG 132 (7,5 s) | TikTok 240 (8,65 s, 26 curtidas); grama 08/12 FB 134 | IG 99; banho 09/12 FB 214 | IG 73 | TikTok 146 (3,6 s); gato dorme 09/12 FB 274 | IG 78 | TikTok 87 (3,5 s); cachorro chora 09/12 FB 210 | IG 117 (skip 67%).
 Fila hoje (Agendador, URL 200 conferida): TikTok 10:45 condomínio e 19:50 caminha ortopédica; FB/IG condomínio e caminha (2 de 3). 3º vídeo do dia NÃO agendado: sem estoque verificável (git fetch da branch media estoura o tempo na nuvem) e Buffer TikTok em 8/10.
 Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados.
+
+## Rodada 11/12 07:44 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no TikTok Studio via PC). (2) Buffer MCP sem permissão de upload (upload_asset: "requires additional permissions"): não dá para criar o extra de TikTok de hoje; reconectar o Buffer com escrita de mídia ou o Agendador cria. (3) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados. (4) add_repo indisponível nesta sessão; usei o clone local já em main (3818d86).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 19 | 0 (18 → 19 em 10/12; 14 → 19 desde 16/11) |
+| Instagram | 10 (148 posts) | 0 (9 → 10 em 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 19; TikTok sem leitura.
+Views 24 h+: banho 09/12 FB 223 | IG 78 | TikTok 167 (4,8 s); gato dorme 09/12 FB 282 | IG 113 | TikTok 271 (4,8 s, 20 curtidas; melhor TikTok do período); chora/destrói 09/12 FB 212 | IG 117. Menos de 24 h: condomínio 10/12 FB 206 | IG 31 | TikTok 180; caminha 10/12 FB 95 | IG 61 | TikTok 47.
+Fila hoje (Fortaleza): FB 10:00 artrose gato (Agendador) | EXTRA FB 14:00 gato adulto, 47 s (Zernio 6b1bd426eaad425c798fa6cd, agendado 13:59:54) | FB 19:00 costelas gato | IG 11:00 artrose | EXTRA IG 15:00 (6b1bd42901ba5d2b50af41cb, 14:59:57) | IG 19:00 costelas | TikTok 10:45 artrose + 19:30 costelas (Agendador). Extra TikTok 14:20: NÃO criado (Buffer sem permissão de upload). Total: FB 3 de 3, IG 3 de 3, TikTok 2 de 3. Teto Buffer: 6 de 10 agendados (11/12 a 13/12).
+Extra = pacote aprovado de 16/11 reaproveitado (>7 dias, Opção B da E258) com legenda nova sem preço, sem "cachorro", @vetnatasha e pergunta sim/não; URL do vídeo 200, artigo 200. Ressalva dos quadros: gatinhos meio de rua no começo e um quadro escuro aos 30 s.

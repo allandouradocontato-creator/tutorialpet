@@ -43,3 +43,5 @@ Ver o status da conta no app (item 0) e dizer se há aviso. Isso decide se o "ir
 08/12/2026 | tema para fila_temas (só proposta) | "cachorro come grama: quando é hábito e quando procurar veterinário" já tem pacote; propor série de gato (miar de madrugada já no ar) e "cachorro idoso cansa rápido" (melhor TikTok 17/11: 470 views)
 
 09/12/2026 | tema para fila_temas (só proposta; quem edita é a fábrica) | "gato mia de madrugada" deu FB 354: propor série de comportamento de gato (gato acorda o tutor de manhã, gato derruba objetos, gato lambe plástico); conferir se já existem antes da fábrica produzir
+
+11/12/2026 | tema para fila_temas (só proposta; quem edita é a fábrica) | série "gato adulto adotado": "gato adulto adotado esconde-se nos primeiros dias: o que é normal" e "como apresentar o gato adulto à casa em 3 passos" (adoção de gato é o que mais rendeu no FB); conferir pacote existente antes de produzir
