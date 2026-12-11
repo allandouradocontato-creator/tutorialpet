@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como Acabar com o Ciúme Entre Cão e Gato",
+  "gancho_3s": "Você já parou pra pensar que eles disputam você?",
+  "cenas": [
+    {
+      "narracao": "Você já parou pra pensar que eles disputam você?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro tem ciúme do gato?"
+    },
+    {
+      "narracao": "[thoughtful] Seu cachorro sempre interrompe quando você chega perto do gato?",
+      "visual_busca_banco_livre": "dog looking alert sitting indoors",
+      "texto_na_tela": "Ciúmes entre cão e gato?"
+    },
+    {
+      "narracao": "Isso não é birra: na biologia, é disputa direta por um recurso valioso, que é você.",
+      "visual_busca_banco_livre": "cat staring directly at camera",
+      "texto_na_tela": "Disputa por recursos"
+    },
+    {
+      "narracao": "[short pause] Pra desarmar a tensão, recompense os dois juntos quando estiverem calmos.",
+      "visual_busca_banco_livre": "cat sitting high on cat tree",
+      "texto_na_tela": "Associação positiva"
+    },
+    {
+      "narracao": "Alimente o gato em lugares altos, evitando a pressão e invasão do cachorro.",
+      "visual_busca_banco_livre": "cat eating food from bowl on shelf",
+      "texto_na_tela": "Comida sem pressão visual"
+    },
+    {
+      "narracao": "[softly] Nunca puna rosnados ou bufos; só redirecione o cachorro pra outro cômodo com um brinquedo.",
+      "visual_busca_banco_livre": "dog chewing colorful toy on floor",
+      "texto_na_tela": "Redirecione sem broncas"
+    },
+    {
+      "narracao": "[thoughtful] Se esses atritos continuarem, procure a orientação de um médico-veterinário comportamentalista.",
+      "visual_busca_banco_livre": "dog resting calmly on dog bed",
+      "texto_na_tela": "Consulte um médico-veterinário"
+    }
+  ],
+  "chamada_final": "[warmly] Me conta nos comentários: qual a sua maior dúvida com o seu pet? A gente responde! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#caesegatos",
+    "#comportamentoanimal",
+    "#gatos",
+    "#cachorros",
+    "#convivenciapet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu cachorro sempre invade o espaço quando você faz carinho no gato?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-lidar-com-ciumes-entre-caes-adultos-e-gatos-residentess\n\n#caesegatos #comportamentoanimal #gatos #cachorros #convivenciapet",
+  "slug": "como-lidar-com-ciumes-entre-caes-adultos-e-gatos-residentess",
+  "molde_gancho": "abertura_pensar",
+  "cta_indice": 7
+}
