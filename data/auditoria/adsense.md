@@ -1,4 +1,4 @@
-# Auditoria AdSense (2026-12-11)
+# Auditoria AdSense (2026-12-12)
 
 | Item | Resultado | Detalhe |
 |---|---|---|
@@ -10,13 +10,13 @@
 | robots.txt nao bloqueia Mediapartners/Google | PASSA |  |
 | sitemap.xml | PASSA |  |
 | volume >= 30 artigos | PASSA | 155 artigos |
-| ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-10 (1 dias) |
+| ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-10 (2 dias) |
 | sem buracos > 3 dias nos ultimos 30 dias | FALHA | buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] |
 | artigos >= 900 palavras | PASSA | 0 curtos: [] |
 | estrutura com >= 3 subtitulos | PASSA | [] |
 | meta description em todos | PASSA | [] |
 | autoria/assinatura visivel | PASSA | [] |
-| capa unica por artigo | FALHA | 8 artigos em 4 grupos repetidos |
+| capa unica por artigo | FALHA | 6 artigos em 3 grupos repetidos |
 | sem capa proibida (agressiva) | PASSA | [] |
 | todos com capa | PASSA | [] |
 | artigos de saude citam veterinario | PASSA | [] |
@@ -28,4 +28,4 @@
 
 ## Corrigir (2)
 - **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
-- **capa unica por artigo**: 8 artigos em 4 grupos repetidos -> refazer por tema (config/capas_refazer.txt)
+- **capa unica por artigo**: 6 artigos em 3 grupos repetidos -> refazer por tema (config/capas_refazer.txt)
