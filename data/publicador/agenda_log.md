@@ -1,3 +1,4 @@
 2026-10-30 14:00 | como-escolher-carrinho-de-passeio-para-cachorro-idoso | FB 31/10 14:00 6ae47e175ee788b7fc74209a; IG 31/10 15:00 6ae47e195ee788b7fc7420ab; TikTok 31/10 20:20 6ae47e1be972705505576cde (novo, nao evergreen)
 2026-11-13 08:25 (Fortaleza) | como-ensinar-comandos-basicos-para-adotados-adultos-resgatados | FB 14/11 10:00 Zernio 6af6f32d1776395f29857b1d; IG 14/11 11:00 Zernio 6af6f32dcdd5615a9e9b63d1; TikTok NAO agendado (Buffer: conta TikTok banida desde 10/11) (video fixado no commit 70545be)
 2026-12-08T12:20-03:00 agendador: hoje cobertos (gato-miando, Buffer); 09/12 coberto com evergreen banho (Zernio FB/IG + Buffer TikTok); 10/12 sem pacote pronto
+2026-12-12T12:21-03:00 agendador: como-cadastrar-microchip-de-cachorro-no-banco-de-dados | 14/12 turno A: FB 10:00 Zernio 6b1d6667e2ffc21777f954bf; IG 11:00 Zernio 6b1d666ab57ba0d2f273f9f9; TikTok 10:20 Buffer 6b1d666ce4127730e16b83c7 | estoque: 12/12 FB/IG 2 + TikTok 1; 13/12 2/2/2; 14/12 1/1/1
