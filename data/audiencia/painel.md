@@ -203,3 +203,16 @@ Meta: IG 10/500 = 2%; FB 19; TikTok sem leitura.
 Views 24 h+: banho 09/12 FB 223 | IG 78 | TikTok 167 (4,8 s); gato dorme 09/12 FB 282 | IG 113 | TikTok 271 (4,8 s, 20 curtidas; melhor TikTok do período); chora/destrói 09/12 FB 212 | IG 117. Menos de 24 h: condomínio 10/12 FB 206 | IG 31 | TikTok 180; caminha 10/12 FB 95 | IG 61 | TikTok 47.
 Fila hoje (Fortaleza): FB 10:00 artrose gato (Agendador) | EXTRA FB 14:00 gato adulto, 47 s (Zernio 6b1bd426eaad425c798fa6cd, agendado 13:59:54) | FB 19:00 costelas gato | IG 11:00 artrose | EXTRA IG 15:00 (6b1bd42901ba5d2b50af41cb, 14:59:57) | IG 19:00 costelas | TikTok 10:45 artrose + 19:30 costelas (Agendador). Extra TikTok 14:20: NÃO criado (Buffer sem permissão de upload). Total: FB 3 de 3, IG 3 de 3, TikTok 2 de 3. Teto Buffer: 6 de 10 agendados (11/12 a 13/12).
 Extra = pacote aprovado de 16/11 reaproveitado (>7 dias, Opção B da E258) com legenda nova sem preço, sem "cachorro", @vetnatasha e pergunta sim/não; URL do vídeo 200, artigo 200. Ressalva dos quadros: gatinhos meio de rua no começo e um quadro escuro aos 30 s.
+
+## Rodada 12/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no TikTok Studio via PC). (2) Buffer MCP sem permissão de upload (E274): extra de TikTok de hoje NÃO criado. (3) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados. (4) add_repo indisponível nesta sessão; usei o clone local, main atualizada (5a757a7).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 19 | 0 (parado em 19 desde 10/12; 14 → 19 desde 16/11) |
+| Instagram | 10 (151 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 19; TikTok sem leitura.
+Views 24 h+ (Zernio/Buffer): caminha ortopédica 10/12 FB 114 | IG 69 (skip 61%) | TikTok 328 (20 curtidas, 1 compart.; melhor TikTok do período) | condomínio 10/12 FB 206 | IG 37 | TikTok 214.
+Menos de 24 h (parcial): gato adulto adoção 11/12 FB 293 | IG 114 | artrose gato 11/12 FB 277 | IG 80 | TikTok 144 | costelas gato 11/12 FB 272 | IG 126 | TikTok 65.
+Hoje (Fortaleza): FB 09:58 filhote/peitoral (Agendador) | EXTRA FB 13:59 gato sedentário, 38 s (Zernio 6b1d256be5e7f3c8aa42a575) | FB 18:58 raspar pelo (Agendador) | IG peitoral e raspar pelo (Agendador, horários dentro da grade) | EXTRA IG 14:59 (6b1d256ee5e7f3c8aa42a57c) | TikTok 10:45 peitoral + 19:30 raspar pelo (Buffer, Agendador). FB 3 de 3, IG 3 de 3, TikTok 2 de 3. Teto Buffer: 4 de 10 agendados (12/12 a 13/12).
+Extra = pacote da media (como-fazer-o-gato-se-exercitar...), vídeo 200, artigo 200, quadros conferidos (gatos domésticos; ressalva: gato branco ao ar livre no 1º quadro e gatinhos), legenda nova sem preço, @vetnatasha, pergunta sim/não. Reprovei o pacote "exercícios mentais gato idoso" (gancho fala de gato idoso mas mostra filhotes de rua) e o da fonte de água (gancho de 12 palavras).

@@ -88,3 +88,9 @@
 11/12/2026 | FB/IG | cachorro chora ao sair (09/12) | "Seu cachorro chora ou destrói coisas quando você sai?" | FB 212 / IG 117 | FB 200+, IG <200: não repetir no IG
 11/12/2026 | FB/IG/TikTok | condomínio e caminha ortopédica (10/12, <24 h) | "Proibir pet no condomínio é permitido?" / "Cachorro grande precisa de suporte..." | cond FB 206 / IG 31 / TT 180; caminha FB 95 / IG 61 / TT 47 (1,7 s) | sem fechamento (<24 h); tempo médio do TikTok caiu para 1,7 s na caminha (produto): leitura em 12/12
 11/12/2026 | FB/IG | gato adulto adoção (extra, reaproveitado) | "Adotar gato dá muito trabalho?" | agendado FB 14:00 / IG 15:00 | decisão de 16/11 (adoção de gato = FB 406); leitura em 12/12
+
+12/12/2026 | FB/IG/TikTok | caminha ortopédica cachorro grande (produto, 10/12) | "Cachorro grande precisa de suporte de verdade..." | FB 114 / IG 69 (skip 61%) / TikTok 328 (20 curtidas) | FB/IG <200: não repetir; TikTok 200-999: repetir 1x com ajuste só no TikTok (outro tema de cachorro grande/idoso, não produto: produto no máx. 1/semana); n=1, direção
+12/12/2026 | FB/IG/TikTok | condomínio e pets (10/12) | "Proibir pet no condomínio é permitido?" | FB 206 / IG 37 / TikTok 214 | FB e TikTok 200-999: ok, mas IG 37 (<200): não repetir gancho no IG; tema de direito do tutor serve a FB/TikTok
+12/12/2026 | FB/IG | gato adulto adoção (11/12, ~17 h) | "Adotar gato dá muito trabalho?" | FB 293 / IG 114 | leitura parcial: FB 200-999 de novo (adoção de gato = FB ~290-400); fechamento 13/12
+12/12/2026 | FB/IG/TikTok | artrose gato / costelas gato idoso (11/12, <24 h) | ganchos de dor do tutor de gato idoso | artrose FB 277 / IG 80 / TT 144; costelas FB 272 / IG 126 / TT 65 | parcial: gato idoso FB 270-280 estável; TikTok 65-144 (<200: não repetir); fechamento 13/12
+12/12/2026 | FB/IG | gato sedentário (extra, 38 s) | "Seu gato só vive deitado?" | agendado FB 13:59 / IG 14:59 | leitura 13/12; tema vizinho de gato idoso dorme (FB 274-282)

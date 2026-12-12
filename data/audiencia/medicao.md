@@ -212,3 +212,6 @@ Seguidores (Zernio até 14/11): FB 14, IG 8; TikTok 36 (12/11, banido). Molde ga
 
 ## 16/11/2026 09:17 (Diretor de Audiência)
 Seguidores (Zernio 16/11 07:37Z): FB 14 (parado desde 06/11), IG 9 (+1 desde 14/11, n=1 NEUTRO). Comentário de terceiro 0, DM 0, contatos ManyChat 0. TikTok 36 (12/11, banido). Teste da pergunta de 1 palavra segue até 18/11 (E256/E259).
+
+## 12/12/2026 07:55 (Operador de Audiência, E269)
+Seguidores (Zernio 12/12): FB 19 (16/11: 14; 09/12: 18; +1 em 10/12), IG 10 (+1 em 09/12), TikTok SEM DADO (Buffer). Comentário de terceiro 0 em todos os posts lidos (FB/IG/TikTok), DM 0. Veredito 09-12/12: FB GANHOU (+5 desde 16/11, 2 follows atribuídos ao gato madrugada 354/483 views); IG NEUTRO (+1, views 30-130, skip 55-67%); TikTok sem número de seguidor (views 65-337). n pequeno: direção, não causa.
