@@ -1,6 +1,6 @@
 {
   "slug": "como-cadastrar-microchip-de-cachorro-no-banco-de-dados",
-  "status": "aprovado",
+  "status": "agendado",
   "criado_em": "2026-12-12T02:36:30+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/como-cadastrar-microchip-de-cachorro-no-banco-de-dados",
   "voz": {
@@ -27,5 +27,20 @@
     ],
     "em": "2026-12-12T02:38:02+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendado_em": "2026-12-12T12:21:00-03:00",
+  "agendamento": {
+    "facebook": {
+      "zernio_id": "6b1d6667e2ffc21777f954bf",
+      "para": "2026-12-14T10:00:00-03:00"
+    },
+    "instagram": {
+      "zernio_id": "6b1d666ab57ba0d2f273f9f9",
+      "para": "2026-12-14T11:00:00-03:00"
+    },
+    "tiktok": {
+      "buffer_id": "6b1d666ce4127730e16b83c7",
+      "para": "2026-12-14T10:20:00-03:00"
+    }
+  }
 }
