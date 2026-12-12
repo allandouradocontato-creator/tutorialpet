@@ -25,3 +25,4 @@ Skill: biblioteca/habilidades/decifrador_algoritmo.md (v2, 22/10/2026). Uma linh
 2026-11-14 | decifrador: skip/seguidor por formato (gato idoso + CTA seguir) | IG +3 só em 13/11, 0 em 14/11; n=1 salto = NEUTRO | mantém molde, mede de novo 15/11
 2026-11-15 | decifrador: seguidor por formato (corte 24 h) | salto de 13/11 não repetiu em 14-15/11; n=1 = ruído | altera: não tratar o molde como campeão
 2026-11-16 | decifrador: seguidor por formato | IG +1 em 16/11 sem Reel atribuível, n=1 = ruído | mantém: não declarar campeão
+2026-12-12 | decifrador: seguidor por formato | gato FB 277-483 vs cachorro 134-214 (n=5), 1 follow em 3 dias = ruído | mantém: tema gato como direção, não declarar campeão

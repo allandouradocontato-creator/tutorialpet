@@ -19,3 +19,4 @@ Skill: biblioteca/habilidades/criativo_venda_low_ticket.md (v2, 22/10/2026). Uma
 2026-11-10 | não aplicável hoje (sem criativo de venda na rodada) | n=0 | mantém
 2026-11-15 | não aplicável hoje (sem criativo de venda na rodada) | n=0 | mantém
 2026-11-16 | não aplicável hoje (sem venda; audiência primeiro) | n=0 | mantém
+2026-12-12 | criativo_venda_low_ticket: sem venda no ar nas legendas; posts antigos 26-30/11 com preço velho R$ 9,90 sinalizados, não repetir | n=5 posts com preço antigo | altera: legenda nova sem preço

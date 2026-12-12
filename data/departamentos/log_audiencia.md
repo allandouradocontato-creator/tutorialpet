@@ -139,3 +139,9 @@
 1. **"Seu gato derruba coisas da mesa de propósito?" (enquete sim/não, Reel FB)** — comportamento de gato é o tema que mais rende; resposta de 1 palavra. Risco: baixo. Custo: baixo.
 2. **"Mitos de gato — verdade ou mito?" (série numerada, 3 Reels)** — formato de fácil comentário e motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
 3. **"Qual o lugar favorito do seu pet na casa?" (UGC no FB)** — tutor comenta, página responde com 1 curiosidade. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
+| 2026-12-12 09:30 | Diretor de Audiência | CORTE 12/12: FB 19 (+1 em 3 dias, meta >=21 não batida), IG 10 (+0), TikTok sem dado (banido); terceiro 0, DM 0; Operador deu GANHOU por janela errada (16/11), vale o critério da ficha = NÃO ATINGIU; gatilho: série "Parte 1/2" de gato 13-15/12 (E278), novo corte 15/12; ficha 2026-12-12_audiencia_rodada.md; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 12/12/2026
+1. **"Gato ou cachorro: quem acorda primeiro?" (enquete binária de 1 palavra, Reel)** — dilema que cada tutor responde em 1 palavra; plano B se a série perder em 15/12. Risco: baixo. Custo: baixo.
+2. **"Parte 1/2: por que o gato amassa pãozinho" (série comportamento, 2 Reels)** — curiosidade com promessa da parte 2; motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
+3. **"Apelido do seu pet" (UGC no FB)** — tutor comenta o apelido, página responde com 1 curiosidade da raça; destrava comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo.

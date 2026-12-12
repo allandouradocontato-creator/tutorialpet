@@ -1,0 +1,12 @@
+# Ficha — audiência 12/12/2026 09:30 (Diretor de Audiência) — DIA DO CORTE
+- Departamento / Diretor / data-hora: Audiência e Redes / Diretor / 12/12 09:30 Fortaleza
+- Assunto e objetivo: audiência real; corte do teste "comportamento de gato" (ficha 2026-12-09). Meta nº 1 TikTok 1.000: sem leitura (banido, E243/E247/E184).
+- Público: tutor adulto de gato/cachorro.
+- Dados (Zernio 12/12 06:40Z): FB 19 (09/12: 18; 16/11: 14), IG 10 (09/12: 10), TikTok SEM DADO. Comentário de terceiro 0 (lista de comentários de 08-11/12 sem nenhum de terceiro; os 2 de 09/12 são do próprio perfil), DM 0 (só 2 conversas antigas; 1 de restaurante, spam, ignorada), contatos ManyChat 0.
+- Pareceres: Operador (E269, 12/12 07:55) deu FB GANHOU por +5 desde 16/11. Estrategista/Vigia comunidade/TikTok: sem parecer de <agente> (rotinas paradas).
+- Divergência e decisão: o Operador mediu contra a janela errada (16/11). O critério escrito na ficha de 09/12 era FB >= 21 ou 1 comentário de terceiro até 12/12; resultado FB 19, terceiro 0 = NÃO ATINGIU. Vale o critério da ficha (Diretor tinha razão: janela de 3 dias, não 26). Veredito: FB NEUTRO-para-PERDEU (+1 em 3 dias, n=1 follow, ruído); IG NEUTRO (+0).
+- DECISÃO: aplicar o gatilho da ficha: de 13/12 em diante, trocar para SÉRIE NUMERADA "Parte 1/2" de COMPORTAMENTO DE GATO (Reels FB+IG; promessa da parte 2 dita no fim; CTA "segue para a parte 2"; pergunta de 1 palavra só se couber). Manter tema gato (FB 277-483 vs cachorro 134-214, n=5, direção). Sem "comenta GUIA", sem preço na legenda (posts de 26-30/11 no FB trazem R$ 9,90/R$ 37 antigos: não mexer em post publicado; só não repetir), sem Fortaleza, sem dose/alegação médica (saúde -> @vetnatasha). Nada ao vivo no ManyChat.
+- Novo corte: 15/12 (3 dias). GANHOU = FB >= 21 ou 1 comentário de terceiro; NEUTRO = FB 20; PERDEU = FB <= 19 e terceiro 0 -> em 15/12 abrir teste de formato diferente (enquete binária de gato/cachorro, ver Ideias) e pedir ao Allan só o que for dele.
+- Textos aprovados: nenhum novo (legendas do Operador sem preço).
+- Ações: E278 (Operador, 13-15/12). Pedido ao Allan: nenhum novo (pendentes já pedidos: TikTok banido E243/E247, Buffer upload E274, chave ElevenLabs E262, ligar PC/Medidor E271).
+- Status: aprovada pelo Diretor

@@ -20,3 +20,4 @@ Skill: biblioteca/habilidades/analise_referencia_viral.md (v2, 22/10/2026). Uma 
 2026-11-10 | referência = atum gato (2,95 s) como molde de T2 | n=2 T2 gato agendados, sem leitura | mantém; NEUTRO
 2026-11-15 | não aplicável hoje (sem referência viral nova; TikTok banido) | n=0 | mantém
 2026-11-16 | não aplicável hoje (sem referência viral nova; TikTok banido) | n=0 | mantém
+2026-12-12 | analise_referencia_viral: sem referência nova lida (sem economia de busca); padrão interno = promessa da parte 2 dita no fim | n=0 referências, n=5 posts internos | mantém
