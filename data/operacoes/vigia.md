@@ -1,5 +1,5 @@
-# Vigia de Rotinas — Dados até 2026-12-12 15:30 (Fortaleza)
-CORRIGI: 0 (nada novo quebrou desde 11:30; 2 artigos no ar hoje, publicar_blog run 48969170180 verde) | PRECISO DO ALLAN: 2 | Rotinas falhando/suspensas hoje: 4 (meta zero)
+# Vigia de Rotinas — Dados até 2026-12-12 19:25 (Fortaleza)
+CORRIGI: 0 (nada novo quebrou desde 19:25; fábrica e publicar_blog verdes, 2 artigos hoje) | PRECISO DO ALLAN: 2 (Estrategista ACCESS_DENIED; 3 vigias suspensos por PC ausente) | Rotinas falhando/suspensas hoje: 4 (meta zero)
 | rotina | estado | último run | problema | idade do último resultado / correção |
 |---|---|---|---|---|
 | Estrategista de Redes v2 | FALHA | 30/11 FAILED ACCESS_DENIED | não rodou 07/12; próxima seg 14/12 07:07 | fire_trigger negado pelo modo auto às 07:19 e 11:19; não repeti às 15:19; ficha V-DISPARO2 aberta; idade 12 dias |
