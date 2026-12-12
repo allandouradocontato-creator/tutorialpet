@@ -1659,7 +1659,8 @@ temas:
   status: pendente
 - termo: como planejar a adocao de um pet senior para familia com criancas
   pilar: adocao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-12'
 - termo: como ensinar o cachorro a nao pular nas visitas
   pilar: comportamento
   status: pendente
@@ -1681,4 +1682,10 @@ temas:
   status: pendente
 - termo: como funciona o sistema de identificacao pet obrigatorio em viagens
   pilar: utilidade_publica
+  status: pendente
+- termo: como higienizar caminhas e brinquedos de cachorro corretamente
+  pilar: cuidados_diarios
+  status: pendente
+- termo: como escolher arranhador vertical ou horizontal para gatos
+  pilar: produtos_compras
   status: pendente
