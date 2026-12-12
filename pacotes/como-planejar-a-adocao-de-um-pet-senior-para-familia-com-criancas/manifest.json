@@ -1,0 +1,31 @@
+{
+  "slug": "como-planejar-a-adocao-de-um-pet-senior-para-familia-com-criancas",
+  "status": "aguardando_revisao",
+  "criado_em": "2026-12-12T11:24:31+00:00",
+  "artigo_url_futura": "https://tutorialpet.com.br/como-planejar-a-adocao-de-um-pet-senior-para-familia-com-criancas",
+  "voz": {
+    "motor": "elevenlabs",
+    "cenas_elevenlabs": 8,
+    "cenas_edge_tts": 0,
+    "voice_id": "iScHbNW8K33gNo3lGgbo",
+    "modelo": "eleven_v4",
+    "stability": 0.26
+  },
+  "guardiao": {
+    "status": "revisar",
+    "problemas": [
+      "2 clipe(s) reaproveitado(s) de vídeos recentes (pexels:39995025, pexels:28829625)"
+    ],
+    "ok": [
+      "sem cenas repetidas no vídeo",
+      "música alternada (starostin-pets-music-dog-cat-puppy-kitty-shelter-background-intro-theme-259661.mp3)",
+      "carimbo da marca disponível e aplicado pela montagem",
+      "CTA diferente dos últimos vídeos",
+      "gancho diferente dos últimos vídeos (abertura_pergunta_numero)",
+      "configuração da voz no padrão (eleven_v4, estabilidade 0.26)",
+      "voz conferida no manifesto: Duda/Marianne (eleven_v4), 8 cenas ElevenLabs, 0 voz grátis",
+      "coerência espécie cachorro: 6/6 quadros conferem"
+    ],
+    "em": "2026-12-12T11:25:18+00:00"
+  }
+}

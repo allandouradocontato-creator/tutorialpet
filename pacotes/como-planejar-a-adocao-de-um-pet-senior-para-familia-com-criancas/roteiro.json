@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como planejar a adocao de um pet senior para familia com criancas",
+  "gancho_3s": "Seu cachorro idoso convive com crianças? Um susto machuca.",
+  "cenas": [
+    {
+      "narracao": "Seu cachorro idoso convive com crianças? Um susto machuca.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Quer adotar um cachorro idoso?"
+    },
+    {
+      "narracao": "[warmly] Cachorros idosos têm um temperamento bem calminho, que combina perfeitamente com a rotina da casa.",
+      "visual_busca_banco_livre": "senior dog lying calm on rug",
+      "texto_na_tela": "Pet idoso e crianças: parceria perfeita"
+    },
+    {
+      "narracao": "Combine regras claras com as crianças: a caminha dele é sagrada na hora do sono e da comida.",
+      "visual_busca_banco_livre": "old dog resting on dog bed",
+      "texto_na_tela": "A caminha é um santuário"
+    },
+    {
+      "narracao": "[thoughtful] Como eles podem ter dores nas articulações, ensine carinhos suaves com a mão aberta, sem apertar.",
+      "visual_busca_banco_livre": "calm senior dog close up looking gentle",
+      "texto_na_tela": "Carinho suave com a mão aberta"
+    },
+    {
+      "narracao": "Espalhe tapetes antiderrapantes pela casa para evitar escorregões e proteger a coluna e as patinhas.",
+      "visual_busca_banco_livre": "senior dog walking slowly on carpet",
+      "texto_na_tela": "Evite pisos escorregadios"
+    },
+    {
+      "narracao": "[short pause] Vale a pena usar potes de comida elevados e deixar um cantinho de silêncio bem tranquilo.",
+      "visual_busca_banco_livre": "dog eating from elevated bowl close up",
+      "texto_na_tela": "Potes elevados e zona de silêncio"
+    },
+    {
+      "narracao": "[happy] No primeiro dia, deixe o ambiente calmo para ele explorar cada espaço com segurança.",
+      "visual_busca_banco_livre": "senior dog sniffing floor slowly",
+      "texto_na_tela": "Chegada calma e sem estresse"
+    }
+  ],
+  "chamada_final": "[warmly] Comenta aqui embaixo: você já adotou um velhinho? Eu quero saber! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#adocaopet",
+    "#petsenior",
+    "#cachorroidoso",
+    "#gatoidoso",
+    "#bemestaranimal"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nQuer adotar um pet sênior e tem crianças em casa? Veja como planejar!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-planejar-a-adocao-de-um-pet-senior-para-familia-com-criancas\n\n#adocaopet #petsenior #cachorroidoso #gatoidoso #bemestaranimal",
+  "slug": "como-planejar-a-adocao-de-um-pet-senior-para-familia-com-criancas",
+  "molde_gancho": "abertura_pergunta_numero",
+  "cta_indice": 1
+}
