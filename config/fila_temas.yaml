@@ -1514,7 +1514,8 @@ temas:
   status: pendente
 - termo: como cadastrar microchip de cachorro no banco de dados
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-11'
 - termo: como fazer a transição gradual entre marcas de ração
   pilar: alimentacao
   status: pendente
