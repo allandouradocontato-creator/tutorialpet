@@ -1537,7 +1537,8 @@ temas:
   status: pendente
 - termo: como identificar sinais de estresse em gatos em casas com muitos pets
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-12'
 - termo: como fazer transicao de racao seca para natural comseguranca
   pilar: alimentacao
   status: pendente
@@ -1688,4 +1689,13 @@ temas:
   status: pendente
 - termo: como escolher arranhador vertical ou horizontal para gatos
   pilar: produtos_compras
+  status: pendente
+- termo: como tirar passaporte pet para viajar com cachorro
+  pilar: utilidade_publica
+  status: pendente
+- termo: como ajudar cachorro resgatado da rua a perder medo
+  pilar: adocao
+  status: pendente
+- termo: como dessensibilizar cachorro com medo de fogos e trovoes
+  pilar: comportamento
   status: pendente

@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Sinais de Estresse em Gatos em Casas com Muitos Pets",
+  "gancho_3s": "Se xixi fora da caixa continua com você, começa por aqui.",
+  "cenas": [
+    {
+      "narracao": "[thoughtful] Se xixi fora da caixa continua com você, começa por aqui.",
+      "visual_busca_banco_livre": "cute kitten looking at camera",
+      "texto_na_tela": "Seu gato vive escondido e estressado?"
+    },
+    {
+      "narracao": "Casa cheia de gatos pode gerar muito estresse que a gente nem vê.",
+      "visual_busca_banco_livre": "stressed cat alert eyes looking around",
+      "texto_na_tela": "Estresse silencioso em gatos?"
+    },
+    {
+      "narracao": "[short pause] Fique de olho se um animal bloqueia a passagem do outro no corredor.",
+      "visual_busca_banco_livre": "cat sitting in doorway looking intense",
+      "texto_na_tela": "Bloqueio invisível"
+    },
+    {
+      "narracao": "Lambidas excessivas e xixi fora da caixa são pedidos de socorro.",
+      "visual_busca_banco_livre": "cat overgrooming licking fur close up",
+      "texto_na_tela": "Lambedura excessiva e xixi errado"
+    },
+    {
+      "narracao": "Gatos estressados também passam o dia escondidos e dormindo em alerta.",
+      "visual_busca_banco_livre": "scared cat hiding under bed",
+      "texto_na_tela": "Isolamento e alerta constante"
+    },
+    {
+      "narracao": "Para ajudar, espalhe os potes e coloque prateleiras no alto.",
+      "visual_busca_banco_livre": "cat sitting on high shelf wall perch",
+      "texto_na_tela": "Espalhe recursos e verticalize"
+    },
+    {
+      "narracao": "[warmly] Mudou a rotina? Vale consultar o veterinário para garantir que está tudo bem.",
+      "visual_busca_banco_livre": "calm domestic cat resting peaceful",
+      "texto_na_tela": "Consulte o médico-veterinário"
+    }
+  ],
+  "chamada_final": "[smiling] Compartilha com quem tem um pet em casa, vai ajudar muito. Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#comportamentofelino",
+    "#gatosdoinstagram",
+    "#bemestaranimal",
+    "#gatotranquilo",
+    "#casamultipet"
+  ],
+  "legenda": "🐾 Tem cachorro em casa e ele sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nCasa cheia de pets? Seu gato pode estar sofrendo em silêncio.\n\n📖 Artigo completo: https://tutorialpet.com.br/como-identificar-sinais-de-estresse-em-gatos-em-casas-com-muitos-pets\n\n#comportamentofelino #gatosdoinstagram #bemestaranimal #gatotranquilo #casamultipet",
+  "slug": "como-identificar-sinais-de-estresse-em-gatos-em-casas-com-muitos-pets",
+  "molde_gancho": "abertura_dor",
+  "cta_indice": 2
+}
