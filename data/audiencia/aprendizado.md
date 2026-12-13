@@ -94,3 +94,9 @@
 12/12/2026 | FB/IG | gato adulto adoção (11/12, ~17 h) | "Adotar gato dá muito trabalho?" | FB 293 / IG 114 | leitura parcial: FB 200-999 de novo (adoção de gato = FB ~290-400); fechamento 13/12
 12/12/2026 | FB/IG/TikTok | artrose gato / costelas gato idoso (11/12, <24 h) | ganchos de dor do tutor de gato idoso | artrose FB 277 / IG 80 / TT 144; costelas FB 272 / IG 126 / TT 65 | parcial: gato idoso FB 270-280 estável; TikTok 65-144 (<200: não repetir); fechamento 13/12
 12/12/2026 | FB/IG | gato sedentário (extra, 38 s) | "Seu gato só vive deitado?" | agendado FB 13:59 / IG 14:59 | leitura 13/12; tema vizinho de gato idoso dorme (FB 274-282)
+
+13/12/2026 | FB/IG/TikTok | gato adulto adoção (11/12) | "Adotar gato dá muito trabalho?" | FB 296 / IG 116 | FB 200-999 de novo (adoção de gato FB ~290-400); IG <200: não repetir no IG
+13/12/2026 | FB/IG/TikTok | artrose gato idoso (11/12) | "Seu gato idoso tem artrose mas ainda quer subir...?" | FB 277 / IG 89 / TikTok 232 | FB e TikTok 200-999: ok; IG <200: não repetir no IG
+13/12/2026 | FB/IG/TikTok | costelas gato idoso (11/12) | "Notou costelas aparentes no seu gato idoso?" | FB 330 / IG 130 / TikTok 150 | FB 200-999 (gato idoso FB 270-330 estável); IG e TikTok <200: não repetir gancho nessas redes
+13/12/2026 | FB/IG | gato sedentário (extra, 12/12, ~17 h) | "Seu gato só vive deitado?" | FB 390 (1 follow) / IG 132 (skip 52%) | parcial: melhor FB desde 10/12; gato comportamento = FB ~280-480; fechamento 14/12
+13/12/2026 | FB/IG/TikTok | peitoral filhote / raspar pelo (12/12, <24 h) | ganchos de dor do tutor de cachorro | peitoral FB 204 / IG 61 / TT 89; raspar FB 201 / IG 45 / TT 23 | parcial: cachorro segue abaixo de gato; fechamento 14/12 (raspar TikTok 23 em ~12 h: não repetir se ficar <200)

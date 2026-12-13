@@ -216,3 +216,15 @@ Views 24 h+ (Zernio/Buffer): caminha ortopédica 10/12 FB 114 | IG 69 (skip 61%)
 Menos de 24 h (parcial): gato adulto adoção 11/12 FB 293 | IG 114 | artrose gato 11/12 FB 277 | IG 80 | TikTok 144 | costelas gato 11/12 FB 272 | IG 126 | TikTok 65.
 Hoje (Fortaleza): FB 09:58 filhote/peitoral (Agendador) | EXTRA FB 13:59 gato sedentário, 38 s (Zernio 6b1d256be5e7f3c8aa42a575) | FB 18:58 raspar pelo (Agendador) | IG peitoral e raspar pelo (Agendador, horários dentro da grade) | EXTRA IG 14:59 (6b1d256ee5e7f3c8aa42a57c) | TikTok 10:45 peitoral + 19:30 raspar pelo (Buffer, Agendador). FB 3 de 3, IG 3 de 3, TikTok 2 de 3. Teto Buffer: 4 de 10 agendados (12/12 a 13/12).
 Extra = pacote da media (como-fazer-o-gato-se-exercitar...), vídeo 200, artigo 200, quadros conferidos (gatos domésticos; ressalva: gato branco ao ar livre no 1º quadro e gatinhos), legenda nova sem preço, @vetnatasha, pergunta sim/não. Reprovei o pacote "exercícios mentais gato idoso" (gancho fala de gato idoso mas mostra filhotes de rua) e o da fonte de água (gancho de 12 palavras).
+
+## Rodada 13/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no TikTok Studio via PC). (2) 3º vídeo do dia NÃO criado: estoque da media sem pacote que passe (ver E281) e Buffer sem upload (E274). (3) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados. (4) add_repo indisponível nesta sessão; usei o clone local, main atualizada.
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | +1 (19 → 20; 14 → 20 desde 16/11) |
+| Instagram | 10 (154 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+ (Zernio/Buffer): gato adulto adoção 11/12 FB 296 | IG 116 | artrose gato FB 277 | IG 89 | TikTok 232 | costelas gato FB 330 | IG 130 | TikTok 150. Menos de 24 h: gato sedentário 12/12 FB 390 (melhor FB de 11-12/12) | IG 132 (skip 52%); peitoral filhote FB 204 | IG 61 | TikTok 89; raspar pelo FB 201 | IG 45 | TikTok 23 (~12 h). Nenhum ≥1.000.
+Hoje (Fortaleza, já na fila): FB 09:58 gato passeio coleira (Zernio 6b1879ed36a7f8f6987cce95) | FB 18:58 cachorro devora ração (6b18b786394e1093bc429686) | IG mesmos 2 (Agendador) | TikTok 10:45 passeio + 19:30 ração (Buffer). FB 2 de 3, IG 2 de 3, TikTok 2 de 3. Teto Buffer: 3 de 10 (13/12 a 14/12).
+Extra de hoje NÃO criado: reprovei 3 pacotes de gato com vídeo 200 e artigo 200/404: "socializar filhote com visitas" (quadros de gatos de rua/cercado, regra 29), "filhote de gato com cães adultos" (mistura gato e cachorro, gatos de rua, "em até 7 dias") e "estresse com muitos pets" (artigo 404).
