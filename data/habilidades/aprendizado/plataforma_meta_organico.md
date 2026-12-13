@@ -53,3 +53,4 @@ Skill: biblioteca/habilidades/plataforma_meta_organico.md (v1.0, 22/10/2026). Um
 2026-12-09 | regra aplicada: Reel curto de dor + tema com melhor retenção (gato) | FB 354 vs grama 133 (n=2 temas), comentário de terceiro 0 | mantém; corte 12/12
 2026-12-12 | regra aplicada: medir seguidor FB/IG por janela da ficha, não por janela longa | FB 19, IG 10, terceiro 0 (n=10 posts 08-11/12) | mantém; série numerada de gato até 15/12
 2026-12-13 | regra aplicada: comentário de terceiro >= 1 e seguidor por janela da ficha | FB 20, IG 10, terceiro 0 em 12 posts de 10-12/12 | mantém
+2026-12-13 12:15 | agendador: estoque de 2 dias a frente já completo (1 vídeo/dia nas 3 redes, 13 a 15/12, escalonado >=10 min, artigos 200, 0 ganchos banidos) | n=9 posts conferidos Zernio+Buffer | mantém; rodada 12:15 só confere
