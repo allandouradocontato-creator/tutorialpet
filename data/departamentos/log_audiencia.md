@@ -145,3 +145,9 @@
 1. **"Gato ou cachorro: quem acorda primeiro?" (enquete binária de 1 palavra, Reel)** — dilema que cada tutor responde em 1 palavra; plano B se a série perder em 15/12. Risco: baixo. Custo: baixo.
 2. **"Parte 1/2: por que o gato amassa pãozinho" (série comportamento, 2 Reels)** — curiosidade com promessa da parte 2; motivo para seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
 3. **"Apelido do seu pet" (UGC no FB)** — tutor comenta o apelido, página responde com 1 curiosidade da raça; destrava comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
+| 2026-12-13 09:30 | Diretor de Audiência | SEM MUDANÇA DE CAMINHO (dia 1 da série gato): FB 20 (+1, n=1), IG 10 (+0), TikTok sem dado (banido); terceiro 0, DM 0; E281 resolvida pela Opção A, E282 (par Parte 1/2 + 2/2, estoque_media.md); corte 15/12 inalterado (FB >= 21 ou terceiro); ficha 2026-12-13_audiencia_rodada.md; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 13/12/2026
+1. **"Gato ou cachorro: quem acorda primeiro?" (enquete binária de 1 palavra, Reel)** — plano B se a série perder em 15/12; resposta fácil. Risco: baixo. Custo: baixo.
+2. **"Sinais de que seu gato confia em você" (série numerada, 2 Reels)** — comportamento felino (tema que mais rende) com promessa da parte 2. Risco: baixo (sem saúde). Custo: baixo.
+3. **"Qual o nome do seu gato? Conta aqui" (UGC no FB)** — página responde com 1 curiosidade; destrava comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo.

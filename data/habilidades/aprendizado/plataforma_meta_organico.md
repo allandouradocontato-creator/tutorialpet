@@ -52,3 +52,4 @@ Skill: biblioteca/habilidades/plataforma_meta_organico.md (v1.0, 22/10/2026). Um
 2026-12-08 | rodada 16:15 so conferencia: hoje 1 video (grama) FB/IG/TikTok publicado, 09/12 banho agendado nas 3 redes | n=3 redes ok | mantem; estoque alvo 2 dias nao atingido, fabrica disparada
 2026-12-09 | regra aplicada: Reel curto de dor + tema com melhor retenção (gato) | FB 354 vs grama 133 (n=2 temas), comentário de terceiro 0 | mantém; corte 12/12
 2026-12-12 | regra aplicada: medir seguidor FB/IG por janela da ficha, não por janela longa | FB 19, IG 10, terceiro 0 (n=10 posts 08-11/12) | mantém; série numerada de gato até 15/12
+2026-12-13 | regra aplicada: comentário de terceiro >= 1 e seguidor por janela da ficha | FB 20, IG 10, terceiro 0 em 12 posts de 10-12/12 | mantém
