@@ -541,7 +541,8 @@ temas:
   status: pendente
 - termo: beneficios da grama de trigo para gatos de apartamento
   pilar: alimentacao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-13'
 - termo: como tirar nós do pelo de cachorro sem machucar
   pilar: cuidados_diarios
   status: pendente
@@ -1698,4 +1699,7 @@ temas:
   status: pendente
 - termo: como dessensibilizar cachorro com medo de fogos e trovoes
   pilar: comportamento
+  status: pendente
+- termo: quais cuidados ter ao viajar de onibus com cachorro de grande porte
+  pilar: utilidade_publica
   status: pendente
