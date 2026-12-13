@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 4965351,
+    "url_download": "https://images.pexels.com/photos/4965351/pexels-photo-4965351.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/woman-running-her-hand-through-grass-in-a-pot-standing-on-a-table-4965351/",
+    "fotografo": "Yan Krukau",
+    "fotografo_url": "https://www.pexels.com/@yankrukov",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "cat eating wheatgrass indoor",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/beneficios-da-grama-de-trigo-para-gatos-de-apartamento/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 5779348,
+    "url_download": "https://images.pexels.com/photos/5779348/pexels-photo-5779348.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-cat-having-a-treat-5779348/",
+    "fotografo": "Anjie Qiu",
+    "fotografo_url": "https://www.pexels.com/@anjie-qiu-3417659",
+    "largura": 6821,
+    "altura": 5304,
+    "query": "cat eating wheatgrass indoor",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/beneficios-da-grama-de-trigo-para-gatos-de-apartamento/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 7123957,
+    "url_download": "https://images.pexels.com/photos/7123957/pexels-photo-7123957.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-bengal-cat-sitting-beside-wheatgrass-on-a-white-surface-7123957/",
+    "fotografo": "Helena Jankovičová Kováčová",
+    "fotografo_url": "https://www.pexels.com/@helen1",
+    "largura": 3940,
+    "altura": 2622,
+    "query": "cat eating wheatgrass indoor",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/beneficios-da-grama-de-trigo-para-gatos-de-apartamento/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 28872227,
+    "url_download": "https://images.pexels.com/photos/28872227/pexels-photo-28872227.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-of-a-tabby-cat-outdoors-in-grass-28872227/",
+    "fotografo": "Christina & Peter",
+    "fotografo_url": "https://www.pexels.com/@christina99999",
+    "largura": 6240,
+    "altura": 4160,
+    "query": "cute cat close up green grass",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/beneficios-da-grama-de-trigo-para-gatos-de-apartamento/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 10151358,
+    "url_download": "https://images.pexels.com/photos/10151358/pexels-photo-10151358.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-shot-of-cute-calico-cat-10151358/",
+    "fotografo": "Süeda Poçan",
+    "fotografo_url": "https://www.pexels.com/@sueda-pocan-123399852",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "cute cat close up green grass",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/beneficios-da-grama-de-trigo-para-gatos-de-apartamento/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 30175192,
+    "url_download": "https://images.pexels.com/photos/30175192/pexels-photo-30175192.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-portrait-of-a-white-cat-outdoors-30175192/",
+    "fotografo": "Santhosh KKR",
+    "fotografo_url": "https://www.pexels.com/@kolaveryman07",
+    "largura": 3840,
+    "altura": 2560,
+    "query": "cute cat close up green grass",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/beneficios-da-grama-de-trigo-para-gatos-de-apartamento/5.jpg"
+  }
+]
