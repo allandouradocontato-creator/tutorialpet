@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como identificar sinais de estresse em gatos em casas com muitos pets: guia prático",
+    "description": "Como identificar sinais de estresse em gatos em casas com muitos pets: guia prático. Todo mundo sonha com aquela cena clássica de comercial de...",
+    "datePublished": "2026-12-13",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-identificar-sinais-de-estresse-em-gatos-em-casas-com-muitos-pets",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-identificar-sinais-de-estresse-em-gatos-em-casas-com-muitos-pets"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-identificar-sinais-de-estresse-em-gatos-em-casas-com-muitos-pets.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Gatos castrados brigam menos em casas com muitos animais?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Costumam brigar menos por motivos sexuais e disputa reprodutiva, mas a disputa por espaço físico, atenção e comida ainda pode acontecer normalmente se os recursos forem escassos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como saber se os gatos estão brincando ou brigando de verdade?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Na brincadeira, os papéis se alternam (um persegue, depois é perseguido), as garras ficam guardadas e não há rosnados contínuos. Na briga real, há pelos eriçados, orelhas coladas na cabeça, postura rígida e gritos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Colocar comida à vontade diminui a disputa entre os pets?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Raramente resolve. Deixar comida exposta o dia todo costuma aumentar a ansiedade de controle territorial e gerar sobrepeso. O mais recomendado em média é ter horários regrados em locais distintos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que fazer quando um gato começa a urinar nas coisas do outro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Primeiro, leve o pet ao médico-veterinário para descartar infecções urinárias causadas pelo próprio estresse. Em seguida, aumente o número de caixas e posicione-as em cômodos neutros.  ---"
+        }
+      }
+    ]
+  }
+}
