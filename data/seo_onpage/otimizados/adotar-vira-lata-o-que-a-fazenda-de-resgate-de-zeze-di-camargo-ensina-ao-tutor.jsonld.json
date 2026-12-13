@@ -1,0 +1,20 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Adotar vira-lata: o que a fazenda de resgate de Zezé Di Camargo ensina ao tutor",
+    "description": "Adotar vira-lata: o que a fazenda de resgate de Zezé Di Camargo ensina ao tutor. Nesta edição da série Pet Celebridade · Celebrity Pets, o protagonista...",
+    "datePublished": "2026-12-10",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor"
+    },
+    "image": "https://tutorialpet.com.br/imagens/adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor.jpg"
+  }
+}
