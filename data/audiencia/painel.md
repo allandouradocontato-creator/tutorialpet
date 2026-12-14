@@ -228,3 +228,15 @@ Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+ (Zernio/Buffer): gato adulto adoção 11/12 FB 296 | IG 116 | artrose gato FB 277 | IG 89 | TikTok 232 | costelas gato FB 330 | IG 130 | TikTok 150. Menos de 24 h: gato sedentário 12/12 FB 390 (melhor FB de 11-12/12) | IG 132 (skip 52%); peitoral filhote FB 204 | IG 61 | TikTok 89; raspar pelo FB 201 | IG 45 | TikTok 23 (~12 h). Nenhum ≥1.000.
 Hoje (Fortaleza, já na fila): FB 09:58 gato passeio coleira (Zernio 6b1879ed36a7f8f6987cce95) | FB 18:58 cachorro devora ração (6b18b786394e1093bc429686) | IG mesmos 2 (Agendador) | TikTok 10:45 passeio + 19:30 ração (Buffer). FB 2 de 3, IG 2 de 3, TikTok 2 de 3. Teto Buffer: 3 de 10 (13/12 a 14/12).
 Extra de hoje NÃO criado: reprovei 3 pacotes de gato com vídeo 200 e artigo 200/404: "socializar filhote com visitas" (quadros de gatos de rua/cercado, regra 29), "filhote de gato com cães adultos" (mistura gato e cachorro, gatos de rua, "em até 7 dias") e "estresse com muitos pets" (artigo 404).
+
+## Rodada 14/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no TikTok Studio via PC). (2) Extras de hoje NÃO criados (E281/E282): 7 pacotes de gato checados nos quadros, todos reprovados; Buffer MCP sem upload (E274). (3) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados. (4) add_repo indisponível nesta sessão; usei o clone local, main atualizada (f2906df).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12; 14 → 20 desde 16/11) |
+| Instagram | 10 (156 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+: gato sedentário 12/12 FB 399 (1 follow, melhor FB desde 10/12) | IG 146 (skip 49%); raspar pelo 12/12 FB 203 | IG 73 | TikTok 122; peitoral filhote 12/12 FB 204 | IG 69 | TikTok 143. Menos de 24 h: passeio gato coleira 13/12 FB 226 | IG 148 | TikTok 146; ração rápido 13/12 FB 176 | IG 85 | TikTok 23 (~12 h). Nenhum ≥1.000.
+Hoje (Fortaleza, na fila): FB 10:00 microchip (Zernio 6b1d6667e2ffc21777f954bf) | IG 11:00 microchip (6b1d666ab57ba0d2f273f9f9) | TikTok 10:20 microchip (Buffer). FB 1 de 3, IG 1 de 3, TikTok 1 de 3. Teto Buffer: 2 de 10 (14/12 e 15/12 10:20; fila acaba em 15/12).
+Extras NÃO criados. Reprovados nos quadros/portões: grama de trigo (gatos de rua, "trânsito intestinal"), atum (gatos de rua, imagem de sobremesa no meio), petisco castrado (gatinhos de rua, "30% menos energia"), fonte de água (mistura cachorros, gato de rua), comedouro lento (artigo 500), picolé de sachê e varanda (artigo 404), sinais de envelhecimento (quadros ok, mas gancho de 15 palavras fora do portão de ≤6).

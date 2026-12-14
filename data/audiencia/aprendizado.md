@@ -100,3 +100,9 @@
 13/12/2026 | FB/IG/TikTok | costelas gato idoso (11/12) | "Notou costelas aparentes no seu gato idoso?" | FB 330 / IG 130 / TikTok 150 | FB 200-999 (gato idoso FB 270-330 estável); IG e TikTok <200: não repetir gancho nessas redes
 13/12/2026 | FB/IG | gato sedentário (extra, 12/12, ~17 h) | "Seu gato só vive deitado?" | FB 390 (1 follow) / IG 132 (skip 52%) | parcial: melhor FB desde 10/12; gato comportamento = FB ~280-480; fechamento 14/12
 13/12/2026 | FB/IG/TikTok | peitoral filhote / raspar pelo (12/12, <24 h) | ganchos de dor do tutor de cachorro | peitoral FB 204 / IG 61 / TT 89; raspar FB 201 / IG 45 / TT 23 | parcial: cachorro segue abaixo de gato; fechamento 14/12 (raspar TikTok 23 em ~12 h: não repetir se ficar <200)
+
+14/12/2026 | FB/IG/TikTok | gato sedentário (extra, 12/12) | "Seu gato só vive deitado?" | FB 399 (1 follow) / IG 146 (skip 49%, 9 s) | FB 200-999: repetir 1x com ajuste (outro tema de comportamento de gato, pergunta de 1 palavra); IG <200: não repetir no IG; n=1, direção
+14/12/2026 | FB/IG/TikTok | raspar pelo cachorro (12/12) | "Raspar o pelo do seu cachorro no calor pode ser um erro perigoso!" | FB 203 / IG 73 (skip 66%) / TikTok 122 | FB 200+, IG e TikTok <200: não repetir gancho no IG/TikTok
+14/12/2026 | FB/IG/TikTok | peitoral filhote (12/12) | "Seu filhote vira uma estátua quando vê o peitoral?" | FB 204 / IG 69 (skip 70%) / TikTok 143 | FB 200+, IG e TikTok <200: não repetir gancho no IG/TikTok; cachorro segue abaixo de gato
+14/12/2026 | FB/IG/TikTok | passeio gato adulto coleira (13/12, ~21 h) | "Quer passear com seu gato adulto, mas não sabe por onde começar?" | FB 226 / IG 148 / TikTok 146 | parcial: FB 200-999, IG/TikTok <200; fechamento 15/12
+14/12/2026 | FB/IG/TikTok | ração devora rápido (13/12, ~12 h) | "Seu cachorro devora a ração em segundos? Cuidado!" | FB 176 / IG 85 / TikTok 23 | parcial: <200 nas 3; não repetir se fechar <200 em 15/12
