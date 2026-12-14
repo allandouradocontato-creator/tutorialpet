@@ -142,3 +142,8 @@
 ## 14/12/2026 15:01 — Refino da skill de gancho (EP1 v4 reprovado na abertura)
 - Allan: no v4 o cachorro ficou maior, mas o movimento é muito pequeno; tem que ter movimento MAIOR e bicho mais agradável, sorridente.
 - Regra nova na skill: movimento de corpo inteiro e simpatia (boca aberta, língua, rabo) são eliminatórios; medir movimento nos 2 primeiros segundos; nota mínima 8 de 9. Movimento + sorriso valem mais que o assunto exato.
+
+## 14/12/2026 15:20 — EP1 v5 (abertura com movimento grande)
+- Abertura trocada por border collie sorridente correndo para a câmera (Pexels 12363703), 2 cortes de 1,19 s, legenda sem cobrir o rosto. Tabela de notas em data/referencias/ganchos_pet_candidatos_ep1.md.
+- Lacuna: o clipe não mostra grama na boca (tem bola); a legenda "COMENDO GRAMA" diz uma coisa e a imagem outra. Aguardando decisão do Allan.
+- Download de banco grátis: navegar direto na URL do .mp4 no Chrome baixa com o nome original; o arquivo pode demorar alguns segundos para aparecer no PC.
