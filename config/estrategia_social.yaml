@@ -20,7 +20,7 @@ cadencia_fb_ig_2026_12_14:   # decisao do Allan 14/12/2026; TikTok e blog NAO mu
   regra: "FB e IG: 1 post a cada 2 dias (mesmo video), dias 14, 16, 18, 20/12 e seguintes; dia impar sem post novo. Substitui 1 a 3 por dia so em FB/IG."
   horarios: {facebook: "10:00", instagram: "11:00"}
   estoque_alvo_posts_a_frente: 2
-  padrao: "data/social/padrao_post_v2.md"
+  padrao: "data/social/padrao_post_v2.md (serie THOR EXPLICA, roteiros em data/social/thor_explica_roteiros_ep1_a_ep3.md)"
   medicao_48h: {ig_pulos_max: 0.45, compartilhamentos_min: 1, seguidores_novos_min: 1, registro: "data/audiencia/aprendizado.md", se_falhar: "trocar o gancho no post seguinte"}
   base_zernio_08_a_13_12: "IG pulos 48% a 78%; tempo medio 4 a 9 s em videos de 36 a 57 s; 3 compartilhamentos e 2 comentarios em 30 posts; 3 seguidores, todos de comportamento de gato"
   reserva: "rotina-de-exercicios-mentais-para-caes-de-raca-gigante (saiu da agenda de 15/12)"
