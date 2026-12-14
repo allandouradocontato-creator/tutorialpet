@@ -47,10 +47,10 @@ sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente.jsonld.json
 imagem_capa: imagens/como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente.jpg
 imagem_fonte: pexels
-imagem_fotografo: Sam Lion
-imagem_fotografo_url: https://www.pexels.com/@sam-lion
-imagem_url_pagina: https://www.pexels.com/photo/yorkshire-terrier-dogs-looking-in-different-directions-on-white-background-5731875/
-imagem_selecionada_em: '2026-12-10T09:52:05+00:00'
+imagem_fotografo: 大 董
+imagem_fotografo_url: https://www.pexels.com/@724211268
+imagem_url_pagina: https://www.pexels.com/photo/senior-dog-relaxing-on-green-lawn-34424159/
+imagem_selecionada_em: '2026-12-14T14:39:32+00:00'
 ---
 
 # Como adaptar a rotina de cachorros e gatos idosos no mesmo ambiente: guia prático

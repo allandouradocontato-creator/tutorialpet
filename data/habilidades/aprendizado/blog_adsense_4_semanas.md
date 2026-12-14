@@ -6,3 +6,4 @@
 2026-11-02 | ritmo + Pet Celebridade (J1/J3) | 2/1 no ar; Pet Celebridade 11 dias sem edição; 1 sem capa, 2 sem Fontes | altera: aprovar Giselle (E181) e reforço de fontes (E182)
 2026-11-05 | J1/J2 ritmo e pilares | 1/1 artigos no ar, 0 sem página; Pet Celebridade atrasada 14 d | altera: reescrever à mão em vez de reaprovar após 3 reprovações
 2026-11-16 | série semanal só com candidato de fonte legível e sem menores; checar data da matéria antes de listar | n=2 descartados (matéria de 2021; cita menores) | mantém
+- 2026-12-14: capa 'proibida' se troca promovendo candidata livre (md5 fora de usadas/proibidas) com agents/15_visual --selecionar + build_site; candidatas IA com texto distorcido não servem; conferir sempre por montagem visual.

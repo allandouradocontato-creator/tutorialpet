@@ -16,8 +16,8 @@
 | estrutura com >= 3 subtitulos | PASSA | [] |
 | meta description em todos | PASSA | [] |
 | autoria/assinatura visivel | PASSA | [] |
-| capa unica por artigo | FALHA | 6 artigos em 3 grupos repetidos |
-| sem capa proibida (agressiva) | FALHA | ['adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor'] |
+| capa unica por artigo | PASSA | 0 artigos em 0 grupos repetidos |
+| sem capa proibida (agressiva) | PASSA | [] |
 | todos com capa | PASSA | [] |
 | artigos de saude citam veterinario | PASSA | [] |
 | TODOS os artigos com secao Fontes e referencias (>=2 links) | PASSA | 0 sem fonte: [] |
@@ -26,7 +26,5 @@
 | Sobre tem secao de equipe/autor | PASSA |  |
 | privacidade cita Google/AdSense e cookies | PASSA |  |
 
-## Corrigir (3)
+## Corrigir (1)
 - **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
-- **capa unica por artigo**: 6 artigos em 3 grupos repetidos -> refazer por tema (config/capas_refazer.txt)
-- **sem capa proibida (agressiva)**: ['adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor'] -> trocar

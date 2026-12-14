@@ -1,0 +1,11 @@
+# FICHA — Plano de conteúdo da semana — Diretor de Conteúdo e Blog / 2026-12-14 11:50 (Fortaleza)
+- Assunto e objetivo: blog saudável para AdSense; ritmo 1/dia; fechar capas (E281b/E283/E280) e repor candidatos Pet Celebridade.
+- Pareceres: sem parecer novo de SEO, Conferente, Revisor de Coerência, Humorista, Utilidade Pública e Editor de Afiliados (relatórios não relidos nesta rodada).
+- Anti-gap: (a) 24 h: 2 publicações (651d128 13/12 18:40Z; b038cea 14/12 08:12Z); 72 h: 3 commits "publica artigo". (b) aprovados sem página: 0 (checado por site/build, 172 html). (c) 196+ rascunhos. SEM ALERTA de gap.
+- Capas: Zezé trocada da candidata 0 (proibida) para a 8 (IA, vira-lata feliz, sem texto); V31 fechada trocando 1 de cada par: ração-filhote=1 (banco), comer-rápido=6 (IA), idosos=3 (banco). Candidatas com texto distorcido (p30 6-8, comer 8) rejeitadas. auditoria_adsense: capa única/sem proibida/todas com capa PASSA; resta só "buracos >3 dias" (histórico 20/11-08/12, sai da janela de 30 dias em ~08/01). Site reconstruído local; falta o deploy (commit na main).
+- Pet Celebridade: última edição 13/12 (Zezé), em dia. Fila: 3 candidatos novos (Amora/Ana Maria Braga, Chihiro/Bruna Marquezine, mais pendentes Sonza/gatas e Petrúquio); Scooby/Floquinho descartado (menores). Latino segue com decisão do Allan, não trava. Próxima edição quinta 17/12 (E289).
+- Lote vet 5 gravado: data/pergunte_veterinaria/lote_revisao_2026-12-14.md (opcional, sem cobrança).
+- Conflito SEO x humor x utilidade pública: nenhum.
+- Ações: E289, E290.
+- Pedido ao Allan: nenhum.
+- Status: aprovada pelo Diretor

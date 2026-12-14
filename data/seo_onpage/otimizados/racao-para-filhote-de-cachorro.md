@@ -53,10 +53,10 @@ revisado_por: natasha-braga
 revisado_vet_em: '2026-10-31'
 imagem_capa: imagens/racao-para-filhote-de-cachorro.jpg
 imagem_fonte: pexels
-imagem_fotografo: Yunus  Kılıç
-imagem_fotografo_url: https://www.pexels.com/@yunus-kilic-55235055
-imagem_url_pagina: https://www.pexels.com/photo/close-up-of-a-curious-brown-puppy-38344785/
-imagem_selecionada_em: '2026-10-14T18:45:13+00:00'
+imagem_fotografo: Jerson Martins
+imagem_fotografo_url: https://www.pexels.com/@jersonmfotos
+imagem_url_pagina: https://www.pexels.com/photo/adorable-puppy-standing-on-tiled-floor-indoors-41489298/
+imagem_selecionada_em: '2026-12-14T14:39:31+00:00'
 ---
 
 # Ração para filhote de cachorro

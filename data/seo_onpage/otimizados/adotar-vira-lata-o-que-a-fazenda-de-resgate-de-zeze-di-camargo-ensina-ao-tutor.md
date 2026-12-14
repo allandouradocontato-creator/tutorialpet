@@ -43,11 +43,11 @@ checagens_seo:
 sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor.jsonld.json
 imagem_capa: imagens/adotar-vira-lata-o-que-a-fazenda-de-resgate-de-zeze-di-camargo-ensina-ao-tutor.jpg
-imagem_fonte: pexels
-imagem_fotografo: Suvan Chowdhury
-imagem_fotografo_url: https://www.pexels.com/@suvan-chowdhury-37305
-imagem_url_pagina: https://www.pexels.com/photo/white-medium-coat-medium-dog-144608/
-imagem_selecionada_em: '2026-12-13T10:28:08+00:00'
+imagem_fonte: ia-flux
+imagem_fotografo: Tutorial Pet (imagem gerada por IA)
+imagem_fotografo_url: https://www.tutorialpet.com.br
+imagem_url_pagina: https://www.tutorialpet.com.br
+imagem_selecionada_em: '2026-12-14T14:38:53+00:00'
 ---
 
 # Adotar vira-lata: o que a fazenda de resgate de Zezé Di Camargo ensina ao tutor
