@@ -9,7 +9,7 @@ IG: pulos de 48% a 78%. Tempo médio 4 a 9 s em vídeos de 36 a 57 s. 3 comparti
 
 ## Série "THOR EXPLICA" (formato atual do padrão)
 - Narrador: o Thor (caramelo mascote), 1ª pessoa, arteiro e bem-humorado. A Duda NÃO narra estes posts.
-- Voz: personagem da Voice Library do ElevenLabs (candidatas: Zel O4zHchxaTYyyLhoM3tNt, Victor Pinho LuQ9eaWO9yCQrR73VQFa, Nikolas qFUlzR6oDn8rdvk5O5jr, Eduardo R2wd0DF39XU6eENe9jkF). O Allan informa a escolhida; NENHUM áudio antes disso; gasto avisado em % do saldo restante antes de gerar.
+- Voz: personagem da Voice Library do ElevenLabs (candidatas: Zel O4zHchxaTYyyLhoM3tNt, Victor Pinho LuQ9eaWO9yCQrR73VQFa, Nikolas qFUlzR6oDn8rdvk5O5jr, Eduardo R2wd0DF39XU6eENe9jkF). ESCOLHIDA (14/12): "Sergio - Friendly and Encouraging" (Voice Library, já nas Minhas Vozes). Personagem: caramelo velho e rabugento da casa, resmunga, tem ciúme do gato, mas é carinhoso; ritmo natural, sem correr nem comer sílaba. Gasto avisado em % do saldo restante antes de gerar.
 - 15 a 25 s. Primeiro 1,5 s: movimento + texto grande + voz já falando. Sem vinheta nem logo na abertura.
 - Legenda grande = a fala, palavra por palavra. Cortes de até 2 s, cada cena mostra o que a voz diz. Música baixinha, abaixo da voz (-14 LUFS no mix final).
 - Imagem: Thor (ativos do repo, data/vsl/filme/fichas/) abre e fecha; no meio, clipes grátis de pets fofos com cara de Brasil (sem neve), nunca tristes/abrigo. Sem clipe novo de IA sem OK do Allan.

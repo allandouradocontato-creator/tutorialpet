@@ -1,6 +1,9 @@
 # THOR EXPLICA — roteiros EP1 a EP3 (decisão do Allan, 14/12/2026; SUBSTITUI os roteiros anteriores da Duda)
 Status: roteiros do Allan gravados como ele mandou (bloco "FALA"). Áudio NÃO gerado (voz não escolhida). Padrão: data/social/padrao_post_v2.md.
-Voz: Zel O4zHchxaTYyyLhoM3tNt | Victor Pinho LuQ9eaWO9yCQrR73VQFa | Nikolas qFUlzR6oDn8rdvk5O5jr | Eduardo R2wd0DF39XU6eENe9jkF — escolhida: PENDENTE (Allan).
+Voz: Zel O4zHchxaTYyyLhoM3tNt | Victor Pinho LuQ9eaWO9yCQrR73VQFa | Nikolas qFUlzR6oDn8rdvk5O5jr | Eduardo R2wd0DF39XU6eENe9jkF — ESCOLHIDA em 14/12 09:21: "Sergio - Friendly and Encouraging" (Voice Library, Personagens + Portuguese; velho brasileiro bobo e rabugento), já adicionada às Minhas Vozes.
+PERSONAGEM: Thor é o caramelo velho e rabugento da casa. Resmunga, tem ciúme do gato, mas é carinhoso. Ritmo natural, sem correr nem comer sílaba.
+TESTE DE TOM (pedido do Allan): 2 primeiras frases do EP1 em 2 versões (contido / exagerado) -> thor_teste_voz_sergio_contido.mp3 e thor_teste_voz_sergio_exagerado.mp3. Gera só após o OK do gasto; depois da escolha do tom, EP1 em versão leve para aprovação antes de agendar.
+CONFERÊNCIA com as falas revisadas: EP1 ok (só 'vomitar' como gatilho segue fora do artigo); EP2 mantém 'bicho da madrugada' e 'alguém levantou e deu comida' (divergem do artigo: ver abaixo); EP3 mantém 'não levanta' e 'idoso' (divergem do artigo).
 Ativos do Thor no repo (só imagens, sem clipe de movimento): data/vsl/filme/fichas/thor_frente.png, thor_perfil.png, thor_neutro.png, thor_34.png, thor_filhote.png, thor_f2_6meses.jpg, thor_f3_jovem.jpg; data/vsl/anuncios/sec_thumb_thor_porta.jpg. Cenas de "Thor mastigando grama" e "gato no corredor" NÃO existem: usar clipe grátis de caramelo/cachorro fofo (Pexels/Pixabay/Mixkit) + Thor em imagem com movimento (zoom/pulo no corte); IA nova só com OK.
 Tempo: ~64 palavras por episódio ≈ 24 a 27 s em ritmo de fala natural; se passar de 25 s, cortar "Errou." (EP1), "Pronto." (EP2) ou "Parte dois." (EP3). Estimativas por trecho abaixo.
 
@@ -13,7 +16,7 @@ EP3 (mesmo artigo): DIVERGE 3: "miou de madrugada, não levanta" e "se é idoso,
 ## EP1 — alvo 16/12 — "Por que eu como grama?" (cachorro)
 Artigo: https://tutorialpet.com.br/por-que-o-cachorro-come-grama
 Abertura (0-1,5 s): Thor mastigando grama, olhando pra câmera. Texto grande: "VOCÊ ACHA QUE EU TÔ DOENTE?" (voz já falando)
-FALA (do Allan): "Você acha que eu como grama porque tô doente? Errou. Na maioria das vezes é porque eu gosto. Ou porque tô no tédio e ninguém brincou comigo hoje. Agora, se eu comer grama e vomitar, ou ficar caidinho, aí me leva no veterinário. Manda pra quem tem um comedor de grama em casa. E segue aqui: no próximo vídeo eu vou dedurar o gato."
+FALA (revisada pelo Allan em 14/12 09:21, substitui a anterior): "Você acha que eu como grama porque tô doente? Ah, me poupe. Na maioria das vezes eu como porque eu gosto. Ou porque tô no tédio e ninguém aqui brincou comigo hoje. Agora, se eu comer grama e vomitar, ou ficar caidinho, aí sim: veterinário. Manda pra quem tem um comedor de grama em casa. E segue aqui, que no próximo eu vou dedurar o gato."
 Cenas (legenda grande = a fala, palavra por palavra; cortes <= 2 s):
 1. 0,0-3,4 s "Você acha que eu como grama porque tô doente?" — clipe caramelo mastigando grama olhando pra câmera (0-1,7) + Thor frente, zoom rápido (1,7-3,4).
 2. 3,4-4,2 s "Errou." — Thor neutro balançando a cabeça, carimbo "ERROU" pop.
@@ -29,7 +32,7 @@ Primeiro comentário: link do artigo acima.
 ## EP2 — alvo 18/12 — "O gato grita às 3 da manhã" (parte 1, gato)
 Artigo: https://tutorialpet.com.br/gato-miando-de-madrugada-o-que-fazer
 Abertura (0-1,5 s): gato miando no corredor escuro, Thor com cara de sono. Texto grande: "SEU GATO TE ACORDA ÀS 3 DA MANHÃ?"
-FALA (do Allan): "Seu gato te acorda às três da manhã? Eu sei por quê. Eu moro com um. E nem sempre é fome. Gato é bicho da madrugada: é a hora que o corpo dele manda caçar. E tem mais: um dia alguém levantou e deu comida. Pronto. Ele aprendeu que gritar funciona. Quer saber como fazer ele parar? Segue aqui: parte dois no próximo vídeo."
+FALA (revisada pelo Allan em 14/12 09:21, substitui a anterior): "Seu gato te acorda às três da manhã? O meu também. Eu moro com um, infelizmente. E nem sempre é fome, viu. Gato é bicho da madrugada: é a hora que o corpo dele manda caçar. E pior: um dia alguém levantou e deu comida. Pronto. O folgado aprendeu que gritar funciona. Quer saber como fazer ele parar? Segue aqui: parte dois no próximo vídeo."
 Cenas:
 1. 0,0-3,0 s "Seu gato te acorda às três da manhã?" — gato miando em corredor escuro (clipe) + Thor sonolento (2 cortes); texto "3:00".
 2. 3,0-5,8 s "Eu sei por quê. Eu moro com um." — Thor olhos meio fechados + gato dele ao fundo.
@@ -45,7 +48,7 @@ Primeiro comentário: link do artigo.
 ## EP3 — alvo 20/12 — "Como fazer o gato parar" (parte 2)
 Artigo: o mesmo do EP2.
 Abertura (0-1,5 s): Thor de frente, gato ao fundo. Texto grande: "COMO FAZER O GATO PARAR DE GRITAR"
-FALA (do Allan): "Como fazer o gato parar de gritar de madrugada? Parte dois. Um: brinca com ele antes de dormir, até cansar. Dois: a última comida do dia vai bem tarde. Três, o mais difícil: miou de madrugada, não levanta. Levantou, ele ganhou. Se ele começou isso de repente, ou já é idoso, veterinário. Manda pra quem não dorme por causa de gato. E segue o Thor."
+FALA (revisada pelo Allan em 14/12 09:21, substitui a anterior): "Como fazer o gato parar de gritar de madrugada? Parte dois. Anota aí. Um: brinca com ele antes de dormir, até cansar. Dois: a última comida do dia vai bem tarde. Três, o mais difícil: miou de madrugada, não levanta. Levantou, ele ganhou. Se ele começou isso de repente, ou já é idoso, veterinário. Manda pra quem não dorme por causa de gato. E segue o Thor, que eu mereço."
 Cenas:
 1. 0,0-3,5 s "Como fazer o gato parar de gritar de madrugada?" — Thor frente + gato ao fundo (2 cortes).
 2. 3,5-4,7 s "Parte dois." — selo "PARTE 2" + Thor.
