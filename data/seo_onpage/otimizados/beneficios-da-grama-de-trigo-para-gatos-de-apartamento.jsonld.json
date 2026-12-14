@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Beneficios da grama de trigo para gatos de apartamento: guia prático",
+    "description": "Beneficios da grama de trigo para gatos de apartamento: guia prático. Gatos criados exclusivamente em apartamentos desfrutam de segurança contra...",
+    "datePublished": "2026-12-13",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/beneficios-da-grama-de-trigo-para-gatos-de-apartamento",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/beneficios-da-grama-de-trigo-para-gatos-de-apartamento"
+    },
+    "image": "https://tutorialpet.com.br/imagens/beneficios-da-grama-de-trigo-para-gatos-de-apartamento.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "A grama de trigo contém glúten perigoso para o gato?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. O glúten é uma proteína presente nos grãos maduros do trigo. As folhas jovens colhidas nos primeiros dias de crescimento são livres desse componente concentrado, sendo compostas basicamente por água, clorofila e fibras."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso pegar grama comum do jardim do condomínio para o gato?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não é recomendado. Gramados externos costumam receber fertilizantes químicos, pesticidas contra pragas e dejetos de animais que podem transmitir verminoses e parasitas graves. Cultivar o broto em casa elimina esses riscos."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Gato filhote pode consumir grama de trigo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Filhotes em fase de desmame que já comem alimento sólido podem interagir com a grama, mas o consumo deve ser mínimo e sob supervisão, pois o sistema digestório jovem ainda está em maturação. Em caso de dúvidas, consulte o médico-veterinário do pet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual a diferença entre grama de trigo e catnip?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A grama de trigo (*Triticum aestivum*) é um alimento complementar fibroso para mastigação física e trânsito intestinal. O catnip (*Nepeta cataria*) é uma erva aromática que atua no sistema neurológico por meio do composto nepetalactona, provocando excitação ou relaxamento quando cheirada.  ---"
+        }
+      }
+    ]
+  }
+}
