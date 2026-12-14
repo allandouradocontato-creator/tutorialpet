@@ -125,3 +125,11 @@
 - ManyChat: sessão deslogada (pede link por e-mail/conta social); pelas notas do repo o Facebook Messenger nunca foi conectado e a automação ligada a UM post. Automação GRAMA NÃO criada ainda: depende de login do Allan. Plano B: "comenta GRAMA" + link do artigo no 1º comentário.
 - Técnica: ElevenLabs no painel embutido abre diálogo nativo de salvar (ninguém consegue responder). No Chrome do Allan, clicar no item do histórico faz o <audio> carregar como data: URI; fetch + <a download> grava em Downloads sem diálogo. Computer use não consegue controlar o app do Claude (bloqueado).
 - EP1 v2 leve montado (24,5 s, legenda=fala, carimbo, música baixa; HeyGen abertura+fecho no jardim, 720p). Enviado ao Allan para aprovação; NADA agendado. Script: clipe/motor/montar_thor_ep1_v2.py. HeyGen gerou 9,08 s (fala de 0,89 a 8,05 s).
+
+## 14/12/2026 12:35-12:50 — correções do Allan no EP1
+- Faltava imagem do cachorro comendo grama no gancho: regra = o gancho SEMPRE mostra a cena do problema (Pexels 7683197, campo verde).
+- "Guia de quê?": CTA tem que dizer o que a pessoa recebe. Novo CTA: "me segue e comenta GRAMA, só recebe quem me segue" (seguir é condição).
+- EP2 = Thor dedurando o gato (anunciado no fim do EP1).
+- Voz final: 160 caracteres ElevenLabs (~0,15%). HeyGen: o upload de áudio travou 4x (arquivo aceito, sem requisição de rede); NADA gasto. Plano B aplicado: Thor só na abertura (2,4-5 s, já pago); fecho em voz sobre clipes + legenda.
+- Chrome bloqueia 2º download automático no mesmo site; baixar 1 por vez ou navegar direto na URL do .mp4.
+- Allan pediu enxugar o feed do Tutorial Pet em 70% (manter só os mais vistos): levantar views, listar, ele confere ANTES de apagar.

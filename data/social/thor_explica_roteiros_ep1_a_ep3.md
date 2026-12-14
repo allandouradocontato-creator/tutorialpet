@@ -91,3 +91,9 @@ Mudanças de conteúdo a aprovar: EP1 troca "vomitar" por "começar do nada / fi
 ## EP1 — ROTEIRO APROVADO 14/12 (v2, gancho do flagra) — substitui a versão anterior
 Me pegou comendo grama de novo, né? E já achou que eu tô doente! Errou! São dois motivos, e o segundo é culpa sua! Um: eu gosto, ué! Dois: tédio. Ninguém brincou comigo hoje! Mas se começar do nada, ou eu ficar molinho, aí é veterinário, tá? Comenta GRAMA que eu te mando o guia! E me segue, que o próximo é o gato!
 CTA: comentar GRAMA (guia). Link do artigo no 1º comentário. Cenário: jardim.
+
+## EP1 v3 (14/12, aprovado pelo Allan) — fala final nova
+Final: "Quer o guia pra descobrir a causa e resolver esse hábito? Me segue e comenta GRAMA: só recebe quem me segue! E no próximo vídeo eu vou dedurar o gato!"
+Gancho: abre com cachorro comendo grama (flagra) e só depois o Thor. EP2 = Thor dedurando o gato.
+CTA PADRÃO da série: "me segue e comenta [PALAVRA], só recebe quem segue" + dizer o QUE é o guia (nunca só "o guia").
+Todo episódio mostra a cena do problema no gancho (o Thor sozinho falando não basta).
