@@ -138,3 +138,7 @@
 - Allan: a maior fraqueza do EP1 v3 era o vídeo inicial (cachorro pequeno no meio da grama, sem atrativo, sem movimento). Também corrigiu a fala: "pelo menos dois motivos", não "são dois motivos".
 - Aprendizado: abertura precisa de bicho GRANDE no quadro, rosto/olhar visível, movimento e emoção no 1º frame. Criada a skill biblioteca/habilidades/gancho_video_atraente.md (checklist de 7 itens, fórmulas, onde buscar modelos). Antes de escolher clipe de abertura: mínimo 5 candidatos com nota.
 - EP1 v4 (leve) montado com abertura nova (Pexels 13002664, bernese mastigando grama em close) e a fala corrigida; aguardando aprovação do Allan, nada agendado.
+
+## 14/12/2026 15:01 — Refino da skill de gancho (EP1 v4 reprovado na abertura)
+- Allan: no v4 o cachorro ficou maior, mas o movimento é muito pequeno; tem que ter movimento MAIOR e bicho mais agradável, sorridente.
+- Regra nova na skill: movimento de corpo inteiro e simpatia (boca aberta, língua, rabo) são eliminatórios; medir movimento nos 2 primeiros segundos; nota mínima 8 de 9. Movimento + sorriso valem mais que o assunto exato.
