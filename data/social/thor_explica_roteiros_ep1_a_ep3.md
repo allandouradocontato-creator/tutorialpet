@@ -77,7 +77,7 @@ Primeiro comentário: link do artigo.
 - Plano B se a boca ficar artificial: Thor em clipe normal (sem mexer a boca) com a voz por cima.
 
 ## VERSÃO ANIMADA 14/12 09:56 (substitui as falas rabugentas; aguardando aprovação do Allan, nenhuma voz gerada)
-Tom: Thor animado, arteiro e divertido; sem resmungo. Cenas, textos de abertura e legendas iguais.
+Tom APROVADO 14/12 10:20: Thor animado, arteiro e divertido, voz Sergio com sorriso (estabilidade ~12%, tags [excited] e [laughs]); sem resmungo. Cenas, textos de abertura e legendas iguais.
 
 EP1: "Você acha que eu como grama porque tô doente? Calma, que eu explico! Na maioria das vezes, é porque eu gosto. Ou porque tô entediado e ninguém brincou comigo hoje. Mas se começar do nada, ou eu ficar molinho, aí é veterinário, tá? Manda pra quem tem um comedor de grama em casa! E segue aqui, que no próximo vídeo eu vou dedurar o gato!"
 
