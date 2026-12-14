@@ -1555,7 +1555,8 @@ temas:
   status: pendente
 - termo: como identificar fontes de agua seguras em areas pet friendly publicas
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-13'
 - termo: como evitar que caes e gatos disputem brinquedos no mesmo ambiente
   pilar: comportamento
   status: pendente
@@ -1702,4 +1703,7 @@ temas:
   status: pendente
 - termo: quais cuidados ter ao viajar de onibus com cachorro de grande porte
   pilar: utilidade_publica
+  status: pendente
+- termo: o que esperar nos primeiros dias ao adotar gato adulto
+  pilar: adocao
   status: pendente
