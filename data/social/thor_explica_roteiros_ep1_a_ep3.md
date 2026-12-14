@@ -86,3 +86,8 @@ EP2: "Seu gato te acorda às três da manhã? O meu também! Eu moro com um, e e
 EP3: "Como fazer o gato parar de gritar de madrugada? Parte dois! Anota aí! Um: brinca com ele antes de dormir, até cansar. Dois: a última comida do dia vai bem tarde. Três, o mais difícil: miou de madrugada, você não levanta! Levantou, ele ganhou! Se começou do nada, ou ele já é idoso, veterinário. Manda pra quem não dorme por causa de gato! E segue o Thor, que eu mereço!"
 
 Mudanças de conteúdo a aprovar: EP1 troca "vomitar" por "começar do nada / ficar molinho" (o artigo cita início repentino e apatia, não vômito). EP2 "bicho da madrugada" vira "caçador" (artigo diz crepuscular). "alguém levantou e deu comida", "não levanta" e "idoso" seguem fora do artigo (plano: acrescentar 2 linhas ao artigo antes de 20/12).
+
+
+## EP1 — ROTEIRO APROVADO 14/12 (v2, gancho do flagra) — substitui a versão anterior
+Me pegou comendo grama de novo, né? E já achou que eu tô doente! Errou! São dois motivos, e o segundo é culpa sua! Um: eu gosto, ué! Dois: tédio. Ninguém brincou comigo hoje! Mas se começar do nada, ou eu ficar molinho, aí é veterinário, tá? Comenta GRAMA que eu te mando o guia! E me segue, que o próximo é o gato!
+CTA: comentar GRAMA (guia). Link do artigo no 1º comentário. Cenário: jardim.
