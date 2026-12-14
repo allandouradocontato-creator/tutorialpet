@@ -1,7 +1,8 @@
 # Estratégia social (Estrategista de Redes Sociais, 16/10/2026 11:29). Só recomendação: nada aqui publica ou agenda sozinho.
 # Fontes: Zernio (FB, IG) e Buffer (TikTok). Metricool descontinuado em 13/10. Plano de mudança: data/social/plano_de_mudanca_16_10.md
-versao: 25
-atualizado_em: "2026-11-16 07:10 Fortaleza"
+versao: 26
+atualizado_em: "2026-12-14 07:40 Fortaleza"
+versao_anterior_atualizado_em_25: "2026-11-16 07:10"
 versao_anterior_atualizado_em_24: "2026-11-09 07:10"
 versao_anterior_atualizado_em_23: "2026-11-01 07:10"
 versao_anterior_atualizado_em_22: "2026-10-31 07:07"
@@ -23,7 +24,7 @@ horarios:
   regra: "Slots fixos todos os dias; nunca duas redes no mesmo horario. CONGELADOS (nao testar horario agora)."
   facebook: {manha: "10:00", tarde: "14:00", noite: "19:00", curto: ["08:30", "21:00"]}   # 12:00 FECHADO em 01/11 (mediana 9 views, n9; E168)
   tiktok: {manha: "10:20", tarde: "14:20", noite: "20:20", meme_curto: "17:10"}
-  instagram: {manha: "11:00", tarde: "15:00", noite: "20:00", curto: ["21:10"]}   # 13:00 meme suspenso
+  instagram: {manha: "11:00 (TESTE E284: 12:30 por 3 dias)", tarde: "15:00", noite: "20:00", curto: ["21:10"]}   # 13:00 meme suspenso
   grade_2_melhores: {facebook: ["10:00", "19:00"], instagram: ["11:00", "20:00"], tiktok: ["10:20", "20:20"]}
   dias: [seg, ter, qua, qui, sex, sab, dom]
   base_01_11: "Posts >=24h, 13/10+: FB 08h 342 (n6), 10h 213 (n15), 14h 225 (n15), 19h 209 (n18), 21h 292 (n6), 12h 9 (n9); IG 11h 32 (n15), 20h 52 (n18), 21h 122 (n7, curtos); TikTok 10:21 197 (n10), 14:21 201 (n13), 20:21 185 (n18). Formato pesa mais que hora. Metricool Instagram 2026 (24 mi posts, 01/07/2026): pico 20h; alcance qua 11-13h; interacao sab 9-13h."
@@ -534,3 +535,11 @@ rodada_2026_11_16:   # Estrategista 16/11 07:10; so recomendacao. Dados: Zernio 
     gatilho: {facebook_tempo_s: 6, instagram_skip_pct: 70, tiktok_tempo_s: 4, share_por_posts_tiktok: 4}
     testes: ["T1 tema gato 2/3 do dia", "T2 duracao 15-20 s", "T3 serie parte 1/2 e 2/2"]
     estado_gatilho: "FB disparou (4,5 s; mediana 223); IG nao; TikTok sem leitura (banido)"
+rodada_2026_12_14:   # data/social/estrategia_social.md (26a edicao); plano: data/social/plano_de_mudanca_2026-12-14.md
+  gatilho: "disparou: FB tempo mediano 4,6 s (<6) e views 223; TikTok tempo 3,0 s (<4) e 1 share em 10. IG acima do limite (skip 61%, views 99)"
+  horarios: {decisao: "FB 10/14/19 e TikTok mantidos; IG 11:00 -> 12:30 em teste de 3 dias (E284)", base: "IG 11h 73 (n4), 15h 115 (n4), 20h 117 (n5); FB 10h 215 (n4), 14h 290 (n4), 19h 213 (n5); TikTok 10h 200 (n4), 14h 328 (n2), 20h 229 (n4)"}
+  tema: "gato x cachorro mediana FB 315 x 204, IG 125 x 73, TikTok 269 x 243 (n6 x n7); T1 60% gato (E285)"
+  hashtags_fb: "cortar para 3 incluindo #tutorialpet (legendas de 08-13/12 tem 4-5)"
+  perguntas_novas: {gato: ["Dia ou noite: quando o seu gato é mais ativo?", "Seu gato mia de madrugada? Sim ou não", "Já tentou passear com seu gato? Conta em uma palavra"], cachorro: ["Seu cachorro come rápido? Sim ou não", "Quantos passeios por dia? Responde com um número", "Qual o primeiro objeto que ele destruiu?"]}
+  regra_pergunta: "pergunta de 1 palavra ou número, dita no fim do vídeo e repetida na legenda; 'Sim ou não' só na legenda = 0 comentários em 3 posts"
+  painel_meta_2_semanas: {fb: "views mediana 240, tempo >=5 s", ig: "views mediana 110, skip <=60%", tiktok: "tempo >=4 s, 1 share a cada 4 posts", seguidores: "FB +1/dia, IG +1/dia"}
