@@ -113,3 +113,4 @@
 - 14/12 09:42 Allan: Thor rabugento nao gera empatia. Novo tom: ANIMADO, engracado e divertido (arteiro simpatico, nao resmungao). Falas EP1-EP3 precisam ser reescritas nesse tom antes de gerar voz; teste do tom rabugento (Sergio s78/s35) descartado como direcao.
 - 14/12 10:10 ElevenLabs: teste do Thor ANIMADO (Sergio, estabilidade 25%, 'Você acha que eu como grama porque tô doente? Calma, que eu explico!', 2 takes, ~68 creditos = ~0,06% do saldo restante; saldo ~105.613). Aguardando escolha do Allan.
 - 14/12 10:12 Allan ouviu Sergio s25 animado: quer MAIS ENERGIA ainda. Proximo teste: estabilidade ainda menor e/ou tags de emocao e/ou outra voz; avisar custo em % antes.
+- 14/12 10:14 ElevenLabs: teste Thor SORRISO + energia (Sergio, estabilidade ~12%, tags [excited] e [laughs], 88 creditos = ~0,08% do saldo restante; saldo ~105.525). Allan pediu 'tom de sorriso'. Tags de emocao funcionam no Eleven v4 (aparecem em roxo). Aguardando escolha.
