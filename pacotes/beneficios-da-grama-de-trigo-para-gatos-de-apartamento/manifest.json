@@ -1,6 +1,6 @@
 {
   "slug": "beneficios-da-grama-de-trigo-para-gatos-de-apartamento",
-  "status": "aprovado",
+  "status": "agendado",
   "criado_em": "2026-12-13T18:13:31+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/beneficios-da-grama-de-trigo-para-gatos-de-apartamento",
   "voz": {
@@ -27,5 +27,21 @@
     ],
     "em": "2026-12-13T18:14:26+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendamento": {
+    "data": "2026-12-16",
+    "turno": "A",
+    "facebook": {
+      "quando": "2026-12-16T10:00-03:00",
+      "zernio_id": "6b1fd1bc2b3d6afb63aef8e1"
+    },
+    "instagram": {
+      "quando": "2026-12-16T11:00-03:00",
+      "zernio_id": "6b1fd1bf2b3d6afb63aef8f4"
+    },
+    "tiktok": {
+      "quando": "2026-12-16T10:20-03:00",
+      "buffer_id": "6b1fd1c087cff5d002735946"
+    }
+  }
 }
