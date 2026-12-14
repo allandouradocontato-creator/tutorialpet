@@ -151,3 +151,9 @@
 1. **"Gato ou cachorro: quem acorda primeiro?" (enquete binária de 1 palavra, Reel)** — plano B se a série perder em 15/12; resposta fácil. Risco: baixo. Custo: baixo.
 2. **"Sinais de que seu gato confia em você" (série numerada, 2 Reels)** — comportamento felino (tema que mais rende) com promessa da parte 2. Risco: baixo (sem saúde). Custo: baixo.
 3. **"Qual o nome do seu gato? Conta aqui" (UGC no FB)** — página responde com 1 curiosidade; destrava comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
+| 2026-12-14 09:30 | Diretor de Audiência | SEM MUDANÇA DE MEDIDA, ROTA ALINHADA AO PADRÃO V2 DO ALLAN: FB 20 (+0), IG 10 (+0), TikTok sem dado (banido); terceiro 0 (17 posts), DM novo 0; série Parte 1/2 (E278/E282) e 3/dia FB/IG (E287 A) supersedidas pelo padrão v2 (THOR EXPLICA, 1 post/2 dias); corte 15/12 inalterado (FB >= 21 ou terceiro); E288; ficha 2026-12-14_audiencia_rodada.md; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 14/12/2026
+1. **"Thor responde: o que o tutor pergunta no comentário" (série curta, 15 s)** — pergunta real de comentário vira episódio com o Thor; motivo para comentar e seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo (reaproveita ativos do Thor).
+2. **"Ranking do Thor: 3 cantinhos que todo gato ama" (lista de 3, Reel)** — formato de lista com pergunta de 1 palavra no fim; gato é o tema que mais rende. Risco: baixo. Custo: baixo.
+3. **"Mande o apelido do seu pet que o Thor reage" (UGC no FB)** — destrava o primeiro comentário de terceiro sem prêmio. Risco: baixo (só pet, sem dado de menor). Custo: baixo.

@@ -45,3 +45,4 @@ Skill: biblioteca/habilidades/audiencia_ganchos_e_cadencia.md (v2, 22/10/2026). 
 2026-12-10 | regra aplicada: priorizar tema com maior FB e fechar com pergunta de 1 palavra | FB gato 277-483 vs cachorro 134-214 (n=5), FB 19 (+1), terceiro 0 | mantém
 2026-12-12 | regra aplicada: gatilho de corte da ficha (série "Parte 1/2" quando FB<21 e terceiro 0) | FB 19 (+1 em 3 dias), terceiro 0, n=1 follow | altera: série numerada de gato 13-15/12
 2026-12-13 | regra aplicada: manter gatilho da ficha, medir pela janela 12-15/12 e exigir par Parte 1/2+2/2 aprovado | FB 20 (+1), IG 10, terceiro 0 (n=1 follow) | mantém; corte 15/12
+2026-12-14 | regra aplicada: cadência menor com abertura em 1,5 s (padrão v2 do Allan, não testada ainda) | linha de base FB 20/IG 10, terceiro 0 | altera: 3/dia -> 1 post a cada 2 dias; ler em 15/12 e 17/12

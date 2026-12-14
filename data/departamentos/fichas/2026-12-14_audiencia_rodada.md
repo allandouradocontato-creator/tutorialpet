@@ -1,0 +1,9 @@
+# Ficha — audiência 14/12/2026 09:30 (Diretor de Audiência) — véspera do corte 15/12
+- Departamento / Diretor / data-hora: Audiência e Redes / Diretor / 14/12 09:30 Fortaleza
+- Assunto e objetivo: audiência real; acompanhar o gatilho de 12/12 e alinhar com o padrão v2 do Allan (14/12 09:05-09:12).
+- Dados (Zernio 14/12 07:33Z): FB 20 (+0; 17 em 08/12), IG 10 (+0), TikTok SEM DADO (banido, E243/E247/E184). Comentário de terceiro 0 (17 posts de 10-13/12, todos commentCount 0), DM novo 0 (2 conversas antigas, 1 de restaurante), contatos ManyChat 0.
+- Pareceres: Operador 14/12 07:44: 7 pacotes de gato reprovados nos quadros/portões, extras não criados, Buffer sem upload (E274). Estrategista 14/12 (E284-E286): gato lidera; IG 11:00 é o pior slot. Demais: sem parecer de <agente> (rotinas paradas).
+- Decisão: (1) O padrão v2 do Allan (1 post a cada 2 dias em FB/IG + série THOR EXPLICA) VALE e substitui a série "Parte 1/2" de gato (E278/E282) e a meta de 3 vídeos/dia em FB/IG (E287 Opção A passa a "supersedida" para FB/IG). Quem tinha razão: Allan, porque 28 dias de volume (3/dia) deram +6 no FB e +6 no IG sem comentário de terceiro; o gargalo é qualidade, não quantidade. (2) Corte 15/12 inalterado como medição: GANHOU = FB >= 21 ou 1 comentário de terceiro; senão NEUTRO/PERDEU, e o caminho já é o do padrão v2 (sem nova mudança de rota). (3) TikTok: fila acaba 15/12; segue o que o Agendador já tem, sem expandir (banido, sem leitura).
+- Textos aprovados: nenhum novo. Os roteiros THOR EXPLICA têm 3 divergências com o artigo (arquivo thor_explica_roteiros_ep1_a_ep3.md): só produzir após o Allan decidir; sem preço, sem Fortaleza, sem dose/alegação médica, nada ao vivo no ManyChat.
+- Ações: E288 (Agendador/Operador, 15/12). Pedido ao Allan (já abertos, nada novo): escolher a voz do Thor e decidir as 3 divergências dos roteiros; TikTok banido E243/E247; Buffer upload E274; ElevenLabs E262.
+- Status: aprovada pelo Diretor
