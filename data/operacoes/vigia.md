@@ -1,13 +1,14 @@
-# Vigia de Rotinas — Dados até 2026-12-13 19:30 (Fortaleza)
-CORRIGI: 0 | PRECISO DO ALLAN: 2 (Estrategista ACCESS_DENIED 13 dias; 3 vigias suspensos por PC ausente) + ficha E281 (capa Zezé, dono nuvem) | Rotinas falhando/suspensas hoje: 4 (meta zero)
+# Vigia de Rotinas — Dados até 2026-12-14 07:35 (Fortaleza)
+CORRIGI: 0 | PRECISO DO ALLAN: 1 (3 rotinas suspensas por PC ausente, V-DISPARO2) | Rotinas falhando/suspensas hoje: 3 (meta zero)
 | rotina | estado | último run | problema | idade do último resultado / correção |
 |---|---|---|---|---|
-| Estrategista de Redes v2 | FALHA | 30/11 FAILED ACCESS_DENIED | próxima seg 14/12 07:07 | fire_trigger negado pelo modo auto antes (não contornei); V-DISPARO2; idade 13 dias |
-| Vigia comentários anúncios, Vigia Tarefas FB, Medidor | SUSPENSAS | device_absent | exigem o PC do Allan | V-DISPARO2 |
-| Dir. Operação/Conteúdo/Audiência/Produto, Auditor, Segurança, 1+1, Operador, Agendador | ok | SUCCEEDED 09-13/12 | - | idade < 24 h |
-| fabrica.yml | verde | 13/12 17:59Z dispatch | - | ~1,5 h |
-| publicar_blog.yml | verde | 13/12 18:32Z dispatch | - | ~1 h |
-| Blog | ok | Zezé 200; 1+ artigo hoje | AdSense: capa PROIBIDA Zezé + 6 artigos em 3 grupos de capa repetida + buraco histórico 20/11-08/12 | artigo novo 18:40Z; capa Zezé segue proibida (E281, Dir. Conteúdo seg 14/12 11:37) |
-| FB / IG / TikTok | ok | agendados: FB/IG 3 posts, TikTok 13/12 22:30Z, 14/12 13:20Z, 15/12 13:20Z | Zernio 8 falhas antigas (Out/Nov), Buffer 4 erros antigos (TikTok banido, Nov) | sem novos |
-| Issues | #92 (resolvida), #52 #85 SAUDE | - | - | - |
+| Estrategista de Redes v2 | PENDING (normal) | disparou 07:07 hoje (cron seg) | último SUCCEEDED/FAILED: 30/11 ACCESS_DENIED | 12 min; conferir 11:19 (E34), sem fire_trigger |
+| Vigia comentários anúncios, Vigia Tarefas FB, Medidor | SUSPENSAS | device_absent (10-11/12) | exigem o PC do Allan (Chrome) | V-DISPARO2 aberta; Medidor com teste encerrado |
+| Dir. Operação/Conteúdo/Audiência/Produto, Auditor, Segurança, 1+1, Operador, Agendador | ok | SUCCEEDED 09-14/12 | - | < 24 h |
+| fabrica.yml | verde | 14/12 01:17Z | - | ~6 h |
+| publicar_blog.yml | verde | 14/12 08:01Z dispatch | - | ~0 h; artigo de hoje commitado 08:12Z |
+| Blog | ok | 158+ artigos, 0 aprovados sem página | AdSense: 3 FALHAS (buraco histórico 20/11-08/12, 3 grupos de capa repetida, capa proibida Zezé) | E281b/E283 com Dir. Conteúdo 14/12 11:37; não redisparei capas (mesma causa SEM_CAPA) |
+| FB / IG / TikTok | ok | FB/IG 2 posts agendados + publicados recentes; TikTok agendado 14/12 13:20Z e 15/12 13:20Z (2, abaixo de 3/dia) | Zernio 8 falhas antigas (Out/Nov); Buffer 4 erros antigos (TikTok banido, Nov) | sem erro novo; E281/E282 (par Parte 1/2 e 2/2) com Operador 14/12 |
+| Issues | #92 (resolvida: publicar_blog verde 12/12 11:32Z), #52 #85 SAUDE antigas | - | abertas sem ação | - |
+| Estoque media | 175 manifests | - | contagem por API | - |
 | ElevenLabs | sem leitura | creditos_eleven.yml 28/10 | sem dado | - |
