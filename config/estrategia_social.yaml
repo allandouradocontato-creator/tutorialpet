@@ -16,6 +16,14 @@ versao_anterior_atualizado_em_16: "2026-10-25 07:08"
 versao_anterior_atualizado_em_15: "2026-10-22 08:00"  # rodada 22/10 07:35 (11a edicao): regra FB/IG nunca no mesmo minuto (E23); serie 7 erros = cartao de imagem (viola c); preco velho em 4 arquivos (E22 ampliada)
 versao_anterior_atualizado_em_14: "2026-10-21 17:25"  # rodada 17:07 (10a edicao): E21 FB 12:00 em observacao; E22 preco velho; isca_digital reescrita como ESTADO
 versao_anterior_atualizado_em: "2026-10-21 07:20"  # rodada 17:07 (ciclo continuo): slot FB 12:00 reaberto so p/ meme (E12); 4 TikToks agendados com link no perfil (E13)
+cadencia_fb_ig_2026_12_14:   # decisao do Allan 14/12/2026; TikTok e blog NAO mudam
+  regra: "FB e IG: 1 post a cada 2 dias (mesmo video), dias 14, 16, 18, 20/12 e seguintes; dia impar sem post novo. Substitui 1 a 3 por dia so em FB/IG."
+  horarios: {facebook: "10:00", instagram: "11:00"}
+  estoque_alvo_posts_a_frente: 2
+  padrao: "data/social/padrao_post_v2.md"
+  medicao_48h: {ig_pulos_max: 0.45, compartilhamentos_min: 1, seguidores_novos_min: 1, registro: "data/audiencia/aprendizado.md", se_falhar: "trocar o gancho no post seguinte"}
+  base_zernio_08_a_13_12: "IG pulos 48% a 78%; tempo medio 4 a 9 s em videos de 36 a 57 s; 3 compartilhamentos e 2 comentarios em 30 posts; 3 seguidores, todos de comportamento de gato"
+  reserva: "rotina-de-exercicios-mentais-para-caes-de-raca-gigante (saiu da agenda de 15/12)"
 status_publicacao:
   alerta: "Sem erros em 16/10. Zernio >=30 agendados FB/IG; Buffer 9 agendados TikTok (teto gratis = 10). 5 legendas TikTok agendadas dizem 'link no perfil' (areia, banho, piso, racao seca, cotonete): trocar por 'busque no blog'."
   teste_horarios_ab: "ENCERRADO como fator de decisao em 16/10 (8 posts por rede sem sinal; mesmo video de 40-55s nos 3 slots). Horarios congelados; o fator agora e formato/abertura."

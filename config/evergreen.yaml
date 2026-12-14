@@ -7,6 +7,8 @@ dias_minimos_desde_ultimo_post: 7
 maximo_por_dia: 3
 registro: data/social/evergreen_log.md      # uma linha por reuso: data/hora, slug, rede, id do post
 prioridade:
+  # RESERVA 14/12: pacote tirado da agenda de 15/12 (FB/IG); so usar em dia par se faltar pacote v2 (ver padrao_post_v2.md)
+  - rotina-de-exercicios-mentais-para-caes-de-raca-gigante
   - com-que-frequencia-dar-banho-em-cachorro               # campeão de views no TikTok (cheirinho forte, ~1.000 views)
   - como-fazer-o-gato-beber-mais-agua                     # TikTok ~577 views
   - plantas-toxicas-para-gatos                            # TikTok ~310 views
