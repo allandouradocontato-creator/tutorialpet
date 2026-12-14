@@ -150,3 +150,10 @@
 
 ## 14/12/2026 15:21 — EP1 v6
 - Legenda inicial trocada para "ME PEGOU / FAZENDO ARTE / DE NOVO, NÉ?" (collie correndo não mostra grama na boca). Aguardando OK do Allan; nada agendado.
+
+## 14/12/2026 16:30 — Thor Explica: fecho tem que explicar a solução do guia (decisão do Allan)
+- 15:31: legenda de abertura do EP1 volta a "ME PEGOU COMENDO GRAMA DE NOVO, NÉ?" com cena real de cachorro comendo grama (v7). "Fazendo arte" rejeitado: legenda tem que bater com a imagem.
+- 15:54: o fecho não explicava o que o e-book entrega. Regra: todo CTA diz QUAL problema o guia resolve e COMO (passo a passo/rotina), além de "me segue e comenta [PALAVRA], só recebe quem me segue".
+- Fechos novos (ElevenLabs Sergio, ~0,5% do saldo restante, autorizado): EP1 GRAMA (v8), EP2 MADRUGADA (rotina da noite), EP3 SONO (rotina de sono). Legendas = fala.
+- Pendente antes de publicar: criar os guias GRAMA, MADRUGADA e SONO exatamente com o que o fecho promete + automações ManyChat (precisa do login do Allan por e-mail/Google, nunca Facebook). Nada agendado até o OK dos vídeos.
+- Achado técnico: o shell da nuvem consegue baixar do Pexels via curl com a URL real da página do vídeo.
