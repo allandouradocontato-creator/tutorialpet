@@ -1,8 +1,8 @@
-# Auditoria de anúncios - 13/12/2026 09:35 Fortaleza (12:35 UTC). Windsor facebook, conta 1956794111415592. Anterior: 12/12.
-Dados até 2026-12-13 09:35 (Fortaleza). Conta original 1213984913380523 SEGUE fora do Windsor (só a 1956794111415592 está conectada); 28/10-08/11 e Filme v10 = UNKNOWN.
-- Sem ALERTA de gasto. Campanha "SeC · Corte Resumo v5 · pixel certo" segue PAUSED; Windsor (14/11-13/12): só 2 linhas, ambas R$ 0,00 (14/11 com 1 início sem gasto; 18/11). Último gasto 13/11. Nenhuma outra campanha na conta.
+# Auditoria de anúncios - 14/12/2026 09:35 Fortaleza (12:35 UTC). Windsor facebook, conta 1956794111415592. Anterior: 13/12.
+Dados até 2026-12-14 09:35 (Fortaleza). Conta original 1213984913380523 SEGUE fora do Windsor (só a 1956794111415592 está conectada); 28/10-08/11 e Filme v10 = UNKNOWN.
+- Sem ALERTA de gasto. Campanha "SeC · Corte Resumo v5 · pixel certo" segue PAUSED; Windsor 7 dias (07-14/12): 0 linhas, gasto R$ 0,00; 14/11-14/12: só 2 linhas R$ 0,00 (14/11 com 1 início sem gasto; 18/11). Último gasto 13/11. Nenhuma outra campanha na conta.
 - Acumulado conhecido (09-13/11): R$ 137,99 · 223 cliques no link · 13 inícios no período (14 com o de 14/11; R$ 9,86) · 0 compras no pixel. Sem dado novo desde 15/11.
-- PROMPT DESATUALIZADO (5º aviso): o EXTRA de 31/10 ("vale na leitura de 01/11") segue no prompt da rotina. Já feito em 01-15/11; hoje é 13/12 e não há gasto novo, então não refiz idade/sexo, região, posicionamento nem por anúncio. Remover o EXTRA do prompt (só o Allan/Executor altera; não mexi).
+- PROMPT DESATUALIZADO (6º aviso): o EXTRA de 31/10 ("vale na leitura de 01/11") segue no prompt da rotina; hoje é 14/12, sem gasto novo, não refiz os cortes de perfil (já feitos em 01-15/11). Remover o EXTRA do prompt (só o Allan/Executor altera; não mexi).
 - Clone da main OK (HEAD = 38d0f36); add_repo não existe como ferramenta nesta sessão, usei o clone presente.
 - Eventos do vídeo explicativo e vendas Kiwify/UTM: UNKNOWN (Windsor só dá total; sem Chrome na nuvem). Cobertura dos 6 passos < 60%: não declaro "saúde da conta".
 - Número do departamento: R$ 9,86 por checkout iniciado (n=14, último dado); gasto da semana R$ 0,00.
