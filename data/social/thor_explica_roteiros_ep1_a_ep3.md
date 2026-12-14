@@ -68,3 +68,10 @@ Primeiro comentário: link do artigo.
 - EP1 em versão leve: produzir logo após a voz escolhida e mostrar ao Allan antes de agendar. Regra de data: pronto e aprovado até 16/12 -> substitui o post antigo (gato e plantas: FB 6b1fd1bc2b3d6afb63aef8e1 / IG 6b1fd1bf2b3d6afb63aef8f4); senão o antigo sai e o EP1 vai para 18/12 (EP2 e EP3 deslocam 2 dias: 20/12 e 22/12).
 - Medição em 48 h por post: IG pulos < 45%, >= 1 compartilhamento, >= 1 seguidor -> data/audiencia/aprendizado.md; se falhar, trocar o gancho no post seguinte.
 - Observação de base: "cachorro come grama" (08 e 09/12) fechou FB 133-134, IG 80-99, TikTok 181 (aprendizado.md); o gancho do EP1 é novo (voz do Thor, abertura em movimento), mas o tema já rodou abaixo de 200.
+
+---
+## ACRÉSCIMO 14/12 09:25 — Thor falante (avatar) só na abertura e no fecho
+- Imagem-base escolhida: data/vsl/filme/fichas/thor_frente.png (480x832, de frente, sorriso largo, boca aberta, quarto claro). Alternativas descartadas: thor_neutro.png e thor_f3_jovem.jpg (boca fechada, fundo de estúdio), thor_34.png (3/4, olhando de lado). Limite: 480x832 é baixa; se a boca ficar artificial, ver plano B.
+- Estrutura: ABERTURA falada pelo Thor (2 a 3 s, muda a cada episódio) + MEIO só com a voz do Sergio sobre clipes + FECHO FIXO ("E segue o Thor, que eu mereço.") gerado uma vez e reutilizado em todos os episódios.
+- HeyGen (lido 14/12 09:30): plano Pro, 495 créditos restantes. Custo de referência do repo (Avatar IV Turbo, 1080p retrato): ~0,8 crédito/s. Teste de 3 s de sincronização labial ~2,4 créditos = ~0,5% do saldo restante (até ~0,6% se arredondar para 3 créditos). Fecho fixo (~3 s): ~0,5%, uma vez só. Abertura por episódio (2 a 3 s): ~0,4 a 0,5%. Gasto só após OK do Allan.
+- Plano B se a boca ficar artificial: Thor em clipe normal (sem mexer a boca) com a voz por cima.
