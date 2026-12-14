@@ -75,3 +75,14 @@ Primeiro comentário: link do artigo.
 - Estrutura: ABERTURA falada pelo Thor (2 a 3 s, muda a cada episódio) + MEIO só com a voz do Sergio sobre clipes + FECHO FIXO ("E segue o Thor, que eu mereço.") gerado uma vez e reutilizado em todos os episódios.
 - HeyGen (lido 14/12 09:30): plano Pro, 495 créditos restantes. Custo de referência do repo (Avatar IV Turbo, 1080p retrato): ~0,8 crédito/s. Teste de 3 s de sincronização labial ~2,4 créditos = ~0,5% do saldo restante (até ~0,6% se arredondar para 3 créditos). Fecho fixo (~3 s): ~0,5%, uma vez só. Abertura por episódio (2 a 3 s): ~0,4 a 0,5%. Gasto só após OK do Allan.
 - Plano B se a boca ficar artificial: Thor em clipe normal (sem mexer a boca) com a voz por cima.
+
+## VERSÃO ANIMADA 14/12 09:56 (substitui as falas rabugentas; aguardando aprovação do Allan, nenhuma voz gerada)
+Tom: Thor animado, arteiro e divertido; sem resmungo. Cenas, textos de abertura e legendas iguais.
+
+EP1: "Você acha que eu como grama porque tô doente? Calma, que eu explico! Na maioria das vezes, é porque eu gosto. Ou porque tô entediado e ninguém brincou comigo hoje. Mas se começar do nada, ou eu ficar molinho, aí é veterinário, tá? Manda pra quem tem um comedor de grama em casa! E segue aqui, que no próximo vídeo eu vou dedurar o gato!"
+
+EP2: "Seu gato te acorda às três da manhã? O meu também! Eu moro com um, e ele é o dono da madrugada. E nem sempre é fome, viu? Gato é caçador: de madrugada o corpo dele manda caçar! E tem mais: um dia alguém levantou e deu comida. Pronto! O espertinho aprendeu que gritar funciona. Quer saber como fazer ele parar? Segue aqui: parte dois no próximo vídeo!"
+
+EP3: "Como fazer o gato parar de gritar de madrugada? Parte dois! Anota aí! Um: brinca com ele antes de dormir, até cansar. Dois: a última comida do dia vai bem tarde. Três, o mais difícil: miou de madrugada, você não levanta! Levantou, ele ganhou! Se começou do nada, ou ele já é idoso, veterinário. Manda pra quem não dorme por causa de gato! E segue o Thor, que eu mereço!"
+
+Mudanças de conteúdo a aprovar: EP1 troca "vomitar" por "começar do nada / ficar molinho" (o artigo cita início repentino e apatia, não vômito). EP2 "bicho da madrugada" vira "caçador" (artigo diz crepuscular). "alguém levantou e deu comida", "não levanta" e "idoso" seguem fora do artigo (plano: acrescentar 2 linhas ao artigo antes de 20/12).
