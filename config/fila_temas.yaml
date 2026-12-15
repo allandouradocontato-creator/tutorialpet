@@ -1697,7 +1697,8 @@ temas:
   status: pendente
 - termo: como ajudar cachorro resgatado da rua a perder medo
   pilar: adocao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-15'
 - termo: como dessensibilizar cachorro com medo de fogos e trovoes
   pilar: comportamento
   status: pendente
@@ -1706,4 +1707,12 @@ temas:
   status: pendente
 - termo: o que esperar nos primeiros dias ao adotar gato adulto
   pilar: adocao
+  status: pendente
+- termo: como escolher uma mochila de transporte confortavel para pets de pequeno
+    porte
+  pilar: produtos_compras
+  status: pendente
+- termo: quais cuidados diarios sao necessarios para caes idosos com sensibilidade
+    articular
+  pilar: cuidados_diarios
   status: pendente

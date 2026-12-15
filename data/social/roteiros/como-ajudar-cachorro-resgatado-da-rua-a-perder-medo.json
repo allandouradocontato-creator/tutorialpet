@@ -1,0 +1,47 @@
+{
+  "titulo_video": "Como ajudar cachorro resgatado a perder o medo",
+  "gancho_3s": "Você já parou pra pensar que o medo protege?",
+  "cenas": [
+    {
+      "narracao": "Você já parou pra pensar que o medo protege?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro resgatado tem muito medo?"
+    },
+    {
+      "narracao": "[thoughtful] O medo é uma resposta de sobrevivência pra quem veio da rua. Tenha paciência e crie um ambiente seguro.",
+      "visual_busca_banco_livre": "scared stray dog hiding corner",
+      "texto_na_tela": "Medo é natural"
+    },
+    {
+      "narracao": "[short pause] Deixe um cantinho exclusivo com caminha e água onde ele sabe que nunca vai ser incomodado.",
+      "visual_busca_banco_livre": "dog bed in quiet room",
+      "texto_na_tela": "Refúgio seguro"
+    },
+    {
+      "narracao": "Resista à vontade de puxar ele se esconder. Esse esconderijo é a armadura emocional dele agora.",
+      "visual_busca_banco_livre": "dog hiding under furniture",
+      "texto_na_tela": "Não puxe"
+    },
+    {
+      "narracao": "Mantenha a casa mais calma e previsível, evitando barulhos altos e visitas que assustam.",
+      "visual_busca_banco_livre": "dog looking calm resting",
+      "texto_na_tela": "Silêncio e calma"
+    },
+    {
+      "narracao": "[softly] Se o pavor continuar, vale a pena conversar com um médico-veterinário pra avaliar o caso.",
+      "visual_busca_banco_livre": "sad dog looking out window",
+      "texto_na_tela": "Procure veterinário"
+    }
+  ],
+  "chamada_final": "Manda pra aquele amigo que acabou de ganhar um pet. Ele vai agradecer! Aqui é a Duda, do Tutorial Pet. [warmly]",
+  "hashtags": [
+    "cachorroresgatado",
+    "adocaocanina",
+    "petmedroso",
+    "comportamentocanino"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu cachorro resgatado está com muito medo? Veja o que fazer.\n\n📖 Artigo completo: https://tutorialpet.com.br/como-ajudar-cachorro-resgatado-da-rua-a-perder-medo\n\n#cachorroresgatado #adocaocanina #petmedroso #comportamentocanino",
+  "slug": "como-ajudar-cachorro-resgatado-da-rua-a-perder-medo",
+  "molde_gancho": "abertura_pensar",
+  "cta_indice": 5
+}
