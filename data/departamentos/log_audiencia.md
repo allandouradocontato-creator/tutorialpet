@@ -157,3 +157,9 @@
 1. **"Thor responde: o que o tutor pergunta no comentário" (série curta, 15 s)** — pergunta real de comentário vira episódio com o Thor; motivo para comentar e seguir. Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo (reaproveita ativos do Thor).
 2. **"Ranking do Thor: 3 cantinhos que todo gato ama" (lista de 3, Reel)** — formato de lista com pergunta de 1 palavra no fim; gato é o tema que mais rende. Risco: baixo. Custo: baixo.
 3. **"Mande o apelido do seu pet que o Thor reage" (UGC no FB)** — destrava o primeiro comentário de terceiro sem prêmio. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
+| 2026-12-15 09:30 | Diretor de Audiência | CORTE 15/12 NÃO ATINGIU -> NEUTRO: FB 20, IG 10, TikTok sem dado (banido); terceiro 0 (2 comentários eram da própria página), DM novo 0; v2 mantido, fechamento com pergunta de 1 palavra (E292), TikTok 16/12 grama de trigo reprovado -> trocar (E293); próximo corte 17/12; ficha 2026-12-15_audiencia_rodada.md; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 15/12/2026
+1. **"Apelido do seu pet" (UGC no FB, pergunta de fechamento)** — resposta de 1 palavra, página devolve 1 curiosidade; destrava o 1º comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
+2. **"Thor julga: 3 manias de gato" (lista de 3, Reel 15 s)** — lista curta + enquete "qual é a do seu?". Risco: baixo. Custo: baixo (ativos do Thor).
+3. **"Pergunta do tutor da semana" (série mensal)** — pergunta real de comentário/DM vira post com crédito ao tutor (sem nome completo). Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.

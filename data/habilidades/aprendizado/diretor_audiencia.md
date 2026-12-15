@@ -7,3 +7,4 @@ Agente: data/painel/agentes/diretor_audiencia.md (contrato de 22/10/2026). Uma l
 2026-11-08 | decisão: nuvem tenta antes de pedir PC; E213 -> E218 por clone parcial | n=1 bloqueio técnico | mantém decisão, troca método
 2026-11-09 | decisão: dado novo (atum gato) vira T2; recortes medem em 24 h | n=3 sync | mantém
 2026-11-10 | decisão: recorte legenda queimada PERDEU, T2 gato único teste | n=4 sync | mantém método
+2026-12-15 | regra aplicada: corte com critério fixo da ficha (FB >= 21 ou terceiro 1), sem mudar rota no corte | FB 20, IG 10, terceiro 0 (n=1 follow) | NEUTRO; mantém v2, altera fechamento (pergunta de 1 palavra, E292); ler 17/12
