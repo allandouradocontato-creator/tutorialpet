@@ -240,3 +240,14 @@ Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+: gato sedentário 12/12 FB 399 (1 follow, melhor FB desde 10/12) | IG 146 (skip 49%); raspar pelo 12/12 FB 203 | IG 73 | TikTok 122; peitoral filhote 12/12 FB 204 | IG 69 | TikTok 143. Menos de 24 h: passeio gato coleira 13/12 FB 226 | IG 148 | TikTok 146; ração rápido 13/12 FB 176 | IG 85 | TikTok 23 (~12 h). Nenhum ≥1.000.
 Hoje (Fortaleza, na fila): FB 10:00 microchip (Zernio 6b1d6667e2ffc21777f954bf) | IG 11:00 microchip (6b1d666ab57ba0d2f273f9f9) | TikTok 10:20 microchip (Buffer). FB 1 de 3, IG 1 de 3, TikTok 1 de 3. Teto Buffer: 2 de 10 (14/12 e 15/12 10:20; fila acaba em 15/12).
 Extras NÃO criados. Reprovados nos quadros/portões: grama de trigo (gatos de rua, "trânsito intestinal"), atum (gatos de rua, imagem de sobremesa no meio), petisco castrado (gatinhos de rua, "30% menos energia"), fonte de água (mistura cachorros, gato de rua), comedouro lento (artigo 500), picolé de sachê e varanda (artigo 404), sinais de envelhecimento (quadros ok, mas gancho de 15 palavras fora do portão de ≤6).
+
+## Rodada 15/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no TikTok Studio via PC). (2) Extras NÃO criados: Buffer MCP sem upload (E274) e adendo de 14/12 limita FB/IG a 1 post a cada 2 dias (hoje não é dia de Thor; EP1 v8 aguarda OK do Allan, nada agendado). (3) TikTok 16/12 10:20 "grama de trigo" (Agendador) é o pacote que reprovei em 14/12 (gatos de rua, "trânsito intestinal"): conferir/trocar antes das 10:20 de amanhã. (4) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados. (5) add_repo indisponível nesta sessão; usei o clone local, main atualizada (9e62327).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12) |
+| Instagram | 10 (157 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+: passeio gato coleira 13/12 FB 228 | IG 171 (skip 52%) | TikTok 253 (11 curtidas, 1 compart.; melhor TikTok da semana); ração rápido 13/12 FB 205 | IG 124 (skip 66%) | TikTok 129 (2 compart.). Menos de 24 h: microchip 14/12 FB 13 | IG 39 (skip 64%) | TikTok 68 (~18 h). Nenhum ≥1.000.
+Hoje (Fortaleza, na fila): FB 10:00 cachorro gigante destrói por tédio (Zernio 6b20092ce4036376abdb71ac) | IG mesmo (6b200930d5d783cb0b250f2d) | TikTok 10:20 cachorro gigante (Buffer). 16/12: FB/IG 10:00 gato mastiga plantas; TikTok 10:20 grama de trigo. Teto Buffer: 2 de 10.

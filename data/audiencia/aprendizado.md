@@ -157,3 +157,9 @@
 - Fechos novos (ElevenLabs Sergio, ~0,5% do saldo restante, autorizado): EP1 GRAMA (v8), EP2 MADRUGADA (rotina da noite), EP3 SONO (rotina de sono). Legendas = fala.
 - Pendente antes de publicar: criar os guias GRAMA, MADRUGADA e SONO exatamente com o que o fecho promete + automações ManyChat (precisa do login do Allan por e-mail/Google, nunca Facebook). Nada agendado até o OK dos vídeos.
 - Achado técnico: o shell da nuvem consegue baixar do Pexels via curl com a URL real da página do vídeo.
+
+## 15/12/2026 07:41 (Operador, leitura 24 h)
+13/12 | TikTok | dúvida real gato (passeio coleira, 42 s) | pergunta "quer passear com gato adulto" | 253 views, 11 curtidas, 1 compart. | 200-999: repetir 1 vez com ajuste (gancho de comportamento de gato, texto menor)
+13/12 | TikTok | dúvida real cachorro (ração rápido) | "devora a ração em segundos?" | 129 views, 3 curtidas, 2 compart. | <200: não repetir o gancho de ração
+13/12 | IG | passeio gato / ração | mesmos ganchos | 171 (skip 52%) / 124 (skip 66%) | pulos acima de 45%: meta v2 não bateu; seguir o padrão Thor Explica (15-25 s) quando o Allan aprovar
+13/12 | FB | passeio gato / ração | mesmos | 228 / 205, 0 seguidor novo | tendência: gato > cachorro nas 3 redes (4º dia seguido); amostra pequena, direção não causa
