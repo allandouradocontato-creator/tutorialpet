@@ -1,32 +1,6 @@
 [
   {
     "fonte": "pexels",
-    "id": 5704331,
-    "url_download": "https://images.pexels.com/photos/5704331/pexels-photo-5704331.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/brown-dog-behind-the-car-window-watching-the-rain-5704331/",
-    "fotografo": "Eliab Mendez",
-    "fotografo_url": "https://www.pexels.com/@eliab-mendez-3845400",
-    "largura": 4928,
-    "altura": 3264,
-    "query": "sad dog alone indoor pet surrender",
-    "indice": 0,
-    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/0.jpg"
-  },
-  {
-    "fonte": "pexels",
-    "id": 35099696,
-    "url_download": "https://images.pexels.com/photos/35099696/pexels-photo-35099696.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/black-and-white-portrait-of-dog-looking-out-window-35099696/",
-    "fotografo": "Alexander Tisko",
-    "fotografo_url": "https://www.pexels.com/@alexander-tisko-2156743736",
-    "largura": 6192,
-    "altura": 4128,
-    "query": "sad dog alone indoor pet surrender",
-    "indice": 1,
-    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/1.jpg"
-  },
-  {
-    "fonte": "pexels",
     "id": 18065206,
     "url_download": "https://images.pexels.com/photos/18065206/pexels-photo-18065206.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "url_pagina": "https://www.pexels.com/photo/dog-behind-pane-18065206/",
@@ -34,22 +8,74 @@
     "fotografo_url": "https://www.pexels.com/@didsss",
     "largura": 5864,
     "altura": 3909,
-    "query": "sad dog alone indoor pet surrender",
+    "query": "sad dog alone isolated white background",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 35197218,
+    "url_download": "https://images.pexels.com/photos/35197218/pexels-photo-35197218.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/serene-cat-sitting-on-chair-in-golden-sunlight-35197218/",
+    "fotografo": "Akash Bhadange",
+    "fotografo_url": "https://www.pexels.com/@akash-bhadange-2148582293",
+    "largura": 5607,
+    "altura": 3688,
+    "query": "lonely cat indoors empty room",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 38479351,
+    "url_download": "https://images.pexels.com/photos/38479351/pexels-photo-38479351.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/curious-cat-exploring-modern-home-interior-38479351/",
+    "fotografo": "Serkan Dinç",
+    "fotografo_url": "https://www.pexels.com/@serkan-dinc-522587596",
+    "largura": 6720,
+    "altura": 4480,
+    "query": "lonely cat indoors empty room",
     "indice": 2,
     "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/2.jpg"
   },
   {
     "fonte": "pexels",
-    "id": 34989889,
-    "url_download": "https://images.pexels.com/photos/34989889/pexels-photo-34989889.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/black-and-white-labrador-dog-behind-wall-34989889/",
-    "fotografo": "Arijit Dey",
-    "fotografo_url": "https://www.pexels.com/@arijit",
-    "largura": 6048,
-    "altura": 4032,
-    "query": "sad dog alone indoor pet surrender",
+    "id": 30740739,
+    "url_download": "https://images.pexels.com/photos/30740739/pexels-photo-30740739.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/contemplative-cat-gazing-through-a-window-30740739/",
+    "fotografo": "Hanifi Sarıkaya",
+    "fotografo_url": "https://www.pexels.com/@hanifi-sarikaya-2146429225",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "lonely cat indoors empty room",
     "indice": 3,
     "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 38500062,
+    "url_download": "https://images.pexels.com/photos/38500062/pexels-photo-38500062.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/black-cat-observing-from-behind-window-glass-38500062/",
+    "fotografo": "Alexis B",
+    "fotografo_url": "https://www.pexels.com/@alexis-b-1699196",
+    "largura": 5159,
+    "altura": 3647,
+    "query": "lonely cat indoors empty room",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 33585484,
+    "url_download": "https://images.pexels.com/photos/33585484/pexels-photo-33585484.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/relaxed-gray-tabby-cat-lounging-by-the-window-33585484/",
+    "fotografo": "大 董",
+    "fotografo_url": "https://www.pexels.com/@724211268",
+    "largura": 6016,
+    "altura": 4016,
+    "query": "lonely cat indoors empty room",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/5.jpg"
   },
   {
     "fonte": "ia-flux",
@@ -59,8 +85,8 @@
     "fotografo": "Tutorial Pet (imagem gerada por IA)",
     "fotografo_url": "https://www.tutorialpet.com.br",
     "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
-    "indice": 4,
-    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/4.jpg"
+    "indice": 6,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/6.jpg"
   },
   {
     "fonte": "ia-flux",
@@ -70,8 +96,8 @@
     "fotografo": "Tutorial Pet (imagem gerada por IA)",
     "fotografo_url": "https://www.tutorialpet.com.br",
     "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
-    "indice": 5,
-    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/5.jpg"
+    "indice": 7,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/7.jpg"
   },
   {
     "fonte": "ia-flux",
@@ -81,7 +107,7 @@
     "fotografo": "Tutorial Pet (imagem gerada por IA)",
     "fotografo_url": "https://www.tutorialpet.com.br",
     "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
-    "indice": 6,
-    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/6.jpg"
+    "indice": 8,
+    "arquivo": "data/visual/candidatos/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer/8.jpg"
   }
 ]
