@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como identificar fontes de agua seguras em areas pet friendly publicas: guia prático",
+    "description": "Como identificar fontes de agua seguras em areas pet friendly publicas: guia prático. Sabe aquela sede danada que bate no meio do passeio com seu...",
+    "datePublished": "2026-12-14",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-identificar-fontes-de-agua-seguras-em-areas-pet-friendly-publicas",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-identificar-fontes-de-agua-seguras-em-areas-pet-friendly-publicas"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-identificar-fontes-de-agua-seguras-em-areas-pet-friendly-publicas.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Posso deixar o cachorro beber em fontes ornamentais de praças públicas?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. Fontes ornamentais costumam recircular a mesma água cheia de produtos químicos, folhas e dejetos de pombos, o que faz mal para a saúde do pet.  - **Como saber se a água do bebedouro público é potável?** Ela deve ser transparente, incolor, sem cheiro forte e sair de uma tubulação ligada à rede de abastecimento tratada da cidade.  - **O que fazer se o pet beber água contaminada na rua?** Observe o comportamento dele por alguns dias e procure imediatamente um médico-veterinário caso surjam sintomas como diarreia, vômito ou febre.  - **Existe lei que obriga parques a terem bebedouros para pets?** Alguns municípios possuem leis específicas para áreas pet friendly, mas o ideal é sempre verificar junto à prefeitura local as regras para os parques da sua região."
+        }
+      }
+    ]
+  }
+}
