@@ -1,0 +1,46 @@
+{
+  "titulo_video": "Como organizar casa pequena para cães e gatos",
+  "gancho_3s": "Casa pequena com cão e gato sem brigas? É possível!",
+  "cenas": [
+    {
+      "narracao": "Animais não precisam de muito espaço, mas sim de setores bem definidos.",
+      "visual_busca_banco_livre": "cat and dog together indoors",
+      "texto_na_tela": "Espaço pequeno não é desculpa!"
+    },
+    {
+      "narracao": "O gato explora a verticalidade e precisa de rotas de fuga nas alturas.",
+      "visual_busca_banco_livre": "cat walking on wall shelf",
+      "texto_na_tela": "Gatos no alto"
+    },
+    {
+      "narracao": "Já o cachorro vive no plano térreo, com limites claros de repouso.",
+      "visual_busca_banco_livre": "dog sleeping on floor mat",
+      "texto_na_tela": "Cachorros no chão"
+    },
+    {
+      "narracao": "Nunca junte a comida dos dois no mesmo nível. A do gato fica suspensa.",
+      "visual_busca_banco_livre": "cat eating on elevated surface",
+      "texto_na_tela": "Comida separada"
+    },
+    {
+      "narracao": "Mantenha a caixa de areia longe do alcance do cão para evitar estresse.",
+      "visual_busca_banco_livre": "cat litter box quiet corner",
+      "texto_na_tela": "Areia protegida"
+    },
+    {
+      "narracao": "E lembre-se: em caso de dúvidas sobre a saúde do seu pet, procure um veterinário.",
+      "visual_busca_banco_livre": "healthy dog and cat resting",
+      "texto_na_tela": "Consulte o veterinário"
+    }
+  ],
+  "chamada_final": "Organize seu espaço e melhore a convivência hoje mesmo!",
+  "hashtags": [
+    "#petsemcasa",
+    "#gatos",
+    "#cachorros",
+    "#casapequena",
+    "#bemestaranimal"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nCasa pequena com cão e gato sem brigas? É possível!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas\n\n#petsemcasa #gatos #cachorros #casapequena #bemestaranimal",
+  "slug": "como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas"
+}

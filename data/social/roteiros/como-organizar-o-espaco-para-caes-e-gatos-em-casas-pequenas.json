@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como organizar casa pequena para cães e gatos",
+  "gancho_3s": "Seu cachorro briga com o gato por espaço?",
+  "cenas": [
+    {
+      "narracao": "Seu cachorro briga com o gato por espaço?",
+      "visual_busca_banco_livre": "cute kitten looking at camera",
+      "texto_na_tela": "Seu cachorro briga com o gato?"
+    },
+    {
+      "narracao": "[thoughtful] Eles não precisam de tanto espaço, mas sim de setores bem definidos.",
+      "visual_busca_banco_livre": "cat and dog together indoors",
+      "texto_na_tela": "Espaço pequeno não é desculpa!"
+    },
+    {
+      "narracao": "O gato precisa de rotas de fuga nas alturas pra se sentir seguro.",
+      "visual_busca_banco_livre": "cat walking on wall shelf",
+      "texto_na_tela": "Gatos no alto"
+    },
+    {
+      "narracao": "Já o cachorro fica no chão, com um cantinho claro de descanso.",
+      "visual_busca_banco_livre": "dog sleeping on floor mat",
+      "texto_na_tela": "Cachorros no chão"
+    },
+    {
+      "narracao": "[short pause] Nunca coloque a comida dos dois no mesmo nível; a do gato fica suspensa.",
+      "visual_busca_banco_livre": "cat eating on elevated surface",
+      "texto_na_tela": "Comida separada"
+    },
+    {
+      "narracao": "E deixe a caixa de areia longe do alcance do cachorro pra não gerar estresse.",
+      "visual_busca_banco_livre": "cat litter box quiet corner",
+      "texto_na_tela": "Areia protegida"
+    },
+    {
+      "narracao": "[softly] Se tiver qualquer dúvida sobre a saúde deles, procure um veterinário.",
+      "visual_busca_banco_livre": "healthy dog and cat resting",
+      "texto_na_tela": "Consulte o veterinário"
+    }
+  ],
+  "chamada_final": "[warmly] Quer aprender mais? Tem muito conteúdo no tutorialpet.com.br, vem com a gente! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#petsemcasa",
+    "#gatos",
+    "#cachorros",
+    "#casapequena",
+    "#bemestaranimal"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nCasa pequena com cão e gato sem brigas? É possível!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas\n\n#petsemcasa #gatos #cachorros #casapequena #bemestaranimal",
+  "slug": "como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas",
+  "molde_gancho": "abertura_problema_pet",
+  "cta_indice": 6
+}
