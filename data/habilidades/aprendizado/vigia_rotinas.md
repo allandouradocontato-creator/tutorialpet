@@ -139,3 +139,4 @@
 2026-12-16 07:45 | ronda 07:19 F: 0 falhas; slug aprovado pela fábrica às 04:26Z sem página (bot não dispara workflow, repete #93) | dispatch publicar_blog.yml 49774239334 | conferir 11:19 F: página no ar (E34) | altera: fábrica deveria disparar publicar_blog após promover
 2026-12-16 15:50 | ronda 11:19 F: 0 falhas; artigo de hoje no ar 10:32Z, FB/IG/TikTok publicaram hoje, AdSense 1 FALHA histórica | nada a corrigir; sem fire_trigger | conferir 15:19 F | mantém
 | 2026-12-16 | fabrica falhou no push da media (corrida com Agendador) | dispatch fabrica.yml run 49870732527 + ficha de correção do workflow | a conferir 19:19 | mantém |
+2026-12-16 19:30 | ronda 19:19 F: 0 falhas; fábrica verde 2x após dispatch (E34 ok); 2 artigos hoje; AdSense capa repetida em 2 artigos | slug em capas_refazer.txt (push) | conferir 11:19 F: auditoria capa única PASSA | mantém
