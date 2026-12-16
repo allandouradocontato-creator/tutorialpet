@@ -163,3 +163,9 @@
 1. **"Apelido do seu pet" (UGC no FB, pergunta de fechamento)** — resposta de 1 palavra, página devolve 1 curiosidade; destrava o 1º comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo.
 2. **"Thor julga: 3 manias de gato" (lista de 3, Reel 15 s)** — lista curta + enquete "qual é a do seu?". Risco: baixo. Custo: baixo (ativos do Thor).
 3. **"Pergunta do tutor da semana" (série mensal)** — pergunta real de comentário/DM vira post com crédito ao tutor (sem nome completo). Risco: médio se vier saúde (sem dose, @vetnatasha). Custo: baixo.
+| 2026-12-16 09:30 | Diretor de Audiência | SEM MUDANÇA: FB 20 (+0 desde 13/12), IG 10 (+0 desde 09/12), TikTok sem dado (banido/E184); comentário de terceiro 0 (os 1 por post são o link da própria página), DM novo 0 (1 não lida antiga, restaurante de 14/11); ficha 2026-12-15 vale (E292), corte 17/12 inalterado (FB >= 21 ou terceiro 1 ou tempo FB >= 5 s); TikTok 10:20 de hoje vazio (E295 aberta, Agendador até 13:00); add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 16/12/2026
+1. **"Thor responde: o apelido do seu pet" (UGC no FB, Reel 15 s)** — tutor comenta o apelido, Thor reage e a página devolve 1 curiosidade; destrava o 1º comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo (ativos do Thor).
+2. **"Quem manda na casa: gato ou cachorro?" (enquete de 1 palavra, Reel)** — dilema binário que todo tutor responde; plano B se 17/12 não bater. Risco: baixo. Custo: baixo.
+3. **"Manias do gato que têm explicação" (série numerada 1/3, 2/3, 3/3)** — gato lidera 2 semanas (E285); promessa da próxima parte dá motivo para seguir. Risco: médio se tocar saúde (sem dose, aviso de veterinário). Custo: baixo.
