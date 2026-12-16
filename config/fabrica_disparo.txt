@@ -38,3 +38,4 @@ disparo agendador 2026-10-31 08:4x Fortaleza (pedido do Allan): estoque de video
 2026-11-01T08:25-03:00 agendador: estoque programado acaba em 03/11 (sem pacote pronto depois)
 2026-12-08T11:55-03:00 agendador: hoje FB/IG/TikTok cobertos (gato-miando); sem pacote pronto para 09/12 (vermifugo-para-filhote barrado: musica+gancho repetidos); evergreen nao verificado
 2026-12-08T16:30-03:00 agendador: estoque programado ate 09/12 (FB/IG/TikTok); sem pacote pronto para 10/12 em diante; dispara fabrica
+2026-12-16T12:30-03:00 rotina 1+1: estoque abaixo do alvo: FB/IG sem pacote v2 agendado para 18/12 e 20/12; TikTok so 17/12 (bebedouro). Produzir pacote(s) padrao_post_v2 aprovado(s) para 18/12 (FB 10:00, IG 11:00) e TikTok 18/12+. Agendador 12:15 em andamento (PENDING) quando conferi.
