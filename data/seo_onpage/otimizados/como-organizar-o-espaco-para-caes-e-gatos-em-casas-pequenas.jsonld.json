@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como organizar o espaco para caes e gatos em casas pequenas: guia prático",
+    "description": "Como organizar o espaco para caes e gatos em casas pequenas: guia prático. Ter um cachorro e um gato convivendo sob o mesmo teto exige método,...",
+    "datePublished": "2026-12-16",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Cachorro e gato podem usar a mesma caixa de areia ou tapete higiênico?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. O gato exige substrato arenoso para enterrar dejetos e rejeita locais com urina canina, enquanto o cachorro pode ingerir a areia, correndo risco de obstrução intestinal. Mantenha os banheiros rigorosamente separados."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual o espaço mínimo para ter os dois animais na mesma casa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A legislação não estipula metragem quadrada mínima exata, mas exige salubridade, ventilação e mobilidade sem confinamento. O fator decisivo é o enriquecimento ambiental e a oferta de passeios diários para o cachorro, em média duas vezes ao dia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como evitar que o cachorro coma a ração do gato em apartamento pequeno?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O método mais eficiente e imediato é alimentar o gato sempre em pontos elevados (prateleiras, bancadas ou mesas) inacessíveis ao salto do cachorro, mantendo horários regulares para recolher sobras."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O uso de portões divisórios prejudica a adaptação dos pets?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. Portões aramados com portinhola para gatos são excelentes ferramentas de gestão de espaço, pois mantêm a segurança física enquanto permitem a troca visual e olfativa entre as espécies."
+        }
+      }
+    ]
+  }
+}
