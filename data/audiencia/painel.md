@@ -251,3 +251,14 @@ ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no 
 Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+: passeio gato coleira 13/12 FB 228 | IG 171 (skip 52%) | TikTok 253 (11 curtidas, 1 compart.; melhor TikTok da semana); ração rápido 13/12 FB 205 | IG 124 (skip 66%) | TikTok 129 (2 compart.). Menos de 24 h: microchip 14/12 FB 13 | IG 39 (skip 64%) | TikTok 68 (~18 h). Nenhum ≥1.000.
 Hoje (Fortaleza, na fila): FB 10:00 cachorro gigante destrói por tédio (Zernio 6b20092ce4036376abdb71ac) | IG mesmo (6b200930d5d783cb0b250f2d) | TikTok 10:20 cachorro gigante (Buffer). 16/12: FB/IG 10:00 gato mastiga plantas; TikTok 10:20 grama de trigo. Teto Buffer: 2 de 10.
+
+## Rodada 16/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no TikTok Studio via PC). (2) TikTok 16/12 10:20 "grama de trigo" (reprovado em 14/12, E293/E294) ESTAVA na fila: REMOVI do Buffer às 07:50 (6b1fd1c087cff5d002735946); o slot 10:20 de hoje ficou vazio, sem pacote aprovado e Buffer sem upload (E274). (3) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados. (4) add_repo indisponível nesta sessão; usei o clone local, main atualizada (17087ce).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12) |
+| Instagram | 10 (158 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+: microchip 14/12 FB 13 | IG 65 (skip 61%) | TikTok 103 (3 curtidas); cachorro gigante 15/12 (~18-24 h) FB 237 (1 clique) | IG 29 (skip 61%) | TikTok 117 (22 curtidas, 0 compart.). Nenhum >= 1.000.
+Hoje (Fortaleza, na fila): FB 10:00 + IG 11:00 gato mastiga plantas (Zernio 6b1fd1bc2b3d6afb63aef8e1 / ...8f4, dia par do ritmo v2). TikTok 10:20: VAZIO. 17/12 TikTok 10:20 bebedouro de praça (Buffer 6b2193c9bea96f37b1a22497). Teto Buffer: 1 de 10.

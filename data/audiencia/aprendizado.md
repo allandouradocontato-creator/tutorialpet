@@ -163,3 +163,9 @@
 13/12 | TikTok | dúvida real cachorro (ração rápido) | "devora a ração em segundos?" | 129 views, 3 curtidas, 2 compart. | <200: não repetir o gancho de ração
 13/12 | IG | passeio gato / ração | mesmos ganchos | 171 (skip 52%) / 124 (skip 66%) | pulos acima de 45%: meta v2 não bateu; seguir o padrão Thor Explica (15-25 s) quando o Allan aprovar
 13/12 | FB | passeio gato / ração | mesmos | 228 / 205, 0 seguidor novo | tendência: gato > cachorro nas 3 redes (4º dia seguido); amostra pequena, direção não causa
+
+## 16/12/2026 07:41 (Operador, leitura 24 h)
+14/12 | TikTok | dúvida real cachorro (microchip, 43 s) | "microchip e continua desprotegido?" | 103 views, 3 curtidas, 0 compart. | <200: não repetir o gancho de microchip
+14/12 | FB/IG | microchip | mesmo gancho | FB 13 / IG 65 (skip 61%) | pulos acima de 45%; tendência: cachorro < gato de novo (amostra pequena, direção não causa)
+15/12 | TikTok | cachorro gigante exercício mental (42 s) | "quer gastar energia, assiste isso" | 117 views (~18 h), 22 curtidas (engaj. 18,8%, melhor do período), 0 compart. | <200 em views; curtidas altas: repetir 1 vez com ajuste de gancho só depois das 24 h
+15/12 | FB/IG | cachorro gigante destrói por tédio | pergunta de tédio | FB 237 (1 clique) / IG 29 (skip 61%) | IG ainda fraco; FB 237 = 2º melhor FB da semana
