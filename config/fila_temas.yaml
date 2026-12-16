@@ -548,7 +548,8 @@ temas:
   status: pendente
 - termo: como fazer a socialização de filhote de cachorro corretamente
   pilar: primeiros_passos_filhotes
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-16'
 - termo: como dessensibilizar cachorro para campainha e interfone
   pilar: comportamento
   status: pendente
@@ -1708,7 +1709,7 @@ temas:
   status: pendente
 - termo: o que esperar nos primeiros dias ao adotar gato adulto
   pilar: adocao
-  status: pendente
+  status: rascunho_pronto
 - termo: como escolher uma mochila de transporte confortavel para pets de pequeno
     porte
   pilar: produtos_compras
@@ -1716,4 +1717,7 @@ temas:
 - termo: quais cuidados diarios sao necessarios para caes idosos com sensibilidade
     articular
   pilar: cuidados_diarios
+  status: pendente
+- termo: como evitar que gatos comam plantas ornamentais seguras da casa
+  pilar: comportamento
   status: pendente

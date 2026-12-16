@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como socializar seu filhote de cachorro do jeito certo",
+  "gancho_3s": "Seu cachorro filhote se assusta com tudo?",
+  "cenas": [
+    {
+      "narracao": "Seu cachorro filhote se assusta com tudo?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro filhote tem medo?"
+    },
+    {
+      "narracao": "[thoughtful] A janela de ouro da socialização vai da terceira até a décima quarta semana de vida.",
+      "visual_busca_banco_livre": "puppy looking around curious close up",
+      "texto_na_tela": "Janela de ouro: 3ª a 14ª semana"
+    },
+    {
+      "narracao": "Antes do veterinário liberar o chão da rua, passeie com ele no colo ou dentro do carro.",
+      "visual_busca_banco_livre": "puppy looking through car window",
+      "texto_na_tela": "Passeios protegidos no colo"
+    },
+    {
+      "narracao": "Em casa, coloque sons baixinhos de trânsito ou chuva no celular na hora da comida.",
+      "visual_busca_banco_livre": "puppy listening tilting head indoors",
+      "texto_na_tela": "Acostume com sons do dia a dia"
+    },
+    {
+      "narracao": "Deixe ele pisar em texturas diferentes, como azulejo frio, papelão e tapetes, sem pressa.",
+      "visual_busca_banco_livre": "puppy exploring living room floor",
+      "texto_na_tela": "Diferentes texturas e pisos"
+    },
+    {
+      "narracao": "[happy] Apresente um estímulo novo de cada vez e premie a curiosidade com um petisco.",
+      "visual_busca_banco_livre": "puppy eating food on floor close up",
+      "texto_na_tela": "Um estímulo por vez + recompensa"
+    },
+    {
+      "narracao": "[softly] Siga sempre as vacinas com o veterinário [short pause] e construa essa confiança com paciência.",
+      "visual_busca_banco_livre": "happy puppy wagging tail indoors",
+      "texto_na_tela": "Consulte o médico-veterinário"
+    }
+  ],
+  "chamada_final": "[warmly] Segue o Tutorial Pet pra receber mais dicas assim, todo dia. Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#socializacaoanimal",
+    "#filhotesfofos",
+    "#adestramentopositivo",
+    "#cuidadoscomfilhotes",
+    "#dicaspet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nVocê sabia que a janela de ouro do filhote vai até a décima quarta semana?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente\n\n#socializacaoanimal #filhotesfofos #adestramentopositivo #cuidadoscomfilhotes #dicaspet",
+  "slug": "como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente",
+  "molde_gancho": "abertura_problema_pet",
+  "cta_indice": 0
+}
