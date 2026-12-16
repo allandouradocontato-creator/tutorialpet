@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como ajudar cachorro resgatado da rua a perder medo: guia prático",
+    "description": "Como ajudar cachorro resgatado da rua a perder medo: guia prático. Se você acabou de trazer para casa um cachorro que vivia nas ruas, sabe que o início...",
+    "datePublished": "2026-12-15",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-ajudar-cachorro-resgatado-da-rua-a-perder-medo",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-ajudar-cachorro-resgatado-da-rua-a-perder-medo"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-ajudar-cachorro-resgatado-da-rua-a-perder-medo.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quanto tempo leva para um cachorro resgatado perder o medo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O tempo varia muito conforme o histórico de cada pet, podendo levar de poucas semanas a vários meses. Paciência é a chave.  * **Devo forçar o cachorro a receber carinho para ele se acostumar comigo?** Não. Forçar o contato gera mais medo e quebra a confiança. Deixe que ele tome a iniciativa de se aproximar.  * **O que fazer se o cachorro rosnar quando eu me aproximar?** Afaste-se imediatamente de forma calma. O roncado é um aviso de que ele está assustado e precisa de espaço. Nunca puna o rosnado.  * **Posso dar petiscos para ajudar na aproximação?** Sim! Petiscos saborosos oferecidos de longe, jogados suavemente na direção dele, ajudam a associar a sua presença a algo muito positivo."
+        }
+      }
+    ]
+  }
+}
