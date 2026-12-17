@@ -46,10 +46,10 @@ sugestoes_links_internos:
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral.jsonld.json
 imagem_capa: imagens/como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral.jpg
 imagem_fonte: pexels
-imagem_fotografo: Yunus  Kılıç
-imagem_fotografo_url: https://www.pexels.com/@yunus-kilic-55235055
-imagem_url_pagina: https://www.pexels.com/photo/close-up-of-a-curious-brown-puppy-38344785/
-imagem_selecionada_em: '2026-12-08T22:02:53+00:00'
+imagem_fotografo: Zander Smith-Pauls
+imagem_fotografo_url: https://www.pexels.com/@zander-smith-pauls-553074888
+imagem_url_pagina: https://www.pexels.com/photo/young-service-dog-with-handler-outdoors-34034431/
+imagem_selecionada_em: '2026-12-17T18:24:44+00:00'
 ---
 
 # Como acostumar filhote de cachorro a usar coleira peitoral: guia prático
