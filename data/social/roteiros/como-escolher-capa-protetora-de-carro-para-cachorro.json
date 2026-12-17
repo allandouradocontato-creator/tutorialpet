@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como Escolher a Capa Protetora de Carro para Cachorro",
+  "gancho_3s": "Seu cachorro passeia de carro? 1 capa evita sujeira.",
+  "cenas": [
+    {
+      "narracao": "[warmly] Seu cachorro passeia de carro? 1 capa evita sujeira.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro suja o carro?"
+    },
+    {
+      "narracao": "Chega de estofado arranhado, pelo espalhado e sujeira nas viagens.",
+      "visual_busca_banco_livre": "dog sitting in back seat of car",
+      "texto_na_tela": "Proteja o banco do carro!"
+    },
+    {
+      "narracao": "O modelo cesto protege até as portas e segura cachorro agitado.",
+      "visual_busca_banco_livre": "excited dog looking around back seat of car",
+      "texto_na_tela": "Modelo cesto com abas"
+    },
+    {
+      "narracao": "[thoughtful] Escolha tecido Oxford 600D impermeável pra aguentar unhadas e líquidos.",
+      "visual_busca_banco_livre": "dog resting comfortably in back seat of car",
+      "texto_na_tela": "Tecido Oxford 600D impermeável"
+    },
+    {
+      "narracao": "A parte antiderrapante com âncoras evita que ele escorregue nas curvas.",
+      "visual_busca_banco_livre": "dog lying calmly in car interior",
+      "texto_na_tela": "Fundo antiderrapante seguro"
+    },
+    {
+      "narracao": "Confira se tem abertura em velcro pro cinto no peitoral.",
+      "visual_busca_banco_livre": "dog wearing chest harness sitting in car",
+      "texto_na_tela": "Abertura para cinto pet"
+    },
+    {
+      "narracao": "[excited] Meça o banco: carro compacto usa padrão, e SUV pede tamanho XL!",
+      "visual_busca_banco_livre": "large golden retriever sitting upright in car back seat",
+      "texto_na_tela": "Padrão ou XL: meça antes!"
+    }
+  ],
+  "chamada_final": "[smiling] Comenta aqui embaixo: o seu pet também faz isso? Eu quero saber! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#cachorronocarro",
+    "#viagemcompet",
+    "#dicaspet",
+    "#acessoriospet",
+    "#segurancapet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nChega de pelo, lama e banco arranhado no carro!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-escolher-capa-protetora-de-carro-para-cachorro\n\n#cachorronocarro #viagemcompet #dicaspet #acessoriospet #segurancapet",
+  "slug": "como-escolher-capa-protetora-de-carro-para-cachorro",
+  "molde_gancho": "abertura_pergunta_numero",
+  "cta_indice": 1
+}

@@ -573,7 +573,8 @@ temas:
   status: pendente
 - termo: como escolher capa protetora de carro para cachorro
   pilar: produtos_compras
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-17'
 - termo: como evitar guarda de recursos entre cachorros que convivem
   pilar: comportamento
   status: pendente
@@ -1720,4 +1721,10 @@ temas:
   status: pendente
 - termo: como evitar que gatos comam plantas ornamentais seguras da casa
   pilar: comportamento
+  status: pendente
+- termo: como adaptar cachorro resgatado com medo de pessoas
+  pilar: adocao
+  status: pendente
+- termo: como escolher aspirador de po para pelos de pet
+  pilar: produtos_compras
   status: pendente
