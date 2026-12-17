@@ -1,6 +1,6 @@
 {
   "slug": "como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente",
-  "status": "aprovado",
+  "status": "agendado_parcial",
   "criado_em": "2026-12-16T18:32:24+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente",
   "voz": {
@@ -27,5 +27,9 @@
     ],
     "em": "2026-12-16T18:33:20+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "buffer_tiktok": {
+    "id": "6b23fcd64185d867b4294b47",
+    "dueAt": "2026-12-17T12:40:00-03:00"
+  }
 }
