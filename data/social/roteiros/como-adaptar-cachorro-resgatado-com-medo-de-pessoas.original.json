@@ -1,0 +1,41 @@
+{
+  "titulo_video": "Como adaptar cachorro resgatado com medo de pessoas",
+  "gancho_3s": "Seu cachorro resgatado se esconde e treme de medo? Não force carinho, faça isso.",
+  "cenas": [
+    {
+      "narracao": "O medo de seres humanos é uma resposta natural de sobrevivência de quem aprendeu que pessoas representam perigo.",
+      "visual_busca_banco_livre": "scared dog hiding under furniture",
+      "texto_na_tela": "Medo é defesa"
+    },
+    {
+      "narracao": "Crie um refúgio seguro, como um cantinho tranquilo com caminha e água, onde ele tenha direito de se esconder sem pressão.",
+      "visual_busca_banco_livre": "dog bed in quiet corner room",
+      "texto_na_tela": "Crie um refúgio seguro"
+    },
+    {
+      "narracao": "Ajuste sua linguagem corporal: evite andar em linha reta ou olhar fixamente. Agache-se de lado e mantenha a voz calma.",
+      "visual_busca_banco_livre": "dog looking cautiously from distance",
+      "texto_na_tela": "Mude sua postura"
+    },
+    {
+      "narracao": "Use a aproximação passiva jogando petiscos saborosos para longe de você. Deixe que a aproximação parta sempre dele.",
+      "visual_busca_banco_livre": "dog eating treat on floor",
+      "texto_na_tela": "Petiscos sem pressão"
+    },
+    {
+      "narracao": "Alinhe a conduta com a família: visitas e moradores devem fingir que o animal não existe, sem forçar interações.",
+      "visual_busca_banco_livre": "dog observing people calmly",
+      "texto_na_tela": "Regra do fantasma"
+    }
+  ],
+  "chamada_final": "Consulte um médico veterinário se notar sinais persistentes de estresse. Com calma e paciência, a confiança floresce!",
+  "hashtags": [
+    "#cachorroresgatado",
+    "#adocaoresponsavel",
+    "#comportamentocanino",
+    "#petmedroso",
+    "#doguinhos"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu cachorro resgatado se esconde e treme de medo? Não force carinho, faça isso.\n\n📖 Artigo completo: https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-com-medo-de-pessoas\n\n#cachorroresgatado #adocaoresponsavel #comportamentocanino #petmedroso #doguinhos",
+  "slug": "como-adaptar-cachorro-resgatado-com-medo-de-pessoas"
+}
