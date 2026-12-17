@@ -1,6 +1,6 @@
 {
   "slug": "como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas",
-  "status": "aprovado",
+  "status": "agendado_parcial",
   "criado_em": "2026-12-16T04:26:09+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas",
   "voz": {
@@ -26,5 +26,11 @@
     ],
     "em": "2026-12-16T04:26:52+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendamentos": {
+    "tiktok": {
+      "buffer_id": "6b23c4ba86cd4483c072328d",
+      "para": "2026-12-19T10:20:00-03:00"
+    }
+  }
 }
