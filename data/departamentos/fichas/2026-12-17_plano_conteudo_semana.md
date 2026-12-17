@@ -1,0 +1,11 @@
+# FICHA — Plano de conteúdo da semana — Diretor de Conteúdo e Blog / 2026-12-17 11:37 (Fortaleza)
+- Assunto e objetivo: blog saudável para AdSense; ritmo 1/dia; fechar capa repetida; Pet Celebridade quinta.
+- Pareceres: sem parecer novo de SEO, Conferente, Revisor de Coerência, Humorista, Utilidade Pública e Editor de Afiliados (não relidos).
+- Anti-gap: (a) 24 h: 2 publicações (16/12 21:51Z; 17/12 14:26Z); 72 h: 11 commits em site/build. (b) aprovados sem página: 0 (115 aprovados checados). (c) 209 rascunhos, 273 temas na fila. SEM ALERTA de gap.
+- Auditoria AdSense: FALHA capa única (4 artigos, 2 grupos) -> E300; buracos de 20/11-08/12 saem da janela em ~08/01.
+- Pet Celebridade: última edição 13/12 (Zezé), em dia (<6 dias). E289: Amora/Ana Maria Braga sem 2ª fonte (só Caras 30/09; Band e Correio de 05/11 tratam da morte da Paçoca e não citam Amora) -> não escrevi rascunho; tema de raça segue pelo rodízio. Fila: Amora e Chihiro com 1 fonte cada, Sonza/gatas e Petrúquio pendentes; E301 para 21/12 (repor 3º candidato).
+- Lote vet: só segunda (21/12).
+- Conflito SEO x humor x utilidade pública: nenhum.
+- Ações: E300, E301.
+- Pedido ao Allan: nenhum.
+- Status: aprovada pelo Diretor
