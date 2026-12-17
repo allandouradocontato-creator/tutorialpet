@@ -169,3 +169,10 @@
 14/12 | FB/IG | microchip | mesmo gancho | FB 13 / IG 65 (skip 61%) | pulos acima de 45%; tendência: cachorro < gato de novo (amostra pequena, direção não causa)
 15/12 | TikTok | cachorro gigante exercício mental (42 s) | "quer gastar energia, assiste isso" | 117 views (~18 h), 22 curtidas (engaj. 18,8%, melhor do período), 0 compart. | <200 em views; curtidas altas: repetir 1 vez com ajuste de gancho só depois das 24 h
 15/12 | FB/IG | cachorro gigante destrói por tédio | pergunta de tédio | FB 237 (1 clique) / IG 29 (skip 61%) | IG ainda fraco; FB 237 = 2º melhor FB da semana
+
+## 17/12/2026 07:41 (Operador, leitura 24 h)
+15/12 | TikTok | cachorro gigante exercício mental (42 s) | "quer gastar energia, assiste isso" | 240 views, 39 curtidas (eng. 16%), 0 compart. | 200-999: repetir 1 vez com ajuste (gancho de cachorro grande/energia; pedir compartilhar); curtida alta mas 0 seguidor medido
+15/12 | FB/IG | cachorro gigante tédio | pergunta de tédio | FB 237 (1 clique) / IG 36 (skip 59%) | IG segue fraco (pulos > 45%)
+14/12 | TikTok | microchip | "microchip e continua desprotegido?" | 117 views | <200: gancho de microchip não repete
+16/12 | FB/IG/TikTok | gato mastiga plantas / grama de trigo (reprovado, saiu por agendamento duplicado) | pergunta de planta | FB 221 / IG 107 (skip 52%, 1 compart.) / TikTok 75 (~21 h) | leitura parcial; TikTok < 200 tende a não repetir; tendência gato > cachorro no FB/IG, cachorro grande > gato no TikTok (amostra pequena, direção não causa)
+17/12 | E292 | pergunta de 1 palavra no FB/IG | - | FB 20, 0 comentário de terceiro | NEUTRO; v2 segue

@@ -262,3 +262,15 @@ ALERTA TOPO: (1) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no 
 Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+: microchip 14/12 FB 13 | IG 65 (skip 61%) | TikTok 103 (3 curtidas); cachorro gigante 15/12 (~18-24 h) FB 237 (1 clique) | IG 29 (skip 61%) | TikTok 117 (22 curtidas, 0 compart.). Nenhum >= 1.000.
 Hoje (Fortaleza, na fila): FB 10:00 + IG 11:00 gato mastiga plantas (Zernio 6b1fd1bc2b3d6afb63aef8e1 / ...8f4, dia par do ritmo v2). TikTok 10:20: VAZIO. 17/12 TikTok 10:20 bebedouro de praça (Buffer 6b2193c9bea96f37b1a22497). Teto Buffer: 1 de 10.
+
+## Rodada 17/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) PACOTE REPROVADO PUBLICADO: TikTok 16/12 10:20 "3 coisas que ninguém te conta sobre grama de trigo" (Buffer 6b227418bed70e7abdd22fdf, reprovado em 14/12 por gatos de rua/"trânsito intestinal") SAIU no ar, por um 2º agendamento diferente do que removi em 16/12 (6b1fd1c0...); 75 views. Conferir/apagar no TikTok (sessão PC) e achar quem agendou (E298). (2) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no TikTok Studio via PC). (3) Buffer MCP sem upload (E274): extras NÃO criados. (4) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados; Buffer: 4 TikTok em erro de 10-13/11 ("conta banida"). (5) add_repo indisponível nesta sessão; usei o clone local, main atualizada (1e4860b).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12; 14 → 20 desde 16/11) |
+| Instagram | 10 (159 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+: cachorro gigante 15/12 FB 237 (1 clique) | IG 36 (skip 59%) | TikTok 240 (39 curtidas, eng. 16%, melhor TikTok da semana, 0 compart.); microchip 14/12 FB 13 | IG 65 (skip 61%) | TikTok 117. Menos de 24 h: gato mastiga plantas 16/12 FB 221 (216 impr.) | IG 107 (skip 52%, 1 compart.) | TikTok grama de trigo 75 (3 curtidas, ~21 h). Nenhum >= 1.000.
+Hoje (17/12, dia ímpar do ritmo v2): FB/IG sem post novo. TikTok 10:20 bebedouro de praça (Buffer 6b2193c9bea96f37b1a22497); 18/12 TikTok 10:20 medo do cachorro resgatado (6b22ac61504cf09fac85d22c); FB/IG 18/12 ainda SEM pacote visível na fila. TikTok 1 de 3 (extras NÃO criados, E274). Teto Buffer: 2 de 10 (17 e 18/12).
+E292 (leitura 17/12): FB 20 (meta >= 21) e comentários de terceiro 0 => NEUTRO; v2 segue. E284-E286: TikTok 3 dias à frente NÃO atendido (fila acaba 18/12).
