@@ -192,7 +192,18 @@ jobs:
           ok=0
           for i in 1 2 3 4 5; do
             git fetch origin media
-            git rebase origin/media || { git rebase --abort || true; git merge -X ours --no-edit origin/media || true; }
+            if ! git rebase origin/media; then
+              # 17/12/2026 (V-media/E296, issue #94): sem merge -X ours (deixava o indice sujo). Salva o que a rodada mudou,
+              # reseta na media remota e recopia (o pacote novo e o estado da fabrica vencem).
+              git rebase --abort || true
+              rm -rf /tmp/media_salvo && mkdir -p /tmp/media_salvo
+              git diff --name-only --diff-filter=AM "$(git merge-base origin/media HEAD)" HEAD > /tmp/media_arquivos.txt || true
+              while read -r f; do [ -f "$f" ] && { mkdir -p "/tmp/media_salvo/$(dirname "$f")"; cp "$f" "/tmp/media_salvo/$f"; }; done < /tmp/media_arquivos.txt
+              git reset --hard origin/media
+              cp -a /tmp/media_salvo/. . 2>/dev/null || true
+              git add -A
+              git commit -m "pacote diario $(date -u +%F) (reaplicado sobre a media atual)" || true
+            fi
             if git push origin media; then ok=1; break; fi
             sleep $((i*4))
           done

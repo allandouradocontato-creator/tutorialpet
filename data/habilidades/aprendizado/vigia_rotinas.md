@@ -140,3 +140,4 @@
 2026-12-16 15:50 | ronda 11:19 F: 0 falhas; artigo de hoje no ar 10:32Z, FB/IG/TikTok publicaram hoje, AdSense 1 FALHA histórica | nada a corrigir; sem fire_trigger | conferir 15:19 F | mantém
 | 2026-12-16 | fabrica falhou no push da media (corrida com Agendador) | dispatch fabrica.yml run 49870732527 + ficha de correção do workflow | a conferir 19:19 | mantém |
 2026-12-16 19:30 | ronda 19:19 F: 0 falhas; fábrica verde 2x após dispatch (E34 ok); 2 artigos hoje; AdSense capa repetida em 2 artigos | slug em capas_refazer.txt (push) | conferir 11:19 F: auditoria capa única PASSA | mantém
+2026-12-17 07:30 | ronda 07:19 F: cron 09:07Z da fabrica nao disparou, dia com 0 artigo | dispatch fabrica.yml run 50030345796 + fix V-media/E296 no fabrica.yml (fallback sem merge -X ours) | resolveu na rodada seguinte? conferir 11:19 F: artigo de hoje no ar e run verde (E34) | mantém
