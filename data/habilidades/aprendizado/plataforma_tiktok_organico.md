@@ -42,3 +42,4 @@ Skill: biblioteca/habilidades/plataforma_tiktok_organico.md (v1.0, 22/10/2026). 
 2026-11-16 12:20 | agendador rodada B: hoje FB/IG/TikTok publicados; 17/11 completo; 18/11 FB+IG ok, TikTok faltava | agendei TikTok shampoo 18/11 10:20 (Buffer 6afb1e8d); TikTok 11/13 deu 'conta banida' mas 16/11 saiu sent | n=1 | mantém; vigiar erro do TikTok 17/11
 2026-12-09 | TikTok sem leitura de seguidores (banimento/Buffer) | n=0 | mantém pendência do Allan (E243/E247)
 2026-12-15 | TikTok 1/dia segue com pacote nao-v2 enquanto FB/IG esperam v2 | 17/12 coberto, 18/12 FB/IG sem pacote v2 (n=1 dia) | mantem
+2026-12-17 | TikTok 1/dia, FB/IG so em dias pares (adendo 14/12); dia impar = so repor TikTok D+2 | organizar-espaco agendado 19/12 10:20; capa-protetora e socializacao com artigo 404 (aguardando 13:10) | mantem
