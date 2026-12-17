@@ -56,3 +56,4 @@ Skill: biblioteca/habilidades/plataforma_meta_organico.md (v1.0, 22/10/2026). Um
 2026-12-13 12:15 | agendador: estoque de 2 dias a frente já completo (1 vídeo/dia nas 3 redes, 13 a 15/12, escalonado >=10 min, artigos 200, 0 ganchos banidos) | n=9 posts conferidos Zernio+Buffer | mantém; rodada 12:15 só confere
 2026-12-14 | agent.py escolhe turno B de hoje quando agenda.json so tem A; ajustei para 16/12 A (ritmo 1/dia) | n=1 | altera: ler agenda.json antes e fixar data manualmente
 2026-12-14 | regra aplicada: gatilho de corte da ficha + padrão v2 do Allan (1 post/2 dias) | FB 20, IG 10, terceiro 0 em 17 posts (n=0 follows novos no dia) | mantém corte 15/12; série Parte 1/2 substituída pelo padrão v2
+2026-12-17 | regra aplicada: gatilho de corte da ficha 15/12 + padrão v2 (cadência 1 post/2 dias) | FB 20, IG 10, terceiro 0 (n=0 follows novos) | mantém; corte 19/12 com pergunta de 1 palavra

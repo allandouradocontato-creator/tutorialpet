@@ -9,3 +9,4 @@ Agente: data/painel/agentes/diretor_audiencia.md (contrato de 22/10/2026). Uma l
 2026-11-10 | decisão: recorte legenda queimada PERDEU, T2 gato único teste | n=4 sync | mantém método
 2026-12-15 | regra aplicada: corte com critério fixo da ficha (FB >= 21 ou terceiro 1), sem mudar rota no corte | FB 20, IG 10, terceiro 0 (n=1 follow) | NEUTRO; mantém v2, altera fechamento (pergunta de 1 palavra, E292); ler 17/12
 2026-12-16 | regra aplicada: economia (diretor_base 8): nada mudou desde a ficha de 15/12, só leitura de Zernio e linha no log | FB 20, IG 10, terceiro 0, DM 0 (n=0 mudanças) | mantém; corte 17/12
+2026-12-17 | diretor_audiencia: corte 17/12 NEUTRO, v2 segue, plano B 19/12 | FB 20, IG 10 | mantém

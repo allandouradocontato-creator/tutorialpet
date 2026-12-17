@@ -43,3 +43,4 @@ Skill: biblioteca/habilidades/plataforma_tiktok_organico.md (v1.0, 22/10/2026). 
 2026-12-09 | TikTok sem leitura de seguidores (banimento/Buffer) | n=0 | mantém pendência do Allan (E243/E247)
 2026-12-15 | TikTok 1/dia segue com pacote nao-v2 enquanto FB/IG esperam v2 | 17/12 coberto, 18/12 FB/IG sem pacote v2 (n=1 dia) | mantem
 2026-12-17 | TikTok 1/dia, FB/IG so em dias pares (adendo 14/12); dia impar = so repor TikTok D+2 | organizar-espaco agendado 19/12 10:20; capa-protetora e socializacao com artigo 404 (aguardando 13:10) | mantem
+2026-12-17 | TikTok sem seguidor lido (banido/E184); só views (240 melhor da semana) | n=1 | mantém; precisa leitura no TikTok Studio (Allan)

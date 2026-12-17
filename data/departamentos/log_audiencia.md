@@ -169,3 +169,9 @@
 1. **"Thor responde: o apelido do seu pet" (UGC no FB, Reel 15 s)** — tutor comenta o apelido, Thor reage e a página devolve 1 curiosidade; destrava o 1º comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo (ativos do Thor).
 2. **"Quem manda na casa: gato ou cachorro?" (enquete de 1 palavra, Reel)** — dilema binário que todo tutor responde; plano B se 17/12 não bater. Risco: baixo. Custo: baixo.
 3. **"Manias do gato que têm explicação" (série numerada 1/3, 2/3, 3/3)** — gato lidera 2 semanas (E285); promessa da próxima parte dá motivo para seguir. Risco: médio se tocar saúde (sem dose, aviso de veterinário). Custo: baixo.
+| 2026-12-17 09:30 | Diretor de Audiência | CORTE 17/12 NÃO ATINGIU -> NEUTRO: FB 20 (parado desde 13/12), IG 10 (desde 09/12), TikTok sem dado (banido); terceiro 0 (1 comentário/post é o link da página), DM 0; posts de 15-16/12 saíram antes da E292, v2 segue e post de 18/12 leva pergunta de 1 palavra (E299); novo corte 19/12 com plano B (enquete binária); E298 (grama de trigo no ar no TikTok) pede ação do Allan; ficha 2026-12-17_audiencia_rodada.md; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 17/12/2026
+1. **"Gato ou cachorro: quem manda na casa?" (enquete de 1 palavra, Reel 15 s)** — dilema binário que todo tutor responde; plano B se 19/12 não bater. Risco: baixo. Custo: baixo.
+2. **"Thor responde: o apelido do seu pet" (UGC no FB)** — tutor comenta o apelido, a página devolve 1 curiosidade; destrava o 1º comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo (ativos do Thor).
+3. **"Manias do gato que têm explicação" (série numerada 1/3 a 3/3)** — gato rende mais no FB/IG; a promessa da próxima parte dá motivo para seguir. Risco: médio se tocar saúde (sem dose, aviso de veterinário). Custo: baixo.

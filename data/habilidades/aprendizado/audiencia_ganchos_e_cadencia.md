@@ -47,3 +47,4 @@ Skill: biblioteca/habilidades/audiencia_ganchos_e_cadencia.md (v2, 22/10/2026). 
 2026-12-13 | regra aplicada: manter gatilho da ficha, medir pela janela 12-15/12 e exigir par Parte 1/2+2/2 aprovado | FB 20 (+1), IG 10, terceiro 0 (n=1 follow) | mantém; corte 15/12
 2026-12-14 | regra aplicada: cadência menor com abertura em 1,5 s (padrão v2 do Allan, não testada ainda) | linha de base FB 20/IG 10, terceiro 0 | altera: 3/dia -> 1 post a cada 2 dias; ler em 15/12 e 17/12
 2026-12-15 | regra aplicada: pergunta de 1 palavra no fim (E286) ainda não testada; comentário "isOwner" não conta como terceiro | 2 comentários em 14/12 eram da página; terceiro 0 em 19 posts | mantém; testar apelido do pet em 16-17/12
+2026-12-17 | gancho de pergunta de 1 palavra (E292) ainda não testado: posts 15-16/12 saíram antes do prazo | n=0 | mantém; medir 19/12
