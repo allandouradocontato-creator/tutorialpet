@@ -1,0 +1,46 @@
+{
+  "titulo_video": "Proteja sua casa para gatos curiosos",
+  "gancho_3s": "Seu gato entra em qualquer fresta? Cuidado com a casa!",
+  "cenas": [
+    {
+      "narracao": "Gatos entram em qualquer fresta, mas a casa esconde armadilhas perigosas!",
+      "visual_busca_banco_livre": "curious cat looking through narrow gap",
+      "texto_na_tela": "Atenção aos perigos da casa!"
+    },
+    {
+      "narracao": "Janelas e basculantes exigem telas de proteção resistentes para evitar quedas graves.",
+      "visual_busca_banco_livre": "cat sitting near window looking outside",
+      "texto_na_tela": "Telas em janelas e basculantes"
+    },
+    {
+      "narracao": "Na lavanderia, tampe sempre máquinas de lavar e nunca deixe baldes com água expostos.",
+      "visual_busca_banco_livre": "cat exploring laundry room floor",
+      "texto_na_tela": "Máquinas e baldes fechados"
+    },
+    {
+      "narracao": "Bloqueie o vão atrás da geladeira e esconda cabos elétricos soltos contra choques.",
+      "visual_busca_banco_livre": "cat sniffing floor near furniture",
+      "texto_na_tela": "Bloqueie fiações e frestas"
+    },
+    {
+      "narracao": "Mantenha a tampa do vaso sanitário fechada e recolha elásticos e fios pequenos.",
+      "visual_busca_banco_livre": "kitten walking on bathroom tile",
+      "texto_na_tela": "Tampa da privada sempre baixa"
+    },
+    {
+      "narracao": "Prevenir salva vidas! Em caso de acidentes ou ingestão, procure imediatamente um médico-veterinário.",
+      "visual_busca_banco_livre": "healthy cat resting peacefully indoors",
+      "texto_na_tela": "Consulte um médico-veterinário"
+    }
+  ],
+  "chamada_final": "Siga para mais dicas práticas de segurança felina!",
+  "hashtags": [
+    "#segurancafelina",
+    "#gatos",
+    "#gatocurioso",
+    "#telasdeprotecao",
+    "#cuidadoscomgatos"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu gato entra em qualquer fresta? Cuidado com a casa!\n\n📖 Artigo completo: https://tutorialpet.com.br/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos\n\n#segurancafelina #gatos #gatocurioso #telasdeprotecao #cuidadoscomgatos",
+  "slug": "quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos"
+}

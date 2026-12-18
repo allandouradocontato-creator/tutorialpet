@@ -1571,7 +1571,8 @@ temas:
   status: pendente
 - termo: quais espacos da casa precisam de protecao extra para gatos curiosos
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-18'
 - termo: sinais de estresse em cães senior que moram com filhotes
   pilar: comportamento
   status: pendente
@@ -1728,4 +1729,10 @@ temas:
   data: '2026-12-17'
 - termo: como escolher aspirador de po para pelos de pet
   pilar: produtos_compras
+  status: pendente
+- termo: o que diz a lei sobre animais em condominio
+  pilar: utilidade_publica
+  status: pendente
+- termo: por que o gato corre pela casa de madrugada
+  pilar: comportamento
   status: pendente
