@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Quais espacos da casa precisam de protecao extra para gatos curiosos: guia prático",
+    "description": "Quais espacos da casa precisam de protecao extra para gatos curiosos: guia prático. Gatos operam sob uma física muito particular que desafia a...",
+    "datePublished": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos"
+    },
+    "image": "https://tutorialpet.com.br/imagens/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Apartamentos no andar térreo ou casas precisam de rede de proteção?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. A rede em casas e pisos térreos não serve apenas contra quedas, mas impede que o felino escape para a rua, onde fica exposto a atropelamentos, brigas, envenenamentos e doenças infecciosas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual é a malha mais segura para filhotes e felinos de pequeno porte?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A malha de 3 cm x 3 cm costuma ser a ideal para filhotes de até 6 a 8 meses ou animais muito pequenos, pois a de 5 cm x 5 cm permite que a cabeça de alguns jovens atravesse o vão."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Telas mosquiteiras de fibra de vidro substituem a rede de proteção?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. Telas mosquiteiras servem apenas para barrar insetos; as unhas e dentes do animal rasgam o tecido de fibra com facilidade, provocando quedas se houver peso apoiado."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Gato idoso ou calmo precisa dessa mesma proteção na casa toda?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Precisa. Felinos idosos podem perder o equilíbrio subitamente por artrose ou alterações de visão e reflexo, tornando janelas e frestas perigosas mesmo para quem nunca saltou alto.  ---"
+        }
+      }
+    ]
+  }
+}
