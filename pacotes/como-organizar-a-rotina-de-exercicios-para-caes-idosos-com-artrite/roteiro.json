@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Exercícios Seguros para Cães com Artrite",
+  "gancho_3s": "Se você é tutor e quer ajudar seu cachorro, assiste isso.",
+  "cenas": [
+    {
+      "narracao": "Se você é tutor e quer ajudar seu cachorro, assiste isso.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro sofre com artrite?"
+    },
+    {
+      "narracao": "[thoughtful] Ficar parado piora a dor e tira a força muscular. O segredo é adaptar as atividades.",
+      "visual_busca_banco_livre": "old dog resting sadly close up",
+      "texto_na_tela": "Artrite exige exercícios adaptados!"
+    },
+    {
+      "narracao": "[softly] O primeiro passo é conversar com o veterinário para ajustar os remédios e o limite de esforço.",
+      "visual_busca_banco_livre": "senior golden retriever looking up sweet",
+      "texto_na_tela": "Consulte o veterinário"
+    },
+    {
+      "narracao": "[short pause] Divida os passeios. Faça duas ou três voltas curtas de dez a quinze minutos em vez de uma longa.",
+      "visual_busca_banco_livre": "old dog walking slow park grass",
+      "texto_na_tela": "Passeios curtos e frequentes"
+    },
+    {
+      "narracao": "Prefira caminhar na grama e fuja de asfalto, ladeiras e pisos duros.",
+      "visual_busca_banco_livre": "dog walking on green grass park",
+      "texto_na_tela": "Caminhe na grama"
+    },
+    {
+      "narracao": "Dentro de casa, espalhe tapetes antiderrapantes para evitar escorregões e zero saltos, tá?",
+      "visual_busca_banco_livre": "old dog lying on orthopedic bed indoor",
+      "texto_na_tela": "Proteja as articulações em casa"
+    },
+    {
+      "narracao": "[thoughtful] Se ele mancar, cansar ou curvar as costas, a caminhada acaba na mesma hora.",
+      "visual_busca_banco_livre": "senior dog tired lying down close up",
+      "texto_na_tela": "Atenção aos sinais de dor!"
+    }
+  ],
+  "chamada_final": "[smiling] Salva esse vídeo pra não esquecer, e segue a gente pra não perder o próximo. [warmly] Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "cachorroidoso",
+    "artritecanina",
+    "saudecanina",
+    "petsidosos",
+    "cuidadoscompet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu cachorro idoso tem artrite? Ele precisa se exercitar!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-organizar-a-rotina-de-exercicios-para-caes-idosos-com-artrite\n\n#cachorroidoso #artritecanina #saudecanina #petsidosos #cuidadoscompet",
+  "slug": "como-organizar-a-rotina-de-exercicios-para-caes-idosos-com-artrite",
+  "molde_gancho": "abertura_chamada_direta",
+  "cta_indice": 4
+}
