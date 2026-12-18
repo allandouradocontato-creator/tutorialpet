@@ -1,12 +1,12 @@
-# Auditoria de anúncios - 17/12/2026 09:40 Fortaleza (12:40 UTC). Windsor facebook, conta 1956794111415592. Anterior: 16/12.
-Dados até 2026-12-17 09:40 (Fortaleza; Windsor sem cache informado). Conta original 1213984913380523 SEGUE fora do Windsor; 28/10-08/11 e Filme v10 = UNKNOWN.
-- Sem ALERTA de gasto. Campanha "SeC · Corte Resumo v5 · pixel certo" segue PAUSED; Windsor 14/11-17/12: só 2 linhas, R$ 0,00 (14/11 com 1 início sem gasto; 18/11). Último gasto 13/11. Nenhuma outra campanha na conta. Gasto da semana: R$ 0,00.
+# Auditoria de anúncios - 18/12/2026 09:36 Fortaleza (12:36 UTC). Windsor facebook, conta 1956794111415592. Anterior: 17/12.
+Dados até 2026-12-18 09:36 (Fortaleza; Windsor sem cache informado). Conta original 1213984913380523 SEGUE fora do Windsor; 28/10-08/11 e Filme v10 = UNKNOWN.
+- Sem ALERTA de gasto. Campanha "SeC · Corte Resumo v5 · pixel certo" segue PAUSED; Windsor 14/11-18/12: só 2 linhas, R$ 0,00 (14/11 com 1 início sem gasto; 18/11). Último gasto 13/11. Nenhuma outra campanha na conta. Gasto da semana: R$ 0,00.
 - Acumulado conhecido (09-13/11): R$ 137,99 · 223 cliques no link · 14 inícios (R$ 9,86 cada) · 0 compras no pixel. Sem dado novo desde 18/11.
-- PROMPT DESATUALIZADO (9º aviso): o EXTRA de 31/10 ("vale na leitura de 01/11") segue no prompt da rotina; hoje é 17/12 e não há gasto novo, então NÃO refiz os cortes de perfil nem a seção "Perfil que clica - 01/11" (já feita em 01-15/11). Remover o EXTRA do prompt (só o Allan/Executor altera).
-- Clone da main OK (HEAD = 90455c4); add_repo não existe como ferramenta nesta sessão, usei o clone presente.
+- PROMPT DESATUALIZADO (10º aviso): o EXTRA de 31/10 ("vale na leitura de 01/11") segue no prompt da rotina; hoje é 18/12 e não há gasto novo, então NÃO refiz os cortes de perfil nem a seção "Perfil que clica - 01/11" (já feita em 01-15/11). Remover o EXTRA do prompt (só o Allan/Executor altera).
+- Clone da main OK (HEAD = 10ad46c); add_repo não existe como ferramenta nesta sessão, usei o clone presente.
 - Eventos do vídeo explicativo e vendas Kiwify/UTM: UNKNOWN (Windsor só dá total; sem Chrome na nuvem). Cobertura dos 6 passos < 60%: não declaro "saúde da conta".
 - Número do departamento: R$ 9,86 por checkout iniciado (n=14, último dado); gasto da semana R$ 0,00.
 - REPLICAR: Reels FB, SP, 25-34, "Thor na porta — Cópia" (14/14 inícios). Teste grátis: nenhum novo; sem verba nova.
-- DECISÃO ÚNICA: PEDIR AO ALLAN (aberto desde 15/11, 32 dias): confirmar se a pausa de 13/11 foi dele e se a campanha volta. Se voltar: teto R$ 30/dia, Reels, 25-34, sem subir verba. 14 inícios e 0 vendas apontam oferta/checkout; cruzar com vendas na Kiwify antes de gastar mais.
+- DECISÃO ÚNICA: PEDIR AO ALLAN (aberto desde 15/11, 33 dias): confirmar se a pausa de 13/11 foi dele e se a campanha volta. Se voltar: teto R$ 30/dia, Reels, 25-34, sem subir verba. 14 inícios e 0 vendas apontam oferta/checkout; cruzar com vendas na Kiwify antes de gastar mais.
 - Opções (regra 54): (1) recomendada: Allan exporta o CSV de vendas da Kiwify (ou o Claude lê pelo Chrome quando o PC estiver ligado) e decide religar só com venda comprovada; (2) encerrar a campanha e arquivar; (3) religar com R$ 30/dia por 3 dias só em Reels 25-34.
 - Habilidade que falta: venda Kiwify x anúncio por UTM. Teste grátis: CSV semanal da Kiwify.
