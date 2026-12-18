@@ -218,3 +218,6 @@ Contagem: decididas abertas dentro do prazo 6 (E255, E258, E259, E257, E239, E26
 
 ## Operação 12/12 21:42 (Diretor)
 Sem ALERTA: 1 artigo em 24 h (200), Publicar Blog #156 success, Fábrica success; só Estrategista FAILED (seg 14/12). Abertas/atrasadas: V31 e E279 (capa Zezé), cobradas ao Vigia 13/12 e Dir. Conteúdo 14/12 (E280). Só Allan: E274 (Buffer upload), V-DISPARO2. Painel de Decisões sem comentário novo.
+
+## Operação 17/12 21:46
+Livro: E289 e E296 feitas; E302 aberta (cobra Vigia, Agendador, Operador); ATRASADAS 0; abertas E297-E301, V30, V31; só Allan: E274. Blog: Publicar Blog #167 failure por capa (429), 1 artigo em 24 h no ar.
