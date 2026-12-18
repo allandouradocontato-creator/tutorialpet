@@ -175,3 +175,9 @@
 1. **"Gato ou cachorro: quem manda na casa?" (enquete de 1 palavra, Reel 15 s)** — dilema binário que todo tutor responde; plano B se 19/12 não bater. Risco: baixo. Custo: baixo.
 2. **"Thor responde: o apelido do seu pet" (UGC no FB)** — tutor comenta o apelido, a página devolve 1 curiosidade; destrava o 1º comentário de terceiro. Risco: baixo (só pet, sem dado de menor). Custo: baixo (ativos do Thor).
 3. **"Manias do gato que têm explicação" (série numerada 1/3 a 3/3)** — gato rende mais no FB/IG; a promessa da próxima parte dá motivo para seguir. Risco: médio se tocar saúde (sem dose, aviso de veterinário). Custo: baixo.
+| 2026-12-18 09:30 | Diretor de Audiência | PERGUNTA DE 1 PALAVRA SEGUE n=0: Zernio sem post de 17/12 em diante (E299 não executada: Agendador 08:15 sem pacote v2 aprovado); FB 20 (parado desde 13/12), IG 10 (desde 09/12), TikTok sem dado (banido); terceiro 0, DM novo 0; corte 19/12 -> NEUTRO sem teste, corte válido 21/12; E304 (post FB/IG 20/12 com pacote de gato já aprovado + pergunta) e E305 (pedido ao Allan); ficha 2026-12-18_audiencia_rodada.md; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 18/12/2026
+1. **"Gato ou cachorro: quem manda aí?" (enquete de 1 palavra sobre post de gato já aprovado)** — dilema binário; custo 0 (só legenda), serve de plano B e de teste da pergunta. Risco: baixo. Custo: nenhum.
+2. **"Mania do dia: manda a do seu pet" (carrossel de 3 fotos de gato, estático)** — formato que não depende de vídeo nem de upload do Buffer; foto de banco livre com cara de Brasil, sem animal triste. Risco: baixo (sem dado de menor, sem alegação médica). Custo: baixo.
+3. **"Thor responde o comentário" (resposta em vídeo curto a UMA pergunta real)** — só nasce quando houver o 1º comentário de terceiro; transforma o primeiro seguidor engajado em motivo para os próximos. Risco: médio se vier saúde (sem dose, aviso de veterinário). Custo: baixo (ativos do Thor).
