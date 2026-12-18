@@ -274,3 +274,14 @@ Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+: cachorro gigante 15/12 FB 237 (1 clique) | IG 36 (skip 59%) | TikTok 240 (39 curtidas, eng. 16%, melhor TikTok da semana, 0 compart.); microchip 14/12 FB 13 | IG 65 (skip 61%) | TikTok 117. Menos de 24 h: gato mastiga plantas 16/12 FB 221 (216 impr.) | IG 107 (skip 52%, 1 compart.) | TikTok grama de trigo 75 (3 curtidas, ~21 h). Nenhum >= 1.000.
 Hoje (17/12, dia ímpar do ritmo v2): FB/IG sem post novo. TikTok 10:20 bebedouro de praça (Buffer 6b2193c9bea96f37b1a22497); 18/12 TikTok 10:20 medo do cachorro resgatado (6b22ac61504cf09fac85d22c); FB/IG 18/12 ainda SEM pacote visível na fila. TikTok 1 de 3 (extras NÃO criados, E274). Teto Buffer: 2 de 10 (17 e 18/12).
 E292 (leitura 17/12): FB 20 (meta >= 21) e comentários de terceiro 0 => NEUTRO; v2 segue. E284-E286: TikTok 3 dias à frente NÃO atendido (fila acaba 18/12).
+
+## Rodada 18/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) FB/IG 18/12 (dia par do ritmo v2) SEM post na fila Zernio às 07:55 e sem Thor aprovado (EP1 v8 aguarda OK do Allan); Agendador 08:15 cobre (V32/E302); NÃO agendei para não duplicar (E298). (2) TikTok: Buffer não entrega seguidores (SEM DADO, E184; ler no TikTok Studio via PC). (3) Buffer MCP sem upload (E274) e API credits 0: extras NÃO criados; fila TikTok acaba em 19/12. (4) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados. (5) add_repo indisponível nesta sessão; usei o clone local (main ead5a7e).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12) |
+| Instagram | 10 (159 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+: cachorro gigante 15/12 TikTok 741 (95 curtidas, 2 compart.; melhor do mês) | FB 238 | IG 36 (skip 59%); grama de trigo 16/12 TikTok 165; gato plantas 16/12 FB 222 | IG 108 (skip 52%, 1 compart.). Menos de 24 h: filhote se assusta 17/12 TikTok 43. Nenhum >= 1.000.
+Hoje (Fortaleza, na fila): TikTok 10:20 "o medo protege" (Buffer 6b22ac61504cf09fac85d22c); 19/12 TikTok 10:20 "briga com o gato" (6b23c4ba86cd4483c072328d). FB/IG: nada. TikTok 1 de 3. Teto Buffer: 2 de 10.

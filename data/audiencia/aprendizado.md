@@ -176,3 +176,12 @@
 14/12 | TikTok | microchip | "microchip e continua desprotegido?" | 117 views | <200: gancho de microchip não repete
 16/12 | FB/IG/TikTok | gato mastiga plantas / grama de trigo (reprovado, saiu por agendamento duplicado) | pergunta de planta | FB 221 / IG 107 (skip 52%, 1 compart.) / TikTok 75 (~21 h) | leitura parcial; TikTok < 200 tende a não repetir; tendência gato > cachorro no FB/IG, cachorro grande > gato no TikTok (amostra pequena, direção não causa)
 17/12 | E292 | pergunta de 1 palavra no FB/IG | - | FB 20, 0 comentário de terceiro | NEUTRO; v2 segue
+
+## 18/12/2026 07:41 (Operador, leitura 24 h)
+15/12 | TikTok | cachorro gigante exercício mental (42 s) | "quer gastar energia, assiste isso" | 741 views, 95 curtidas (eng. 13%), 2 compart., 0 comentários | 200-999: repetir 1 vez com ajuste (gancho de cachorro grande/energia + pedir compartilhar); melhor TikTok do mês; falta pacote de cachorro grande para repetir (ficha E303)
+15/12 | FB/IG | cachorro gigante tédio | pergunta de tédio | FB 238 (1 clique) / IG 36 (skip 59%) | IG segue fraco (pulos > 45%); TikTok >> FB >> IG neste tema
+16/12 | TikTok | grama de trigo (reprovado, saiu por 2º agendamento) | "3 coisas que ninguém te conta" | 165 views, 5 curtidas, 0 compart. | <200: não repetir o gancho; 2º vídeo fraco com número no gancho
+16/12 | FB/IG | gato mastiga plantas | pergunta de planta | FB 222 (1 clique) / IG 108 (skip 52%, 1 compart., 1 comentário) | pulos acima de 45%; IG 108 é o melhor IG de 14-16/12
+17/12 | TikTok | filhote se assusta (parcial ~16 h) | "filhote se assusta com tudo?" | 43 views, 3 curtidas | leitura parcial; fecha amanhã
+17/12 | E284-E286/E292/E299 | pergunta de 1 palavra FB/IG | - | FB 20 (0 ganho), IG 10 (0), comentário de terceiro 0 | NEUTRO (posts de 15-16/12 saíram antes da pergunta); teste real é o post de hoje 18/12, leitura 19/12
+Direção (amostra pequena, não causa): cachorro grande/energia rende no TikTok; gato rende no FB/IG; em 5 dias 0 seguidor novo no IG e +1 no FB (13/12).
