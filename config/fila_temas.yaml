@@ -520,7 +520,8 @@ temas:
   data: '2026-12-08'
 - termo: como organizar a rotina de exercicios para caes idosos com artrite
   pilar: cuidados_diarios
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-18'
 - termo: como evitar que gatos idosos percam peso na velhice
   pilar: alimentacao
   status: rascunho_pronto
@@ -1735,4 +1736,7 @@ temas:
   status: pendente
 - termo: por que o gato corre pela casa de madrugada
   pilar: comportamento
+  status: pendente
+- termo: como adaptar cachorro resgatado de abrigo na nova rotina
+  pilar: adocao
   status: pendente
