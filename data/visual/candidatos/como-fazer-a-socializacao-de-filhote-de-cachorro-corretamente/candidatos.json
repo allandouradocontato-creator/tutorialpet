@@ -53,6 +53,19 @@
   },
   {
     "fonte": "pexels",
+    "id": 33334460,
+    "url_download": "https://images.pexels.com/photos/33334460/pexels-photo-33334460.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/adorable-cream-chihuahua-puppy-studio-portrait-33334460/",
+    "fotografo": "Clarissa   Roley",
+    "fotografo_url": "https://www.pexels.com/@clarissa-roley-139936449",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "cute puppy studio shot no people",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente/4.jpg"
+  },
+  {
+    "fonte": "pexels",
     "id": 33334462,
     "url_download": "https://images.pexels.com/photos/33334462/pexels-photo-33334462.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
     "url_pagina": "https://www.pexels.com/photo/adorable-cream-chihuahua-puppy-in-studio-setting-33334462/",
@@ -60,20 +73,7 @@
     "fotografo_url": "https://www.pexels.com/@clarissa-roley-139936449",
     "largura": 6000,
     "altura": 4000,
-    "query": "cute puppy studio shot transparent background",
-    "indice": 4,
-    "arquivo": "data/visual/candidatos/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente/4.jpg"
-  },
-  {
-    "fonte": "pexels",
-    "id": 33334465,
-    "url_download": "https://images.pexels.com/photos/33334465/pexels-photo-33334465.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/adorable-cream-chihuahua-puppy-on-soft-background-33334465/",
-    "fotografo": "Clarissa   Roley",
-    "fotografo_url": "https://www.pexels.com/@clarissa-roley-139936449",
-    "largura": 5644,
-    "altura": 3763,
-    "query": "cute puppy studio shot transparent background",
+    "query": "cute puppy studio shot no people",
     "indice": 5,
     "arquivo": "data/visual/candidatos/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente/5.jpg"
   },

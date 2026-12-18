@@ -46,11 +46,11 @@ checagens_seo:
 sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas.jsonld.json
 imagem_capa: imagens/como-organizar-o-espaco-para-caes-e-gatos-em-casas-pequenas.jpg
-imagem_fonte: pexels
-imagem_fotografo: Yulia Ilina
-imagem_fotografo_url: https://www.pexels.com/@yuuilina
-imagem_url_pagina: https://www.pexels.com/photo/close-up-shot-of-a-snout-of-a-cat-10043596/
-imagem_selecionada_em: '2026-12-16T21:51:18+00:00'
+imagem_fonte: ia-flux
+imagem_fotografo: Tutorial Pet (imagem gerada por IA)
+imagem_fotografo_url: https://www.tutorialpet.com.br
+imagem_url_pagina: https://www.tutorialpet.com.br
+imagem_selecionada_em: '2026-12-18T22:35:35+00:00'
 ---
 
 # Como organizar o espaco para caes e gatos em casas pequenas: guia prático
