@@ -16,7 +16,7 @@
 | estrutura com >= 3 subtitulos | PASSA | [] |
 | meta description em todos | PASSA | [] |
 | autoria/assinatura visivel | PASSA | [] |
-| capa unica por artigo | FALHA | 3 artigos em 1 grupos repetidos |
+| capa unica por artigo | PASSA | 0 artigos em 0 grupos repetidos |
 | sem capa proibida (agressiva) | PASSA | [] |
 | todos com capa | PASSA | [] |
 | artigos de saude citam veterinario | PASSA | [] |
@@ -26,6 +26,5 @@
 | Sobre tem secao de equipe/autor | PASSA |  |
 | privacidade cita Google/AdSense e cookies | PASSA |  |
 
-## Corrigir (2)
+## Corrigir (1)
 - **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
-- **capa unica por artigo**: 3 artigos em 1 grupos repetidos -> refazer por tema (config/capas_refazer.txt)

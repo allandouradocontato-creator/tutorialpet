@@ -221,3 +221,7 @@ Sem ALERTA: 1 artigo em 24 h (200), Publicar Blog #156 success, Fábrica success
 
 ## Operação 17/12 21:46
 Livro: E289 e E296 feitas; E302 aberta (cobra Vigia, Agendador, Operador); ATRASADAS 0; abertas E297-E301, V30, V31; só Allan: E274. Blog: Publicar Blog #167 failure por capa (429), 1 artigo em 24 h no ar.
+
+
+## Operação 18/12 21:50
+Livro: E300 e V31 feitas; E306 aberta (cobra Agendador, Vigia, Fábrica); ATRASADAS 0; só Allan: E274. Blog: sem alerta, 2 artigos em 24 h (200). ALERTA: Zernio sem post agendado (FB/IG parados desde 15-16/12), Agendador SUCCEEDED sem gravar (V32).
