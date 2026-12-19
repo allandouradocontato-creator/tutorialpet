@@ -285,3 +285,14 @@ ALERTA TOPO: (1) FB/IG 18/12 (dia par do ritmo v2) SEM post na fila Zernio às 0
 Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+: cachorro gigante 15/12 TikTok 741 (95 curtidas, 2 compart.; melhor do mês) | FB 238 | IG 36 (skip 59%); grama de trigo 16/12 TikTok 165; gato plantas 16/12 FB 222 | IG 108 (skip 52%, 1 compart.). Menos de 24 h: filhote se assusta 17/12 TikTok 43. Nenhum >= 1.000.
 Hoje (Fortaleza, na fila): TikTok 10:20 "o medo protege" (Buffer 6b22ac61504cf09fac85d22c); 19/12 TikTok 10:20 "briga com o gato" (6b23c4ba86cd4483c072328d). FB/IG: nada. TikTok 1 de 3. Teto Buffer: 2 de 10.
+
+## Rodada 19/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) FB/IG 20/12 (dia par): NADA agendado (Zernio scheduled = 0) e sem Thor aprovado. (2) TikTok: fila acaba hoje (10:20 "briga com o gato", Buffer 6b23c4ba86cd4483c072328d); 20/12 em diante VAZIO. Buffer sem upload (E274) e créditos de API = 0: extras NÃO criados. (3) TikTok: SEM DADO de seguidores (Buffer só views, E184). (4) add_repo indisponível; usei o clone local (main 3bbe8f4).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12) |
+| Instagram | 10 (160 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+: grama de trigo 16/12 TikTok 168; filhote 17/12 TikTok 136 (8 curtidas). Menos de 24 h: banho 18/12 FB 34 | IG 14 (skip 79%); medo protege 18/12 TikTok 62. Nenhum >= 1.000.
+Hoje: TikTok 10:20 "briga com o gato" (1 de 3). FB/IG: nada. Teto Buffer: 1 de 10.

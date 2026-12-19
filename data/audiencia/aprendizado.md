@@ -185,3 +185,10 @@
 17/12 | TikTok | filhote se assusta (parcial ~16 h) | "filhote se assusta com tudo?" | 43 views, 3 curtidas | leitura parcial; fecha amanhã
 17/12 | E284-E286/E292/E299 | pergunta de 1 palavra FB/IG | - | FB 20 (0 ganho), IG 10 (0), comentário de terceiro 0 | NEUTRO (posts de 15-16/12 saíram antes da pergunta); teste real é o post de hoje 18/12, leitura 19/12
 Direção (amostra pequena, não causa): cachorro grande/energia rende no TikTok; gato rende no FB/IG; em 5 dias 0 seguidor novo no IG e +1 no FB (13/12).
+
+## 19/12/2026 07:41 (Operador, leitura 24 h)
+16/12 | TikTok | grama de trigo (reprovado, saiu por 2º agendamento) | "3 coisas que ninguém te conta" | 168 views, 5 curtidas, 0 compart. | <200: não repetir o gancho
+17/12 | TikTok | filhote se assusta com tudo | "filhote se assusta com tudo?" | 136 views, 8 curtidas, 1 comentário | <200: não repetir o gancho (subiu de 43 parcial para 136)
+18/12 | FB/IG | banho de cachorro (padrão com pergunta, legenda @vetnatasha) | pergunta de frequência de banho | FB 34 / IG 14 (skip 79%), 0 seguidor | parcial (~16 h); fraco; pergunta de 1 palavra segue NEUTRA (0 comentário)
+18/12 | TikTok | medo protege (cachorro resgatado) | "o medo protege?" | 62 views, 6 curtidas (parcial ~18 h) | leitura parcial; fecha amanhã
+Direção (amostra pequena): só o tema "cachorro gigante/energia" passou de 200 no TikTok; 0 seguidor novo no IG desde 09/12, FB +0 desde 13/12.
