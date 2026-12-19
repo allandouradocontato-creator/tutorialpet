@@ -1,5 +1,5 @@
 # Vigia de Rotinas — Dados até 2026-12-19 11:45 (Fortaleza)
-CORRIGI: 0 confirmados (2 em curso, E34) | PRECISO DO ALLAN: 1 (E274 créditos Buffer) | Rotinas falhando: 0 (meta zero). 15 ativas, todas SUCCEEDED; nenhuma next_run vencida (esta rodada = PENDING normal).
+CORRIGI: 0 (E34: promovi 2 aprovados, ambos reprovaram na capa por visão Gemini 429/410; ficha V34) | PRECISO DO ALLAN: 1 (E274 créditos Buffer) | Rotinas falhando: 0 (meta zero). 15 ativas, todas SUCCEEDED; nenhuma next_run vencida (esta rodada = PENDING normal).
 | rotina | estado | último run | problema | idade / correção |
 |---|---|---|---|---|
 | Triggers ativas (15) | ok | SUCCEEDED 18-19/12 | - | sem fire_trigger necessário |
