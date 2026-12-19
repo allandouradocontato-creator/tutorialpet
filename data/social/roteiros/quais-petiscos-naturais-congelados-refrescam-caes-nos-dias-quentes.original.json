@@ -1,0 +1,41 @@
+{
+  "titulo_video": "Picolés naturais para refrescar seu cachorro no calor",
+  "gancho_3s": "Seu cachorro está sofrendo com o calorão? Descubra petiscos congelados fáceis e seguros!",
+  "cenas": [
+    {
+      "narracao": "Nos dias quentes, petiscos congelados ajudam a baixar a temperatura do cachorro e mantêm o pet hidratado.",
+      "visual_busca_banco_livre": "dog panting hot weather close up",
+      "texto_na_tela": "Refresque seu pet no calor!"
+    },
+    {
+      "narracao": "Bata pedaços de melancia sem sementes com água e congele em forminhas para um picolé rápido.",
+      "visual_busca_banco_livre": "watermelon slice and dog tongue",
+      "texto_na_tela": "Picolé de melancia"
+    },
+    {
+      "narracao": "Outra opção simples é misturar iogurte natural integral sem açúcar com pedacinhos de banana.",
+      "visual_busca_banco_livre": "dog eating from bowl close up",
+      "texto_na_tela": "Iogurte e banana"
+    },
+    {
+      "narracao": "Ou recheie um brinquedo interativo com purê de abóbora cozida sem tempero e leve ao congelador.",
+      "visual_busca_banco_livre": "dog licking toy close up",
+      "texto_na_tela": "Brinquedo recheado"
+    },
+    {
+      "narracao": "Atenção: evite alimentos tóxicos como uva e cebola, e confirme com o médico-veterinário se tiver dúvidas.",
+      "visual_busca_banco_livre": "dog looking curious close up",
+      "texto_na_tela": "Cuidado com alimentos proibidos"
+    }
+  ],
+  "chamada_final": "Consulte sempre o médico-veterinário e salve o artigo para ver todas as receitas!",
+  "hashtags": [
+    "#cachorro",
+    "#calor",
+    "#petisconatural",
+    "#dicapet",
+    "#verao"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu cachorro está sofrendo com o calorão? Descubra petiscos congelados fáceis e seguros!\n\n📖 Artigo completo: https://tutorialpet.com.br/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes\n\n#cachorro #calor #petisconatural #dicapet #verao",
+  "slug": "quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes"
+}

@@ -1579,7 +1579,8 @@ temas:
   status: pendente
 - termo: quais petiscos naturais congelados refrescam caes nos dias quentes
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-19'
 - termo: como acostumar dois gatos adultos a dividirem o mesmo arranhador
   pilar: comportamento
   status: pendente
@@ -1741,3 +1742,6 @@ temas:
   pilar: adocao
   status: rascunho_pronto
   data: '2026-12-19'
+- termo: como preparar a casa para receber um gato adulto resgatado da rua
+  pilar: adocao
+  status: pendente
