@@ -1,15 +1,15 @@
-# Vigia de Rotinas — Dados até 2026-12-19 11:45 (Fortaleza)
-CORRIGI: 0 (E34: promovi 2 aprovados, ambos reprovaram na capa por visão Gemini 429/410; ficha V34) | PRECISO DO ALLAN: 1 (E274 créditos Buffer) | Rotinas falhando: 0 (meta zero). 15 ativas, todas SUCCEEDED; nenhuma next_run vencida (esta rodada = PENDING normal).
+# Vigia de Rotinas — Dados até 2026-12-19 15:20 (Fortaleza)
+CORRIGI: 1 (fechei issues #96-#98 'Blog nao publicou': publicar_blog verde 15:45Z e 15:56Z, artigo no ar) | PRECISO DO ALLAN: 1 (E274 Buffer sem crédito de API/upload) | Rotinas falhando: 0 (meta zero). 15 ativas, todas SUCCEEDED; nenhuma next_run vencida (esta rodada = PENDING normal).
 | rotina | estado | último run | problema | idade / correção |
 |---|---|---|---|---|
 | Triggers ativas (15) | ok | SUCCEEDED 18-19/12 | - | sem fire_trigger necessário |
-| fabrica.yml | verde | 19/12 13:39Z (dispatch) | - | ~1 h; redisparada 14:36Z para fechar o dia (artigo 0/1) |
-| publicar_blog.yml | VERMELHO 2x hoje | 19/12 14:18Z e 14:25Z failure | 1ª: capa de exercicios-idosos sem foto coerente; 2ª: capa-protetora reprovada no quality_editor (1 bloqueante) | promovido como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina (push ba2812f dispara o workflow); conferir 15:19 F |
-| Blog | ALERTA dia 0/1 | último 18/12 18:29Z | 19/12 sem artigo às 11:45 F (~21 h) | <30 h; fábrica + 1+1 12:17 F cobrem |
-| Reprovados | ALERTA saúde | 6 antigos + capa-protetora e exercicios-idosos (hoje) | reescrita 3x esgotada nos 6 | ficha V33 (Conteúdo/Fábrica) |
-| FB / IG (Zernio) | ok | publicado 18/12 12:32 F | 20/12 agendado (1 post cada); 8 falhas antigas de mídia (não reenviar) | ~23 h (<24 h) |
-| TikTok (Buffer) | ALERTA 1/3 | enviado 19/12 10:21 F | 1 agendado 20/12 10:20 F; créditos Buffer 0 | E274 (Allan) |
+| fabrica.yml | verde | 19/12 15:07Z | - | ~3 h |
+| publicar_blog.yml | verde | 19/12 15:56Z | 3 falhas 14:18-14:36Z (Gemini 429/410 na capa) recuperadas | artigo de 19/12 publicado 15:55Z (9c5a872); dia 1/1 |
+| Blog | ok | 19/12 12:55 F | issues #96-98 fechadas | ~3 h |
+| Reprovados | ALERTA saúde | 6 antigos | reescrita 3x esgotada | ficha V33 já aberta (Conteúdo/Fábrica) |
+| FB / IG (Zernio) | ok | publicado 18/12 12:32 F | 1 agendado 20/12 cada; 21/12 vazio | Agendador 16:15 F cobre; 5 falhas antigas de mídia (não reenviar) |
+| TikTok (Buffer) | ok/aviso | 2 agendados 20/12 e 21/12 10:20 F | créditos API Buffer 0; erros de nov. ('conta banida') antigos | E274 (Allan) |
 | AdSense | 1 FALHA | auditoria 19/12 | só buraco histórico 20/11-08/12 (sai da janela ~08/01) | sem ação possível |
 | Issues | só SAUDE #85 #52 antigas | - | - | - |
-Número do dia: rotinas falhando = 0. Funciona: Agendador gravou FB/IG de 20/12; fábrica verde. Falta: volume TikTok 3/dia (Buffer sem crédito) e artigo do dia (capa/qualidade reprovando).
-Conferir 15:19 F: publicar_blog verde com artigo de 19/12 no ar.
+Número do dia: rotinas falhando = 0. Funciona: fábrica verde e artigo do dia no ar após recuperar a capa (replicar: promover aprovado + publicar_blog). Falta: volume TikTok 3/dia (E274) e estoque FB/IG para 21/12.
+Conferir 19:19 F: Agendador 16:15 gravou FB/IG de 21/12; próximo artigo.
