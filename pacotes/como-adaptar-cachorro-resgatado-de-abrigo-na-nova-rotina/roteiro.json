@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como adaptar cão resgatado na nova rotina",
+  "gancho_3s": "Você já parou pra pensar que tudo assusta?",
+  "cenas": [
+    {
+      "narracao": "Você já parou pra pensar que tudo assusta?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro resgatado parece assustado?"
+    },
+    {
+      "narracao": "[thoughtful] Saindo do abrigo, o cachorro chega em alerta e estranha o novo lar.",
+      "visual_busca_banco_livre": "nervous rescue dog looking around indoor",
+      "texto_na_tela": "Novo ambiente, novo ritmo"
+    },
+    {
+      "narracao": "Prepare um cantinho bem calmo pra ele relaxar, com caminha macia e água fresca.",
+      "visual_busca_banco_livre": "dog resting on comfortable dog bed",
+      "texto_na_tela": "Espaço de descompressão"
+    },
+    {
+      "narracao": "Crie horários fixos pra comida, passeios e descanso sem interrupção.",
+      "visual_busca_banco_livre": "dog eating dry food from bowl",
+      "texto_na_tela": "Rotina e previsibilidade"
+    },
+    {
+      "narracao": "Evite receber visitas no começo e nunca force abraço ou colo.",
+      "visual_busca_banco_livre": "cautious dog sniffing living room floor",
+      "texto_na_tela": "Sem visitas ou abraços forçados"
+    },
+    {
+      "narracao": "[short pause] Espere ele se aproximar no ritmo dele pra sentir segurança de verdade.",
+      "visual_busca_banco_livre": "happy rescue dog wagging tail camera",
+      "texto_na_tela": "Respeite o tempo dele"
+    },
+    {
+      "narracao": "E converse com o veterinário pra alinhar a rotina ideal de saúde e alimentação.",
+      "visual_busca_banco_livre": "peaceful dog sleeping curled up floor",
+      "texto_na_tela": "Consulte o veterinário"
+    }
+  ],
+  "chamada_final": "[warmly] Manda pra aquele amigo que acabou de adotar um pet. Ele vai agradecer! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#adocaoresponsavel",
+    "#caoresgatado",
+    "#adotenaocompre",
+    "#comportamentocanino",
+    "#dicaspet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nAdotou um cão de abrigo? Os primeiros dias exigem este cuidado!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina\n\n#adocaoresponsavel #caoresgatado #adotenaocompre #comportamentocanino #dicaspet",
+  "slug": "como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina",
+  "molde_gancho": "abertura_pensar",
+  "cta_indice": 5
+}
