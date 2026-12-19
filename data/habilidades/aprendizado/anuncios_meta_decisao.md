@@ -43,3 +43,4 @@ Skill: biblioteca/habilidades/anuncios_meta_decisao.md (v2, 22/10/2026). Uma lin
 2026-12-16 | passo 4 (gasto/tráfego) | n=14 inícios, R$ 9,86/início; Windsor 14/11-16/12 só 2 linhas R$ 0,00, campanha PAUSED; decisão: pedir ao Allan confirmar pausa/religar, teto R$ 30 se religar | mantém
 2026-12-17 | passo 4 (gasto/tráfego) | n=14 inícios, R$ 9,86/início; Windsor 14/11-17/12 só 2 linhas R$ 0,00, campanha PAUSED; decisão: pedir ao Allan confirmar pausa/religar, teto R$ 30 se religar | mantém
 2026-12-18 | passo 4 (gasto/tráfego) | n=14 inícios, R$ 9,86/início; Windsor 14/11-18/12 só 2 linhas R$ 0,00, campanha PAUSED; decisão: pedir ao Allan confirmar pausa/religar, teto R$ 30 se religar | mantém
+2026-12-19 | passo 4 (gasto/tráfego) | n=14 inícios, R$ 9,86/início; Windsor 14/11-19/12 só 2 linhas R$ 0,00, campanha PAUSED; decisão: pedir ao Allan confirmar pausa/religar, teto R$ 30 se religar | mantém
