@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como organizar a rotina de exercicios para caes idosos com artrite: guia prático",
+    "description": "Como organizar a rotina de exercicios para caes idosos com artrite: guia prático. O diagnóstico de artrite não exige repouso absoluto. O sedentarismo...",
+    "datePublished": "2026-12-18",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-organizar-a-rotina-de-exercicios-para-caes-idosos-com-artrite",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-organizar-a-rotina-de-exercicios-para-caes-idosos-com-artrite"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-organizar-a-rotina-de-exercicios-para-caes-idosos-com-artrite.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quantos minutos por dia um cachorro idoso com artrite pode caminhar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Em média de 20 a 30 minutos diários divididos em duas ou três sessões curtas de 10 minutos cada, sempre em ritmo suave e com aprovação prévia do veterinário."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Cachorro com artrite sente mais dor em dias frios?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. As baixas temperaturas reduzem a circulação periférica e enrijecem a musculatura, tornando os primeiros movimentos do dia mais difíceis e desconfortáveis."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "A natação é indicada para cachorros com dor nas articulações?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A hidroterapia é uma das melhores opções, pois a água sustenta o peso do corpo e retira o impacto mecânico das articulações, mas deve ser conduzida em centros especializados de fisioterapia veterinária."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Subir escadas ajuda a fortalecer as pernas do pet com artrite?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. O impacto e a angulação das escadas sobrecarregam os joelhos, cotovelos e a coluna vertebral; o ideal é bloquear o acesso com portões e usar rampas suaves."
+        }
+      }
+    ]
+  }
+}
