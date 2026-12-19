@@ -1,0 +1,11 @@
+# Ficha — audiência 19/12/2026 09:30 (Diretor de Audiência) — CORTE 19/12
+- Departamento / Diretor / data-hora: Audiência e Redes / Diretor / 19/12 09:30 Fortaleza
+- Objetivo: ler o corte de 19/12 (FB >= 21 ou 1 comentário de terceiro ou tempo FB >= 5 s) e decidir a rota.
+- Dados (Zernio 19/12 12:21Z): FB 20 (parado desde 13/12), IG 10 (parado desde 09/12), TikTok SEM DADO (banido/E184). Comentário de terceiro 0 (o 1 comentário por post de 18/12 é o link da própria página). DM novo 0. Operador 19/12: nenhuma tela >= 1.000 views.
+- Resultado: NÃO ATINGIU -> NEUTRO (follows novos n=0; amostra < 3). Atenção: o post de 18/12 (banho, FB/IG) saiu SEM a pergunta de 1 palavra (E299 não cumprida na legenda publicada), então a pergunta continua não testada.
+- Estado da fila: Zernio scheduled = 2 (cachorro gigante FB 20/12 13:00Z e IG 20/12) -> E304/E307 Opção A cumprida por alguém; E305 NÃO vira pedido ao Allan (E304 não falhou). TikTok fila termina hoje (E307 cobre).
+- Pareceres: Operador 19/12 (fila vazia, sem upload no Buffer); sem parecer de Estrategista/Atendente/Humorista (rotinas paradas).
+- Decisão: (1) plano B ativado: a legenda dos 2 posts agendados de 20/12 termina com enquete binária de 1 palavra ("Seu cachorro destrói a casa ou dorme o dia todo? Responda: DESTRÓI ou DORME"), sem preço/Fortaleza/alegação médica; editar post AGENDADO (não publicado) é permitido ao Operador/Agendador; (2) a página responde qualquer comentário de terceiro com 1 curiosidade (Atendente); (3) novo corte 21/12 (2 posts com pergunta no ar); se FB < 21 e terceiro 0 de novo, Allan decide se segue só com Thor 1/dia (pacote novo depende da Fábrica/PC); (4) gato segue prioridade quando houver pacote aprovado.
+- Textos aprovados: só a enquete acima. Nada publicado por mim; nada ao vivo no ManyChat.
+- Ações: E308 (Agendador). Pedido ao Allan: nenhum novo (E298 apagar vídeo da grama de trigo e ler seguidores TikTok Studio continuam abertos).
+- Status: aprovada pelo Diretor

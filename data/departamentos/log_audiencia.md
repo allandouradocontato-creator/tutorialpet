@@ -181,3 +181,9 @@
 1. **"Gato ou cachorro: quem manda aí?" (enquete de 1 palavra sobre post de gato já aprovado)** — dilema binário; custo 0 (só legenda), serve de plano B e de teste da pergunta. Risco: baixo. Custo: nenhum.
 2. **"Mania do dia: manda a do seu pet" (carrossel de 3 fotos de gato, estático)** — formato que não depende de vídeo nem de upload do Buffer; foto de banco livre com cara de Brasil, sem animal triste. Risco: baixo (sem dado de menor, sem alegação médica). Custo: baixo.
 3. **"Thor responde o comentário" (resposta em vídeo curto a UMA pergunta real)** — só nasce quando houver o 1º comentário de terceiro; transforma o primeiro seguidor engajado em motivo para os próximos. Risco: médio se vier saúde (sem dose, aviso de veterinário). Custo: baixo (ativos do Thor).
+| 2026-12-19 09:30 | Diretor de Audiência | CORTE 19/12 NÃO ATINGIU -> NEUTRO: FB 20 (parado desde 13/12), IG 10 (desde 09/12), TikTok sem dado (banido); terceiro 0, DM 0; post 18/12 saiu SEM a pergunta (E299 falhou); FB/IG 20/12 já agendados (cachorro gigante) -> E305 não vira pedido ao Allan; plano B: enquete DESTRÓI/DORME na legenda dos agendados (E308), novo corte 21/12; ficha 2026-12-19_audiencia_rodada.md; add_repo indisponível, repo já clonado (main = origin/main) |
+
+## Ideias novas (regra 36) — 19/12/2026
+1. **"Destrói ou dorme?" (enquete de 1 palavra, Reel 15 s)** — dilema binário de cachorro grande, todo tutor responde. Risco: baixo. Custo: baixo.
+2. **"Natal do pet: o que ele faz com a árvore?" (UGC, 1 palavra)** — tema sazonal, resposta imediata; sem dica de saúde/comida. Risco: baixo. Custo: baixo.
+3. **"Resumo do ano do Thor" (Reel 15 s, 31/12)** — fechamento de ano com pergunta "qual foi a bagunça do seu pet em 2026?". Risco: baixo. Custo: baixo (ativos do Thor).

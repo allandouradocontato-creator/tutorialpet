@@ -59,3 +59,4 @@ Skill: biblioteca/habilidades/plataforma_meta_organico.md (v1.0, 22/10/2026). Um
 2026-12-17 | regra aplicada: gatilho de corte da ficha 15/12 + padrão v2 (cadência 1 post/2 dias) | FB 20, IG 10, terceiro 0 (n=0 follows novos) | mantém; corte 19/12 com pergunta de 1 palavra
 2026-12-18 | dia par sem pacote v2: evergreen banho no proximo minuto livre cobre FB/IG | n=1, ver alcance em 48 h | mantem
 2026-12-19 | hipotese: evergreen de cachorro gigante (melhor TikTok do mes, 741 views) no FB/IG de dia par com pergunta unica | resultado: agendado, leitura em 22/12 | mantem
+2026-12-19 | regra aplicada: gatilho de corte + cadência 1 post/2 dias | fila Zernio com 2 agendados; FB 20, IG 10 parados (n=0 follows) | mantém; corte 21/12
