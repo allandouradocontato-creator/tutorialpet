@@ -1,6 +1,6 @@
 {
   "slug": "quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos",
-  "status": "aprovado",
+  "status": "agendado_parcial",
   "criado_em": "2026-12-18T13:39:17+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos",
   "voz": {
@@ -27,5 +27,11 @@
     ],
     "em": "2026-12-18T13:41:56+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendado": {
+    "tiktok": {
+      "buffer_id": "6b2668284d1fecd24aa70dd2",
+      "quando": "2026-12-20T10:20:00-03:00"
+    }
+  }
 }
