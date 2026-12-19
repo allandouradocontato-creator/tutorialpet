@@ -1,6 +1,6 @@
 {
   "slug": "como-adaptar-cachorro-resgatado-com-medo-de-pessoas",
-  "status": "aprovado",
+  "status": "agendado_parcial",
   "criado_em": "2026-12-17T15:30:15+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-com-medo-de-pessoas",
   "voz": {
@@ -27,5 +27,11 @@
     ],
     "em": "2026-12-17T15:31:29+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendamento": {
+    "tiktok": {
+      "buffer_id": "6b269ff3b93d5bf2fbae95bc",
+      "dueAt": "2026-12-21T10:20:00-03:00"
+    }
+  }
 }
