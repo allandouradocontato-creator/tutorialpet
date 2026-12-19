@@ -48,10 +48,10 @@ sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer.jsonld.json
 imagem_capa: imagens/devolver-um-animal-adotado-por-que-acontece-como-evitar-e-o-que-fazer.jpg
 imagem_fonte: pexels
-imagem_fotografo: BenWithLana 小豆包妈妈 Lana
-imagem_fotografo_url: https://www.pexels.com/@benwithlana-lana-498258353
-imagem_url_pagina: https://www.pexels.com/photo/close-up-of-dog-eye-and-head-19907136/
-imagem_selecionada_em: '2026-11-07T10:51:59+00:00'
+imagem_fotografo: Brett Jordan
+imagem_fotografo_url: https://www.pexels.com/@brettjordan
+imagem_url_pagina: https://www.pexels.com/photo/adorable-black-and-white-tuxedo-cat-indoors-33641713/
+imagem_selecionada_em: '2026-12-19T15:40:14+00:00'
 ---
 
 # Devolver um animal adotado: por que acontece, como evitar e o que fazer: guia prático

@@ -26,8 +26,8 @@ checagens_qualidade:
   descricao: 4/71 frases acima de 35 palavras e 1 parágrafo(s) acima de 130 palavras
     — simplificar.
   trechos:
-  - '37 palavras: "O manejo populacional ético de cachorros e gatos é regulamentado em
-    âmbito federal pe..."'
+  - '37 palavras: "O manejo populacional ético de cachorros e gatos é regulamentado
+    em âmbito federal pe..."'
   - '37 palavras: "Ela reuniu o RG, o CPF, o comprovante de residência e o Número
     de Identificação ..."'
   - '39 palavras: "Exemplo prático: João entrou no site da prefeitura do seu município,
@@ -51,10 +51,10 @@ sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/castracao-gratuita-de-cachorro-e-gato-como-conseguir.jsonld.json
 imagem_capa: imagens/castracao-gratuita-de-cachorro-e-gato-como-conseguir.jpg
 imagem_fonte: pexels
-imagem_fotografo: Yulia Ilina
-imagem_fotografo_url: https://www.pexels.com/@yuuilina
-imagem_url_pagina: https://www.pexels.com/photo/close-up-shot-of-a-snout-of-a-cat-10043596/
-imagem_selecionada_em: '2026-10-30T18:31:51+00:00'
+imagem_fotografo: Anna Shvets
+imagem_fotografo_url: https://www.pexels.com/@shvetsa
+imagem_url_pagina: https://www.pexels.com/photo/photo-of-a-french-bulldog-puppy-4587965/
+imagem_selecionada_em: '2026-12-19T15:31:58+00:00'
 ---
 
 # Castração gratuita de cachorro e gato: como conseguir: guia prático
