@@ -1,0 +1,21 @@
+{
+  "brand_id": 7123441,
+  "timezone": "America/Fortaleza",
+  "turno": "C",
+  "posts": [
+    {
+      "rede": "tiktok",
+      "agendar_para": "2026-12-22T10:20:00",
+      "legenda": "Seu gato estressa comendo? Dois dias evitam brigas. Confira o artigo completo em tutorialpet.com.br. #comportamentofelino #gatos #rotinafelina #tutorialpet",
+      "primeiro_comentario": "",
+      "tiktokData": {
+        "privacyOption": "PUBLIC_TO_EVERYONE",
+        "title": "Como acostumar gatos a comerem no mesmo ambiente",
+        "isAigc": true
+      }
+    }
+  ],
+  "video_url_publica": "https://raw.githubusercontent.com/allandouradocontato-creator/tutorialpet/media/pacotes/como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente/video.mp4",
+  "slug": "como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente",
+  "regra": "2 vídeos/dia escalonados por rede; links do produto (landing) e do artigo vão no PRIMEIRO COMENTÁRIO (Instagram/Facebook), nunca no texto; TikTok sem link, com rótulo de IA e 'Sua marca'; criar UM post por rede, cada um no seu horário"
+}
