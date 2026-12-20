@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como acostumar dois gatos adultos a comerem no mesmo ambiente: guia prático",
+    "description": "Como acostumar dois gatos adultos a comerem no mesmo ambiente: guia prático. Gatos adultos são caçadores solitários por natureza. Ao contrário de...",
+    "datePublished": "2026-12-20",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Dois gatos adultos podem comer lado a lado no mesmo prato?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. O compartilhamento de um único prato gera estresse crônico silencioso e subnutrição de um dos lados. Cada pet precisa ter seus próprios recipientes de comida e água devidamente individualizados."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que fazer se um dos animais come rápido para roubar a porção do outro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Recolha o prato do mais veloz assim que ele terminar ou utilize comedouros interativos lentos para equiparar o tempo de mastigação. Nunca permita que um invada o espaço do outro durante a refeição."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto tempo costuma durar o processo completo de adaptação?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O protocolo costuma levar de duas a quatro semanas, em média. O ritmo depende do histórico de cada indivíduo, exigindo retorno à etapa anterior caso surjam sinais de recuo ou agressividade."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "E se um dos pets precisar de ração medicamentosa específica?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nesse cenário, mantenha supervisão rígida durante todo o tempo do prato exposto ou utilize alimentadores automáticos com leitura de microchip para impedir a ingestão de dietas cruzadas."
+        }
+      }
+    ]
+  }
+}
