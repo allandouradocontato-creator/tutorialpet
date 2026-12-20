@@ -45,3 +45,4 @@ Skill: biblioteca/habilidades/plataforma_tiktok_organico.md (v1.0, 22/10/2026). 
 2026-12-17 | TikTok 1/dia, FB/IG so em dias pares (adendo 14/12); dia impar = so repor TikTok D+2 | organizar-espaco agendado 19/12 10:20; capa-protetora e socializacao com artigo 404 (aguardando 13:10) | mantem
 2026-12-17 | TikTok sem seguidor lido (banido/E184); só views (240 melhor da semana) | n=1 | mantém; precisa leitura no TikTok Studio (Allan)
 2026-12-19 | rodada 12:15: dia ímpar sem FB/IG novo (adendo 14/12); TikTok 21/12 coberto com pacote antigo (artigos dos pacotes de hoje ainda 404) | n=1 | mantém
+2026-12-20 | rodada 16:15: pacote mais novo com artigo 404 (condominio) nao agendado; usado pacote com artigo 200 no TikTok 22/12 | n=1 | mantem
