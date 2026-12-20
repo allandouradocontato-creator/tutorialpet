@@ -155,3 +155,4 @@
 2026-12-19 19:35 | ronda 19:19 F: tudo SUCCEEDED, blog 1/1, fábrica verde; Zernio 21/12 vazio e TikTok 21/12 último (falta vídeo, E307/E274) | sem fire (Agendador rodou 19:15; causa é falta de vídeo, não rotina caída) | conferir 07:19 F: Zernio 21/12 | mantém
 2026-12-20 07:35 | ronda 07:19 F: tudo SUCCEEDED, fábrica/blog verdes, sem falha nova; FB/IG 21/12 vazio até Agendador 08:15 | sem fire (Agendador roda em 40 min) | conferir 11:19 F: Zernio 21/12 + artigo do dia | mantém
 2026-12-20 11:30 | ronda 11:19 F: tudo SUCCEEDED, blog 1/1, Zernio 21/12 vazio; fire_trigger Agendador negado (auto mode) | ficha V35 (Agendador 12:15 F usa pacotes aprovados com artigo) | conferir 15:19 F: Zernio 21/12 | mantém
+2026-12-20 15:30 | ronda 15:19 F: tudo SUCCEEDED, blog 1/1, Zernio 21/12 vazio; fire_trigger Agendador negado (4ª); AdSense: 1 artigo sem fonte | dispatch reforco_blog.yml (run 50662412404) | conferir 19:19 F: Zernio 21/12 + reforço | mantém

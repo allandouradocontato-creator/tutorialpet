@@ -1,15 +1,15 @@
-# Vigia de Rotinas — Dados até 2026-12-20 11:20 (Fortaleza)
-CORRIGI: 0 | PRECISO DO ALLAN: 1 (E274 Buffer sem crédito de API) | Rotinas falhando: 0 (meta zero). 15 ativas, todas SUCCEEDED; nenhuma next_run vencida (esta = PENDING normal).
+# Vigia de Rotinas — Dados até 2026-12-20 15:25 (Fortaleza)
+CORRIGI: 1 (reforço AdSense) | PRECISO DO ALLAN: 2 (liberar fire_trigger no modo automático; E274 Buffer sem crédito) | Rotinas falhando: 0 (meta zero). 15 ativas, todas SUCCEEDED; nenhuma next_run vencida (esta = PENDING normal).
 | rotina | estado | último run | problema | idade / correção |
 |---|---|---|---|---|
 | Triggers ativas (15) | ok | SUCCEEDED 14-20/12 | - | sem fire necessário |
-| Suspensas device_absent | aviso | 2 (Vigia FB semanais, Vigia comentários anúncios) | dependem do PC do Allan | desligadas; reativar abrindo o app no PC |
-| fabrica.yml | verde | 20/12 11:14Z | - | ~3 h |
-| publicar_blog.yml | verde | 20/12 13:31Z | - | artigo do dia no ar 13:35Z (10:35 F); dia 1/1 |
-| Reprovados | ALERTA saúde | 6 antigos | reescrita 3x esgotada | ficha V33 aberta |
-| FB / IG (Zernio) | ALERTA | publicado 20/12 10:00/11:00 F | 0 agendados; 21/12 vazio; 8 falhas antigas de mídia | V35: Agendador 12:15 F; 2 pacotes aprovados com artigo no ar |
-| TikTok (Buffer) | aviso | 20/12 10:20 F publicado | 1 agendado (21/12); créditos API 0 | E274 (Allan) |
-| AdSense | 1 FALHA | auditoria 20/12 | só buraco histórico 20/11-08/12 | sai da janela ~08/01 |
+| Suspensas device_absent | aviso | 3 (Vigia FB semanais, Vigia comentários anúncios, Medidor de Testes) | dependem do PC do Allan | desligadas |
+| fabrica.yml | verde | 20/12 15:24Z | - | ~3 h |
+| publicar_blog.yml | verde | 20/12 16:22Z | - | artigo do dia no ar 16:26Z; 1/1 |
+| Reprovados | ALERTA saúde | 8 em blog_reprovados.txt (6 com 3 tentativas) | reescrita esgotada | V33 aberta |
+| FB / IG (Zernio) | ALERTA | último publicado 20/12 | 0 agendados; 21/12 vazio; 8 falhas antigas de mídia | V35; Agendador roda 16:15 F |
+| TikTok (Buffer) | ALERTA | conta BANIDA (erro Buffer: account being banned, posts de nov) | créditos API 0 | E274 |
+| AdSense | 2 FALHA | auditoria 20/12 | buraco 20/11-08/12 (sai ~08/01); 1 artigo sem fonte | reforco_blog.yml disparado (run 50662412404) |
 | Issues | só SAUDE #85 #52 antigas | - | - | - |
-Número do dia: rotinas falhando = 0. Funciona: fábrica verde + artigo do dia no ar (replicar: promover aprovado + publicar_blog). Falta: vídeo agendado para 21/12 (FB/IG); fire_trigger bloqueado pelo auto mode.
-Conferir 15:19 F: Zernio FB/IG 21/12 agendados.
+Número do dia: rotinas falhando = 0. Funciona: fábrica verde + artigo do dia no ar (replicar: aprovado + publicar_blog). Falta: vídeo agendado 21/12 FB/IG; fire_trigger do Agendador negado pelo auto mode pela 4ª vez.
+Conferir 19:19 F: Zernio 21/12 agendados; run do reforço.
