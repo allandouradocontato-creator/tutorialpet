@@ -296,3 +296,14 @@ ALERTA TOPO: (1) FB/IG 20/12 (dia par): NADA agendado (Zernio scheduled = 0) e s
 Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+: grama de trigo 16/12 TikTok 168; filhote 17/12 TikTok 136 (8 curtidas). Menos de 24 h: banho 18/12 FB 34 | IG 14 (skip 79%); medo protege 18/12 TikTok 62. Nenhum >= 1.000.
 Hoje: TikTok 10:20 "briga com o gato" (1 de 3). FB/IG: nada. Teto Buffer: 1 de 10.
+
+## Rodada 20/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no TikTok Studio via PC). (2) Extras NÃO criados: Buffer sem upload (E274) e créditos de API = 0; FB/IG é 1 post a cada 2 dias (adendo 14/12), então hoje o post de FB/IG (dia par) já é o agendado. (3) Fila: TikTok só até 21/12 10:20; 22/12+ VAZIO (E309). (4) Zernio: 8 posts em erro antigos (mídia inacessível), não reenviados. (5) add_repo indisponível; usei o clone local (main 98b6f3b).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12) |
+| Instagram | 10 (160 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+: filhote 17/12 TikTok 160 (1 comentário) | medo protege 18/12 TikTok 147 (1 compart., 1,67 s) | banho 18/12 FB 37 (3,3 s) | IG 14 (skip 79%). Parcial (~21 h): briga com o gato 19/12 TikTok 133 (2,56 s). Nenhum >= 200.
+Hoje (Fortaleza): FB 10:00 + IG 11:00 cachorro gigante/tédio (Zernio 6b2668161e2b0a0034244333 / 6b2668204f2b7002a52c5675, repetição do tema que fez 741 no TikTok); TikTok 10:20 "gato curioso em casa pequena" (Buffer 6b2668284d1fecd24aa70dd2). 21/12 TikTok 10:20 "cachorro resgatado treme" (6b269ff3b93d5bf2fbae95bc). TikTok hoje 1 de 3. Teto Buffer: 2 de 10.

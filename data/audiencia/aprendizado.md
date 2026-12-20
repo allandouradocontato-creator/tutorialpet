@@ -192,3 +192,10 @@ Direção (amostra pequena, não causa): cachorro grande/energia rende no TikTok
 18/12 | FB/IG | banho de cachorro (padrão com pergunta, legenda @vetnatasha) | pergunta de frequência de banho | FB 34 / IG 14 (skip 79%), 0 seguidor | parcial (~16 h); fraco; pergunta de 1 palavra segue NEUTRA (0 comentário)
 18/12 | TikTok | medo protege (cachorro resgatado) | "o medo protege?" | 62 views, 6 curtidas (parcial ~18 h) | leitura parcial; fecha amanhã
 Direção (amostra pequena): só o tema "cachorro gigante/energia" passou de 200 no TikTok; 0 seguidor novo no IG desde 09/12, FB +0 desde 13/12.
+
+## 20/12/2026 07:41 (Operador, leitura 24 h)
+17/12 | TikTok | filhote se assusta com tudo | "filhote se assusta com tudo?" | 160 views, 1 comentário, 1,56 s | <200: gancho não repete
+18/12 | TikTok | medo protege (cachorro resgatado) | "o medo protege?" | 147 views, 1 compart., 1,67 s | <200: gancho não repete; tema de medo/resgate em 2 vídeos seguidos fraco
+18/12 | FB/IG | banho de cachorro (padrão com pergunta) | frequência de banho | FB 37 (3,3 s) / IG 14 (skip 79%, 2,4 s), 0 seguidor, 0 comentário | pulos acima de 45%; pergunta de 1 palavra segue NEUTRA; trocar gancho no próximo post (cachorro gigante/tédio sai hoje)
+19/12 | TikTok | briga com o gato (parcial ~21 h) | "briga com o gato por espaço?" | 133 views, 2,56 s | leitura parcial; fecha amanhã
+Direção (amostra pequena): em 6 dias só "cachorro gigante/energia" passou de 200 no TikTok; 0 seguidor novo no IG desde 09/12 e no FB desde 13/12.

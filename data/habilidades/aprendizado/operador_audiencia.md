@@ -5,3 +5,4 @@
 12/12/2026 | operador_audiencia | pacote da media só entra se a 1ª frase do vídeo bate com a imagem (reprovei 2 de 3: gancho "gato idoso" com filhotes; gancho de 12 palavras); 3 checagens por pacote: curl 200 do vídeo e do artigo, folha de 6 quadros, legenda nova (a legenda original do pacote traz anúncio com preço)
 13/12/2026 | operador_audiencia | rodada | 3 pacotes de gato reprovados nos quadros (rua/mistura espécies/artigo 404): conferir artigo 200 E quadros antes de gastar tempo; estoque aprovável é o gargalo, não a agenda
 18/12/2026 | operador_audiencia | regra 24 h: TikTok cachorro gigante 741 views (200-999) vira ficha de repetição; sem pacote na media o laço não fecha; não agendar FB/IG antes do Agendador 08:15 (evita duplicata E298)
+2026-12-20 | operador_audiencia | rodada sem extras (Buffer sem upload/créditos 0); 4º dia seguido de TikTok <200 em temas de medo/filhote; só cachorro gigante passou de 200
