@@ -154,3 +154,4 @@
 2026-12-19 15:30 | ronda 15:19 F: publicar_blog verde, artigo no ar; issues #96-98 fechadas; FB/IG só até 20/12 | fechei issues; sem fire (Agendador 16:15 F em 55 min) | conferir 19:19 F: Zernio 21/12 | mantém
 2026-12-19 19:35 | ronda 19:19 F: tudo SUCCEEDED, blog 1/1, fábrica verde; Zernio 21/12 vazio e TikTok 21/12 último (falta vídeo, E307/E274) | sem fire (Agendador rodou 19:15; causa é falta de vídeo, não rotina caída) | conferir 07:19 F: Zernio 21/12 | mantém
 2026-12-20 07:35 | ronda 07:19 F: tudo SUCCEEDED, fábrica/blog verdes, sem falha nova; FB/IG 21/12 vazio até Agendador 08:15 | sem fire (Agendador roda em 40 min) | conferir 11:19 F: Zernio 21/12 + artigo do dia | mantém
+2026-12-20 11:30 | ronda 11:19 F: tudo SUCCEEDED, blog 1/1, Zernio 21/12 vazio; fire_trigger Agendador negado (auto mode) | ficha V35 (Agendador 12:15 F usa pacotes aprovados com artigo) | conferir 15:19 F: Zernio 21/12 | mantém
