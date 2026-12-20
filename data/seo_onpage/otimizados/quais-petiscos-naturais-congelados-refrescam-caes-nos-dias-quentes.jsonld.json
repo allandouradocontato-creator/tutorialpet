@@ -2,8 +2,8 @@
   "article": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Quais petiscos naturais congelados refrescam caes nos dias quentes: guia prático",
-    "description": "Quais petiscos naturais congelados refrescam caes nos dias quentes: guia prático. Se o seu cachorro está derretendo no piso da cozinha com a língua de...",
+    "headline": "Quais petiscos naturais congelados refrescam caes nos dias quentes",
+    "description": "Quais petiscos naturais congelados refrescam caes nos dias quentes. Nos dias de calor intenso, manter o seu melhor amigo fresco e hidratado exige...",
     "datePublished": "2026-12-19",
     "inLanguage": "pt-BR",
     "author": {
@@ -14,8 +14,7 @@
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://tutorialpet.com.br/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes"
-    },
-    "image": "https://tutorialpet.com.br/imagens/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes.jpg"
+    }
   },
   "faq": {
     "@context": "https://schema.org",
@@ -23,10 +22,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Todo cachorro pode comer petisco congelado?",
+        "name": "Todo cachorro pode comer petisco congelado no calor?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Em média, sim, desde que não tenham sensibilidade dentária extrema ou problemas gastrointestinais. Sempre confirme com o médico-veterinário do pet se houver dúvida.  - **Posso dar gelo comum direto na água dele?** Sim, colocar algumas pedras de gelo na vasilha de água costuma ajudar a mantê-la fresca por mais tempo durante o dia quente.  - **Qual a quantidade ideal por dia?** Como qualquer agrado, o petisco congelado não deve substituir a ração. Ajuste as calorias para evitar que o animal ganhe peso, seguindo orientações sobre [como calcular a quantidade certa de petiscos naturais na dieta diaria](/como-calcular-a-quantidade-certa-de-petiscos-naturais-na-dieta-diaria).  - **Preciso tirar a casca das frutas antes de congelar?** Sim, frutas como maçã e pera devem ter cascas e sementes totalmente removidas para evitar engasgos ou intoxicações."
+          "text": "Não. Filhotes muito novos, pets com sensibilidade dentária severa ou animais com restrições renais e gástricas precisam de liberação do veterinário antes de consumir alimentos gelados.  * **Posso dar cubos de gelo puro para o cachorro morder?** O gelo puro em formato de cubo grande pode trincar os dentes do cachorro devido à dureza extrema. Prefira congelar frutas ricas em água ou caldos em porções pequenas e maleáveis.  * **Qual é a quantidade diária ideal de petiscos congelados?** Os petiscos não devem ultrapassar dez por cento das calorias diárias totais recomendadas para o peso do cachorro, evitando o ganho de peso indesejado.  * **Posso usar leite condensado ou açúcar nas receitas caseiras?** Nunca. Açúcares, adoçantes, chocolate e leite condensado são proibidos e altamente tóxicos para o sistema digestivo dos cachorros."
         }
       }
     ]
