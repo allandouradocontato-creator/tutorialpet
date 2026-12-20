@@ -1,0 +1,46 @@
+{
+  "titulo_video": "Como acostumar gatos a comerem no mesmo ambiente",
+  "gancho_3s": "Seus gatos brigam ou se estressam na hora da refeição?",
+  "cenas": [
+    {
+      "narracao": "Seus gatos se encaram ou ficam tensos na hora de comer?",
+      "visual_busca_banco_livre": "cat eating food bowl close up alert",
+      "texto_na_tela": "Tensos na hora de comer?"
+    },
+    {
+      "narracao": "Gatos são caçadores solitários. Dividir espaço perto do prato gera estresse imediato.",
+      "visual_busca_banco_livre": "cat eating dry food from bowl alone",
+      "texto_na_tela": "Alimentação é individual"
+    },
+    {
+      "narracao": "Primeiro, alimente os dois com uma porta fechada entre eles, associando o cheiro à comida.",
+      "visual_busca_banco_livre": "cat sitting near closed door sniffing",
+      "texto_na_tela": "Passo 1: Porta fechada"
+    },
+    {
+      "narracao": "Depois, use uma tela ou afaste os pratos nos extremos do cômodo.",
+      "visual_busca_banco_livre": "two cats far apart in living room",
+      "texto_na_tela": "Passo 2: Distância e visão"
+    },
+    {
+      "narracao": "Aproxime poucos centímetros a cada dois dias, apenas se ambos estiverem totalmente relaxados.",
+      "visual_busca_banco_livre": "relaxed cat eating from ceramic bowl",
+      "texto_na_tela": "Passo 3: Aproximação lenta"
+    },
+    {
+      "narracao": "Aproveite a altura: coloque um no chão e outro em uma bancada para evitar disputas.",
+      "visual_busca_banco_livre": "cat on high shelf eating food",
+      "texto_na_tela": "Use níveis diferentes"
+    }
+  ],
+  "chamada_final": "Salve para aplicar na rotina e consulte seu médico-veterinário de confiança!",
+  "hashtags": [
+    "comportamentofelino",
+    "gatos",
+    "rotinafelina",
+    "dicaspet",
+    "bemestaranimal"
+  ],
+  "legenda": "🐾 Tem cachorro em casa e ele sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeus gatos brigam ou se estressam na hora da refeição?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente\n\n#comportamentofelino #gatos #rotinafelina #dicaspet #bemestaranimal",
+  "slug": "como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente"
+}

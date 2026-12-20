@@ -536,7 +536,8 @@ temas:
   data: '2026-12-08'
 - termo: como acostumar dois gatos adultos a comerem no mesmo ambiente
   pilar: comportamento
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-20'
 - termo: como fazer o cachorro parar de latir para campainha
   pilar: comportamento
   status: pendente
@@ -1744,4 +1745,10 @@ temas:
   data: '2026-12-19'
 - termo: como preparar a casa para receber um gato adulto resgatado da rua
   pilar: adocao
+  status: pendente
+- termo: como fazer cachorro parar de pedir comida na mesa
+  pilar: comportamento
+  status: pendente
+- termo: quais os documentos necessarios para viajar com pet interestadual
+  pilar: utilidade_publica
   status: pendente

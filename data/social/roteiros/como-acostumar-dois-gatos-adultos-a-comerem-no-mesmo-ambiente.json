@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como acostumar gatos a comerem no mesmo ambiente",
+  "gancho_3s": "Seu gato estressa comendo? Dois dias evitam brigas.",
+  "cenas": [
+    {
+      "narracao": "[thoughtful] Seu gato estressa comendo? Dois dias evitam brigas.",
+      "visual_busca_banco_livre": "cute kitten looking at camera",
+      "texto_na_tela": "Seus gatos brigam pra comer?"
+    },
+    {
+      "narracao": "Seus gatos se encaram ou ficam tensos na hora do rango?",
+      "visual_busca_banco_livre": "cat eating food bowl close up alert",
+      "texto_na_tela": "Tensos na hora de comer?"
+    },
+    {
+      "narracao": "[thoughtful] Eles são caçadores solitários, então dividir o prato gera muito estresse.",
+      "visual_busca_banco_livre": "cat eating dry food from bowl alone",
+      "texto_na_tela": "Alimentação é individual"
+    },
+    {
+      "narracao": "Comece alimentando os dois com uma porta fechada entre eles, pro cheiro se associar à comida.",
+      "visual_busca_banco_livre": "cat sitting near closed door sniffing",
+      "texto_na_tela": "Passo 1: Porta fechada"
+    },
+    {
+      "narracao": "Depois, [short pause] teste uma tela ou coloque os potes em pontas opostas da sala.",
+      "visual_busca_banco_livre": "two cats far apart in living room",
+      "texto_na_tela": "Passo 2: Distância e visão"
+    },
+    {
+      "narracao": "Aproxime só alguns centímetros a cada dois dias, e só se os dois estiverem calmos.",
+      "visual_busca_banco_livre": "relaxed cat eating from ceramic bowl",
+      "texto_na_tela": "Passo 3: Aproximação lenta"
+    },
+    {
+      "narracao": "[warmly] Dá também pra usar a altura: um come no chão e o outro na bancada!",
+      "visual_busca_banco_livre": "cat on high shelf eating food",
+      "texto_na_tela": "Use níveis diferentes"
+    }
+  ],
+  "chamada_final": "[smiling] Me conta nos comentários: qual é sua maior dúvida com seu pet? A gente responde! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "comportamentofelino",
+    "gatos",
+    "rotinafelina",
+    "dicaspet",
+    "bemestaranimal"
+  ],
+  "legenda": "🐾 Tem cachorro em casa e ele sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeus gatos brigam ou se estressam na hora da refeição?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente\n\n#comportamentofelino #gatos #rotinafelina #dicaspet #bemestaranimal",
+  "slug": "como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente",
+  "molde_gancho": "abertura_pergunta_numero",
+  "cta_indice": 7
+}
