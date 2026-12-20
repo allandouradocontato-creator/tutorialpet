@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 32055276,
+    "url_download": "https://images.pexels.com/photos/32055276/pexels-photo-32055276.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/frozen-berries-on-creamy-yogurt-bar-close-up-32055276/",
+    "fotografo": "Meryemce",
+    "fotografo_url": "https://www.pexels.com/@meryemce",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "dog eating frozen treat closeup",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 37467762,
+    "url_download": "https://images.pexels.com/photos/37467762/pexels-photo-37467762.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-of-panting-brown-dog-outdoors-37467762/",
+    "fotografo": "Emre Photography",
+    "fotografo_url": "https://www.pexels.com/@emrephotography",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "happy dog panting summer heat background",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 10550079,
+    "url_download": "https://images.pexels.com/photos/10550079/pexels-photo-10550079.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/short-coated-dog-inside-a-car-10550079/",
+    "fotografo": "gabesdotphotos photographer",
+    "fotografo_url": "https://www.pexels.com/@gabesphotos",
+    "largura": 7952,
+    "altura": 5304,
+    "query": "happy dog panting summer heat background",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 35319369,
+    "url_download": "https://images.pexels.com/photos/35319369/pexels-photo-35319369.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/joyful-french-bulldog-in-a-sunlit-park-35319369/",
+    "fotografo": "Perro Cacahuate",
+    "fotografo_url": "https://www.pexels.com/@donadie",
+    "largura": 5184,
+    "altura": 3456,
+    "query": "happy dog panting summer heat background",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 19879920,
+    "url_download": "https://images.pexels.com/photos/19879920/pexels-photo-19879920.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-golden-retriever-on-a-dog-walk-in-a-park-19879920/",
+    "fotografo": "CR7Rameshh",
+    "fotografo_url": "https://www.pexels.com/@cr7rameshh-2356540",
+    "largura": 4096,
+    "altura": 2733,
+    "query": "happy dog panting summer heat background",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 13447112,
+    "url_download": "https://images.pexels.com/photos/13447112/pexels-photo-13447112.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/white-dog-in-close-up-shot-13447112/",
+    "fotografo": "Rob Bach",
+    "fotografo_url": "https://www.pexels.com/@rob-bach-2256873",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "happy dog panting summer heat background",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes/5.jpg"
+  }
+]

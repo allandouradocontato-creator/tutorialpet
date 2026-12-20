@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Quais petiscos naturais congelados refrescam caes nos dias quentes: guia prático",
+    "description": "Quais petiscos naturais congelados refrescam caes nos dias quentes: guia prático. Se o seu cachorro está derretendo no piso da cozinha com a língua de...",
+    "datePublished": "2026-12-19",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes"
+    },
+    "image": "https://tutorialpet.com.br/imagens/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Todo cachorro pode comer petisco congelado?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Em média, sim, desde que não tenham sensibilidade dentária extrema ou problemas gastrointestinais. Sempre confirme com o médico-veterinário do pet se houver dúvida.  - **Posso dar gelo comum direto na água dele?** Sim, colocar algumas pedras de gelo na vasilha de água costuma ajudar a mantê-la fresca por mais tempo durante o dia quente.  - **Qual a quantidade ideal por dia?** Como qualquer agrado, o petisco congelado não deve substituir a ração. Ajuste as calorias para evitar que o animal ganhe peso, seguindo orientações sobre [como calcular a quantidade certa de petiscos naturais na dieta diaria](/como-calcular-a-quantidade-certa-de-petiscos-naturais-na-dieta-diaria).  - **Preciso tirar a casca das frutas antes de congelar?** Sim, frutas como maçã e pera devem ter cascas e sementes totalmente removidas para evitar engasgos ou intoxicações."
+        }
+      }
+    ]
+  }
+}
