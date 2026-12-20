@@ -1600,7 +1600,8 @@ temas:
   status: pendente
 - termo: regras para ter cachorro em condominio segundo a lei
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-20'
 - termo: sinais de estresse em gatos que vivem com caes agitados
   pilar: comportamento
   status: pendente
@@ -1751,4 +1752,7 @@ temas:
   status: pendente
 - termo: quais os documentos necessarios para viajar com pet interestadual
   pilar: utilidade_publica
+  status: pendente
+- termo: como adaptar cachorro adotado adulto na nova casa
+  pilar: adocao
   status: pendente

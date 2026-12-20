@@ -1,0 +1,46 @@
+{
+  "titulo_video": "Regras para cachorro em condomínio segundo a lei",
+  "gancho_3s": "O condomínio pode proibir cachorro ou exigir que ele ande no colo?",
+  "cenas": [
+    {
+      "narracao": "O condomínio pode proibir seu cachorro ou exigir que ele vá no colo?",
+      "visual_busca_banco_livre": "curious dog looking at camera indoors",
+      "texto_na_tela": "Cachorro em condomínio: o que diz a lei?"
+    },
+    {
+      "narracao": "Pela lei e decisões do STJ, o prédio não pode proibir animais no apartamento, independentemente do porte.",
+      "visual_busca_banco_livre": "large golden retriever sitting calmly indoors",
+      "texto_na_tela": "Proibição geral é nula (STJ)"
+    },
+    {
+      "narracao": "Nas áreas comuns, ninguém é obrigado a carregar pet pesado nos braços; basta conduzir com guia curta.",
+      "visual_busca_banco_livre": "dog walking on hallway floor close up",
+      "texto_na_tela": "No chão e com guia curta"
+    },
+    {
+      "narracao": "Mas o direito encontra limites em três pilares: sossego, salubridade e segurança.",
+      "visual_busca_banco_livre": "dog resting head on floor quietly",
+      "texto_na_tela": "Sossego, Salubridade e Segurança"
+    },
+    {
+      "narracao": "Latidos contínuos por horas e sujeira nas áreas comuns violam as regras e geram advertências.",
+      "visual_busca_banco_livre": "dog barking headshot close up",
+      "texto_na_tela": "Evite latidos contínuos e sujeira"
+    },
+    {
+      "narracao": "Conheça seus direitos e deveres para garantir uma convivência tranquila no seu condomínio!",
+      "visual_busca_banco_livre": "happy dog looking at camera indoors",
+      "texto_na_tela": "Convivência tranquila e legal"
+    }
+  ],
+  "chamada_final": "Salve este vídeo para consultar as regras sempre que precisar!",
+  "hashtags": [
+    "#cachorroemcondominio",
+    "#direitopet",
+    "#petsemcondominio",
+    "#leispet",
+    "#dicaspet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nO condomínio pode proibir cachorro ou exigir que ele ande no colo?\n\n📖 Artigo completo: https://tutorialpet.com.br/regras-para-ter-cachorro-em-condominio-segundo-a-lei\n\n#cachorroemcondominio #direitopet #petsemcondominio #leispet #dicaspet",
+  "slug": "regras-para-ter-cachorro-em-condominio-segundo-a-lei"
+}
