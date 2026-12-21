@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como preparar a casa para receber um gato adulto resgatado da rua: guia prático",
+    "description": "Como preparar a casa para receber um gato adulto resgatado da rua: guia prático. Trazer um novo integrante para a família é um momento emocionante, mas...",
+    "datePublished": "2026-12-21",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "1. O gato adulto resgatado vai se adaptar rápido?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cada pet tem seu tempo. A regra dos 3-3-3 (3 dias para descompressão, 3 semanas para entender a rotina e 3 meses para se sentir em casa) é um excelente ponto de partida."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "2. O que fazer se ele não quiser sair debaixo da cama?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Respeite o tempo dele. Nunca o force a sair. Deixe a comida e a água próximas ao esconderijo e apenas sente-se no ambiente para que ele se acostume com a sua presença."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "3. Quando posso apresentá-lo a outros animais da casa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Espere pelo menos alguns dias ou semanas até que ele esteja totalmente seguro no cômodo reservado. A introdução deve ser feita de forma gradual e monitorada. Veja dicas de [como introduzir um segundo gato na casa sem brigas](/como-introduzir-um-segundo-gato-na-casa-sem-brigas)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "4. Preciso dar um banho nele assim que chegar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Geralmente, não. O estresse de um banho forçado em um animal recém-resgatado pode ser prejudicial. O ideal é focar na estabilização emocional e, se necessário, usar lenços umedecidos específicos para pets, consultando sempre o veterinário sobre a higienização."
+        }
+      }
+    ]
+  }
+}

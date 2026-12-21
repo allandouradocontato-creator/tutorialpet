@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 39501046,
+    "url_download": "https://images.pexels.com/photos/39501046/pexels-photo-39501046.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cute-black-and-white-kitten-in-a-fluffy-bed-39501046/",
+    "fotografo": "大 董",
+    "fotografo_url": "https://www.pexels.com/@724211268",
+    "largura": 6016,
+    "altura": 4016,
+    "query": "rescued cat alone indoor",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 33641709,
+    "url_download": "https://images.pexels.com/photos/33641709/pexels-photo-33641709.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/adorable-black-and-white-kitten-portrait-33641709/",
+    "fotografo": "Brett Jordan",
+    "fotografo_url": "https://www.pexels.com/@brettjordan",
+    "largura": 5184,
+    "altura": 3888,
+    "query": "rescued cat alone indoor",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 30591653,
+    "url_download": "https://images.pexels.com/photos/30591653/pexels-photo-30591653.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/adorable-white-cat-sitting-outdoors-on-pavement-30591653/",
+    "fotografo": "Yuliia Patrikhalkina",
+    "fotografo_url": "https://www.pexels.com/@yuliia-patrikhalkina-521338253",
+    "largura": 7360,
+    "altura": 4912,
+    "query": "stray cat portrait clean background",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 36980847,
+    "url_download": "https://images.pexels.com/photos/36980847/pexels-photo-36980847.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-portrait-of-a-tabby-cat-outdoors-36980847/",
+    "fotografo": "Emilio Sánchez  Hernández",
+    "fotografo_url": "https://www.pexels.com/@emilio-sanchez-hernandez-285921208",
+    "largura": 3896,
+    "altura": 2597,
+    "query": "stray cat portrait clean background",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 33000086,
+    "url_download": "https://images.pexels.com/photos/33000086/pexels-photo-33000086.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-of-a-relaxed-domestic-cat-outdoors-33000086/",
+    "fotografo": "Sibel Kubaş",
+    "fotografo_url": "https://www.pexels.com/@sibel-kubas-1634030586",
+    "largura": 3840,
+    "altura": 2560,
+    "query": "stray cat portrait clean background",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 9013008,
+    "url_download": "https://images.pexels.com/photos/9013008/pexels-photo-9013008.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-tabby-cat-on-the-concrete-pavement-floor-9013008/",
+    "fotografo": "Павел Карсаков",
+    "fotografo_url": "https://www.pexels.com/@85162506",
+    "largura": 2880,
+    "altura": 1920,
+    "query": "stray cat portrait clean background",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua/5.jpg"
+  }
+]
