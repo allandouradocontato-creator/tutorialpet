@@ -199,3 +199,9 @@ Direção (amostra pequena): só o tema "cachorro gigante/energia" passou de 200
 18/12 | FB/IG | banho de cachorro (padrão com pergunta) | frequência de banho | FB 37 (3,3 s) / IG 14 (skip 79%, 2,4 s), 0 seguidor, 0 comentário | pulos acima de 45%; pergunta de 1 palavra segue NEUTRA; trocar gancho no próximo post (cachorro gigante/tédio sai hoje)
 19/12 | TikTok | briga com o gato (parcial ~21 h) | "briga com o gato por espaço?" | 133 views, 2,56 s | leitura parcial; fecha amanhã
 Direção (amostra pequena): em 6 dias só "cachorro gigante/energia" passou de 200 no TikTok; 0 seguidor novo no IG desde 09/12 e no FB desde 13/12.
+
+## 21/12/2026 07:41 (Operador, leitura 24 h)
+19/12 | TikTok | briga com o gato por espaço | "briga com o gato por espaço?" | 133 views, 2,54 s, 0 compart. | <200: gancho não repete
+20/12 | TikTok | gato curioso em casa pequena | "gato curioso em casa pequena?" | 65 views, 2,04 s (~21 h, parcial) | parcial fraco; fecha amanhã
+20/12 | FB/IG | cachorro gigante tédio (repetição) | "destrói a casa por tédio ou porque...?" | FB 208 / IG 48 (skip 77%, 4,0 s), 0 compart., 0 seguidor | não bate a meta de 48 h; trocar gancho no post de 22/12
+Decisão do dia: 3 vídeos no TikTok (petiscos 14:20, artrite 20:20, com legenda em pergunta) e repetir 1x o campeão de 741 views em 22/12 14:20 (E303/E315; ler ≥200 views e ≥1 share). Amostra pequena: direção, não causa.

@@ -307,3 +307,14 @@ ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no 
 Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+: filhote 17/12 TikTok 160 (1 comentário) | medo protege 18/12 TikTok 147 (1 compart., 1,67 s) | banho 18/12 FB 37 (3,3 s) | IG 14 (skip 79%). Parcial (~21 h): briga com o gato 19/12 TikTok 133 (2,56 s). Nenhum >= 200.
 Hoje (Fortaleza): FB 10:00 + IG 11:00 cachorro gigante/tédio (Zernio 6b2668161e2b0a0034244333 / 6b2668204f2b7002a52c5675, repetição do tema que fez 741 no TikTok); TikTok 10:20 "gato curioso em casa pequena" (Buffer 6b2668284d1fecd24aa70dd2). 21/12 TikTok 10:20 "cachorro resgatado treme" (6b269ff3b93d5bf2fbae95bc). TikTok hoje 1 de 3. Teto Buffer: 2 de 10.
+
+## 21/12/2026 07:41 (Operador)
+| rede | seguidores | ganho do dia | observação |
+|---|---|---|---|
+| Facebook | 20 | 0 (+1 desde 12/12) | Zernio |
+| Instagram | 10 | 0 (parado desde 12/12) | Zernio; meta 500 não cumprida |
+| TikTok | SEM DADO de seguidores (Buffer só views; E184) | ? | sessão PC ler no TikTok Studio |
+
+Views: TikTok 19/12 briga com o gato 133; 20/12 gato curioso 65 (~21 h, parcial). FB/IG 20/12 cachorro gigante: FB 208, IG 48 (pulos 77%, 0 compart., 0 seguidor).
+Erros: Buffer com posts antigos de novembro em 'error' (conta banida na época); Zernio 8 antigos. Nenhum novo.
+TikTok agendados: 21/12 10:20, 14:20 (petiscos), 20:20 (idoso com artrite); 22/12 10:20, 14:20 (repetição cachorro grande). FB/IG: 21/12 vazio (dia ímpar); 22/12 ainda não agendado (Agendador, E311).
