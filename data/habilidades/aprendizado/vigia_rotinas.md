@@ -157,3 +157,4 @@
 2026-12-20 11:30 | ronda 11:19 F: tudo SUCCEEDED, blog 1/1, Zernio 21/12 vazio; fire_trigger Agendador negado (auto mode) | ficha V35 (Agendador 12:15 F usa pacotes aprovados com artigo) | conferir 15:19 F: Zernio 21/12 | mantém
 2026-12-20 15:30 | ronda 15:19 F: tudo SUCCEEDED, blog 1/1, Zernio 21/12 vazio; fire_trigger Agendador negado (4ª); AdSense: 1 artigo sem fonte | dispatch reforco_blog.yml (run 50662412404) | conferir 19:19 F: Zernio 21/12 + reforço | mantém
 2026-12-20 19:35 | ronda 19:19 F: tudo SUCCEEDED, blog 1/1, fábrica verde; Zernio scheduled=0 (FB/IG 21/12 vazio); fire_trigger Agendador negado (5ª) | sem fire; V35 mantida, push ao Allan | conferir 07:19 F: Zernio 21/12 | mantém
+2026-12-21 07:35 | ronda 07:19 F: rotinas SUCCEEDED; dia em 0 artigo | promovido regras-para-ter-cachorro-em-condominio (6aaa5c1); publicar_blog 50780334679 success; URL 200 | resolveu na mesma rodada; conferir 11:19 F: Zernio 22/12 e V33 | mantém
