@@ -1752,7 +1752,8 @@ temas:
   data: '2026-12-19'
 - termo: como preparar a casa para receber um gato adulto resgatado da rua
   pilar: adocao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-21'
 - termo: como fazer cachorro parar de pedir comida na mesa
   pilar: comportamento
   status: pendente
@@ -1765,5 +1766,8 @@ temas:
 - termo: poodle toy temperamento e cuidados da raça da Chihiro, pet da Bruna Marquezine
   pilar: comportamento
   status: rascunho_pronto
-  nota: 'Pet Celebridade (edicao 24/12); fatos com link na ficha 2026-12-21_plano_conteudo_semana.md'
+  nota: Pet Celebridade (edicao 24/12); fatos com link na ficha 2026-12-21_plano_conteudo_semana.md
   data: '2026-12-21'
+- termo: como planejar espacos separados para alimentacao de caes e gatos
+  pilar: utilidade_publica
+  status: pendente
