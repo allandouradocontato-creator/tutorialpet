@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como registrar cachorro em cartório para comprovar a posse",
+  "gancho_3s": "Se você é tutor e quer proteger seu cachorro, assiste isso.",
+  "cenas": [
+    {
+      "narracao": "Se você é tutor e quer proteger seu cachorro, assiste isso.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Quer comprovar a posse do cachorro?"
+    },
+    {
+      "narracao": "[thoughtful] Muita gente acha que cartório emite certidão de nascimento, mas não é bem assim.",
+      "visual_busca_banco_livre": "confused dog tilting head close up",
+      "texto_na_tela": "Certidão de pet é mito?"
+    },
+    {
+      "narracao": "[short pause] Mas dá pra registrar a guarda oficial do animal no cartório, viu?",
+      "visual_busca_banco_livre": "dog looking attentive directly at camera",
+      "texto_na_tela": "Registro de posse é real"
+    },
+    {
+      "narracao": "Pela lei, eles são bens semoventes, registrados no Cartório de Títulos e Documentos.",
+      "visual_busca_banco_livre": "dog sitting alert looking at camera",
+      "texto_na_tela": "Cartório de Títulos e Documentos"
+    },
+    {
+      "narracao": "Basta fazer uma declaração com os dados, o histórico veterinário e o microchip.",
+      "visual_busca_banco_livre": "puppy looking curiously close up",
+      "texto_na_tela": "Declaração de guarda responsável"
+    },
+    {
+      "narracao": "Você também pode pedir uma ata notarial pra atestar quem cuida do bichinho.",
+      "visual_busca_banco_livre": "dog resting comfortably on rug",
+      "texto_na_tela": "Ata notarial com fé pública"
+    },
+    {
+      "narracao": "[warmly] Isso cria uma prova forte contra disputas e protege demais a gente.",
+      "visual_busca_banco_livre": "happy dog smiling close up",
+      "texto_na_tela": "Proteção jurídica do pet"
+    }
+  ],
+  "chamada_final": "Compartilha com quem tem um pet em casa, vai ajudar muito. Aqui é a Duda, do Tutorial Pet. [smiling]",
+  "hashtags": [
+    "#direitodosanimais",
+    "#cartorio",
+    "#guardapet",
+    "#posseresponsavel",
+    "#dicaspet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nVocê sabia que cartório não emite certidão de nascimento de cachorro?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-registrar-cachorro-em-cartorio-para-comprovar-a-posse\n\n#direitodosanimais #cartorio #guardapet #posseresponsavel #dicaspet",
+  "slug": "como-registrar-cachorro-em-cartorio-para-comprovar-a-posse",
+  "molde_gancho": "abertura_chamada_direta",
+  "cta_indice": 2
+}

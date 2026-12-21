@@ -1615,7 +1615,8 @@ temas:
   status: pendente
 - termo: como registrar cachorro em cartorio para comprovar a posse
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-21'
 - termo: quais produtos essenciais para montar um enxoval de gatinho filhote
   pilar: produtos_compras
   status: pendente
@@ -1769,5 +1770,11 @@ temas:
   nota: Pet Celebridade (edicao 24/12); fatos com link na ficha 2026-12-21_plano_conteudo_semana.md
   data: '2026-12-21'
 - termo: como planejar espacos separados para alimentacao de caes e gatos
+  pilar: utilidade_publica
+  status: pendente
+- termo: como congelar petiscos naturais em porcoes para caes no calor
+  pilar: alimentacao
+  status: pendente
+- termo: como planejar viagens de carro longas com caes e gatos juntos
   pilar: utilidade_publica
   status: pendente
