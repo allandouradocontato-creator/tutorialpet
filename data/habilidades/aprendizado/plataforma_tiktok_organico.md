@@ -47,3 +47,4 @@ Skill: biblioteca/habilidades/plataforma_tiktok_organico.md (v1.0, 22/10/2026). 
 2026-12-19 | rodada 12:15: dia ímpar sem FB/IG novo (adendo 14/12); TikTok 21/12 coberto com pacote antigo (artigos dos pacotes de hoje ainda 404) | n=1 | mantém
 2026-12-20 | rodada 16:15: pacote mais novo com artigo 404 (condominio) nao agendado; usado pacote com artigo 200 no TikTok 22/12 | n=1 | mantem
 2026-12-21 | J1: duração 15-25 s segue pendente (E312); vídeos agendados de 41-52 s | 19/12 133 views 2,54 s; 20/12 65 views 2,04 s (parcial) | mantém
+2026-12-21 | rodada 12:15: só conferência; TikTok 21 (3), 22 (2) e 23/12 (1) cobertos; FB/IG 22/12 ok; 24/12 (dia par) ainda por agendar | n=1 | mantém
