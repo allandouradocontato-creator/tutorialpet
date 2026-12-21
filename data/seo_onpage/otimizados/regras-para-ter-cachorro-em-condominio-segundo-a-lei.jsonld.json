@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Regras para ter cachorro em condominio segundo a lei: guia prático",
+    "description": "Regras para ter cachorro em condominio segundo a lei: guia prático. Você acabou de se mudar ou adotou um pet e recebeu um aviso da portaria? A...",
+    "datePublished": "2026-12-20",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/regras-para-ter-cachorro-em-condominio-segundo-a-lei",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/regras-para-ter-cachorro-em-condominio-segundo-a-lei"
+    },
+    "image": "https://tutorialpet.com.br/imagens/regras-para-ter-cachorro-em-condominio-segundo-a-lei.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O condomínio pode exigir cópia da carteira de vacinação do cachorro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. Essa exigência é legítima e apoia o princípio da salubridade coletiva. A administração predial pode solicitar anualmente a comprovação da vacina antirrábica atualizada para garantir a saúde dos moradores e dos demais pets que circulam nas áreas comuns."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O síndico pode proibir que o cachorro faça xixi na calçada do prédio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A calçada pública do lado de fora do condomínio não está sob jurisdição do regimento interno predial. No entanto, cabe ao tutor recolher as fezes imediatamente e jogar água sobre o xixi em muretas ou portões, mantendo o asseio urbano e a boa vizinhança."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "A convenção pode limitar o número de animais por apartamento?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não de forma arbitrária. A limitação numérica só se justifica perante a lei se a quantidade de animais no imóvel comprometer as condições sanitárias, a integridade dos próprios animais ou gerar ruído excessivo contínuo, violando os parâmetros de salubridade e bem-estar animal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Visitantes podem entrar no condomínio com seus cachorros?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A permissão para animais de visitantes costuma ser definida pelo regulamento interno de cada edifício. O condomínio tem autorização para restringir a permanência de animais de pessoas de fora nas áreas de lazer, mantendo a regra de circulação focada nos moradores cadastrados.  ---"
+        }
+      }
+    ]
+  }
+}
