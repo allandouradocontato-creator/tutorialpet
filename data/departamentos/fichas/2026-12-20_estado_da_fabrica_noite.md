@@ -1,0 +1,11 @@
+# FICHA 2026-12-20 21:41 — Estado da fábrica (Operação e Qualidade)
+- Departamento / Diretor / data-hora: Operação e Qualidade / 20/12/2026 21:41 (Fortaleza)
+- Assunto e objetivo: fábrica sem etapa manual; blog e redes na cadência vigente.
+- Pareceres: list_triggers: nenhuma ativa FAILED (Vigia, Agendador, 1+1, Audiência, Operador, Auditor, Medidor hoje; Conteúdo 17/12, Produto 18/12, Segurança 16/12, Estrategista 14/12 no ciclo). Auditor 20/12: anúncio PAUSED, R$ 0.
+- Anti-gap blog: SEM ALERTA. 2 artigos em 24 h (petiscos congelados, dois gatos; curl -L 200), Publicar Blog 13:31Z e 16:22Z success, Fábrica success. AdSense: 1 item (buraco histórico).
+- Rede: TikTok 21 e 22/12 agendados. FB/IG publicados 20/12; 21/12 vazio de propósito (dia ímpar, adendo 14/12); 22/12 sem agendado (E311).
+- Divergência: Vigia pediu liberar fire_trigger (V35). Errado: a cadência é dia par. Eu também errei na E309.
+- DECISÃO: encerrar 15 linhas vencidas/superadas; E311 ao Agendador; adendo no prompt do Vigia e regra 90.
+- Pedido ao Allan: vigia de comentários dos anúncios roda 16x/dia com a campanha pausada desde 13/11. A (recomendada): desligar; B: reduzir a 2x/dia; C: manter.
+- Notas: add_repo ausente (19ª vez), usei o clone = origin/main; Painel de Decisões rev 16, sem decisão nova.
+- Status: aprovada pelo Diretor

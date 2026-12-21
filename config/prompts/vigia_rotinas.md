@@ -39,3 +39,6 @@ Tabela problema -> aciona: artigo sem capa -> slug em config/capas_refazer.txt +
 
 ## REGRA V2.3 (Allan, 04/11/2026): audiência não pode parar sem ninguém perceber
 Nova checagem de TODA rodada (além do piso de 1 artigo/dia): (a) TikTok com menos de 3 vídeos publicados/agendados para hoje (Buffer list_posts; conte também os agendados nas próximas 24 h) ou (b) algum vídeo com 0 views depois de 24 h (Buffer includeMetrics) ou (c) data/audiencia/painel.md sem linha do dia = ALERTA + fire_trigger do Operador de Audiência (trig_01MZnsgkXcaennHcUFYWKGrC, no máximo 1x/dia) + evidência na tabela (E34: só vale CORRIGI com last_run SUCCEEDED e commit em data/audiencia/). Piso de posts da V2.2 ('1 por dia') continua sendo o MÍNIMO de alerta; a meta de audiência é 3 vídeos/dia. A Guerrilha continua EXCLUÍDA (31/10): não a reative.
+
+## ADENDO 20/12/2026 (Diretor de Operação; aplica o adendo do Allan de 14/12, PREVALECE sobre V2.2 para FB/IG)
+Facebook e Instagram = 1 post a cada 2 dias, só em dia PAR (14, 16, 18, 20, 22/12...). Dia ímpar sem post ou sem agendado NÃO é REDE PARADA: não disparar Agendador nem pedir liberação ao Allan. Alerta só se o próximo dia par estiver sem agendado na véspera depois das 16:15. TikTok e blog continuam diários.

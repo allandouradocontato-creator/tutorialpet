@@ -225,3 +225,6 @@ Livro: E289 e E296 feitas; E302 aberta (cobra Vigia, Agendador, Operador); ATRAS
 
 ## Operação 18/12 21:50
 Livro: E300 e V31 feitas; E306 aberta (cobra Agendador, Vigia, Fábrica); ATRASADAS 0; só Allan: E274. Blog: sem alerta, 2 artigos em 24 h (200). ALERTA: Zernio sem post agendado (FB/IG parados desde 15-16/12), Agendador SUCCEEDED sem gravar (V32).
+
+## Decisões — Operação 20/12/2026 21:41 (Fortaleza)
+Contagem: abertas 4 (E274, E301, V33, E311) / fechadas hoje 15 (2 feitas com evidência, 1 bloqueada E308, 12 encerradas por superadas ou n<3) / atrasadas 0 / só Allan: E274 (upload Buffer), apagar vídeo da grama de trigo e ler seguidores TikTok, religar ou não o anúncio. Blog: 2 artigos em 24 h (200). FB/IG só dia par: próximo 22/12. Painel de Decisões rev 16, sem decisão nova.
