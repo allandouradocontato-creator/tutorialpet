@@ -1,16 +1,18 @@
-# Vigia de Rotinas — Dados até 2026-12-21 07:35 (Fortaleza)
-CORRIGI: 1 (artigo do dia: aprovado promovido, publicar_blog run 50780334679 success, URL 200) | PRECISO DO ALLAN: 0 novos (E274 segue aberta) | Rotinas falhando: 0 (meta zero). 14 ativas: 13 SUCCEEDED, a 14ª é esta rodada (PENDING normal). Desligadas não relidas hoje.
+# Vigia de Rotinas — Dados até 2026-12-21 11:40 (Fortaleza)
+CORRIGI: 0 | PRECISO DO ALLAN: 0 | TUDO OK. Rotinas falhando: 0 (meta zero). 14 ativas: 13 SUCCEEDED, a 14ª é esta rodada. Nenhuma vencida; 0 fire_trigger.
 | rotina / engrenagem | estado | último resultado | problema | correção / idade |
 |---|---|---|---|---|
 | Triggers ativas (14) | ok | SUCCEEDED | - | sem fire |
-| publicar_blog.yml | verde | 21/12 07:29 F | dia estava em 0 artigo | 6aaa5c1 + 4d124b9 (regras de condomínio), capa conferida |
-| fabrica.yml | verde | 20/12 12:24 F (~19 h) | cron de hoje ainda não rodou | dentro do limite de 30 h |
-| FB / IG | ok | 20/12 publicado (Zernio) | 21/12 ímpar, vazio é o certo | 22/12 na E311 (Agendador 08:15) |
-| TikTok (Buffer) | ALERTA meta | 20/12 10:21 (65 views); agendados 21 e 22/12 | 1 de 3 vídeos/dia | E274 (sem upload/crédito); Operador roda 07:41 |
+| publicar_blog.yml | verde | 21/12 07:27 F (~4 h) | - | artigo do dia feito (regras de condomínio; HTML datado 20/12, data do rascunho) |
+| Home do blog | sem releitura | 200 lido 07:35 | WebFetch sem permissão respondida nesta rodada | reler 15:19 |
+| fabrica.yml | verde | 20/12 12:24 F (~23 h) | cron de hoje ainda não rodou (costuma atrasar até ~12:30 F) | 15:19: se sem run hoje, dispatch |
+| FB / IG | ok | 20/12 publicado | - | 22/12 agendado FB 10:00 e IG 11:00 (E311 cumprida) |
+| TikTok (Buffer) | ok | 21/12 10:20 enviado | - | 14:20 e 20:20 hoje, 22/12 2, 23/12 1; 0 erro; 5 vídeos conferidos 200 |
+| Painel de audiência | ok | 21/12 07:41 | - | - |
 | Posts em erro | aviso | 8 no Zernio, todos antigos | mídia inacessível | não reenviar |
-| Pacotes aprovados sem artigo | ok | abrigo, capa protetora de carro | capa protetora reprovada em qualidade | 1/dia (V2.2) |
-| Reprovados | ALERTA | 6 slugs, 3 tentativas | reescrita esgotada | V33, Dir. Conteúdo hoje 11:37 |
+| Pacotes aprovados sem artigo | ok | abrigo, capa protetora de carro | E317 aberta (prazo 22/12) | cota do dia cumprida; 07:19 de 22/12 promove abrigo se o dia estiver em 0 |
+| Reprovados | aberto | 6 slugs, 3 tentativas | reescrita esgotada | V33, Dir. Conteúdo hoje 11:37 F |
 | AdSense | 1 FALHA | 169 artigos | buraco 20/11-08/12 (histórico) | sai da janela ~07/01 |
 | Issues | ok | #85 e #52 (SAUDE antigas) | - | - |
-Número do dia: rotinas falhando = 0. Funciona: aprovado + publicar_blog põe artigo no ar em minutos (replicar quando o dia estiver em 0). Falta: subir vídeo sem crédito no Buffer (teste grátis: agendar o extra pela URL da branch media, como o Agendador faz).
-Conferir 11:19 F: Zernio 22/12 (FB 10:00, IG 11:00) e V33.
+| Créditos ElevenLabs | sem dado | workflow sem run desde 28/10 | - | - |
+Número do dia: rotinas falhando = 0. Funciona: Buffer aceita video.url público (replicar nos 3 TikToks/dia). Falta: gancho (1,7-2,5 s assistidos); teste grátis: E312/E313.
