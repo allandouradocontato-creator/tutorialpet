@@ -146,3 +146,4 @@ Atualizada em 21/10/2026. Cada regra nasceu de um erro real (detalhe em data/mem
 89. (08/12/2026, E262) Falha de avaliador externo (IA de visão fora do ar) nunca conta como reprovação do conteúdo: trata como 'não verificado' e segue o que o Publicador já aprovou; e todo preflight testa a chamada real (ex.: TTS), não só a existência da chave.
 90. (20/12/2026) Alerta de rede parada respeita a cadência vigente (FB/IG só dia par desde 14/12; adendo no topo do agendador.md): dia ímpar vazio é o certo.
 91. (21/12/2026, E316) Antes de declarar "ferramenta bloqueada", testar a chamada real por outro caminho permitido (Buffer: create_post com video.url público funciona sem upload_asset).
+92. (21/12/2026) Tema com data (Natal, Réveillon etc.) vira linha E.. com prazo pelo menos 10 dias antes; prazo escrito só na nota da fila não é lido pelo rodízio.

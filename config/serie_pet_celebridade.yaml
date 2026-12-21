@@ -102,12 +102,13 @@ serie:
     pet: Amora (bulldog, ~3,5 meses; outros pets Pitaya e Paçoca)
     raca: bulldog
     fonte: https://caras.com.br/atualidades/ana-maria-braga-se-derrete-ao-apresentar-nova-integrante-da-familia-nao-e-linda.phtml
-    status: sem_2a_fonte_17_12   # só a Caras cita a Amora; Band/Correio (morte da Paçoca, 05/11) não citam; busca 17/12 sem 2ª fonte; tom respeitoso por causa da Paçoca
+    status: pronto_para_escrever_21_12   # 2a fonte: midiamax 18/11/2026 (Amora no Mais Voce); era: só a Caras cita a Amora; Band/Correio (morte da Paçoca, 05/11) não citam; busca 17/12 sem 2ª fonte; tom respeitoso por causa da Paçoca
     observacao: "Candidato novo 14/12 (Caras 30/09/2026, lido; sem menores; fase de adaptação, xixi fora do lugar = gancho de utilidade). Falta 2ª fonte (Instagram oficial/g1/Quem) e confirmar a raça (ela chama de 'puff')."
   - ordem: 13
     artista: Bruna Marquezine
     pet: Chihiro (cadela)
     raca: poodle toy
+    status: rascunho_pronto_21_12   # edicao de 24/12; data/content_writer/rascunhos/poodle-toy-temperamento-e-cuidados-da-raca-da-chihiro-pet-da-bruna-marquezine.md
     fonte: https://www.correio24horas.com.br/bichos/a-raca-do-cachorro-de-bruna-marquezine-e-uma-das-mais-inteligentes-do-mundo-0826
     observacao: "Candidato novo 14/12 (Correio 07/08/2026, lido; sem menores; matéria de raça, sem fato de adoção/idade). Falta 2ª fonte sobre a Chihiro; ligar a inteligência/estímulo mental do poodle."
   - ordem: 14
@@ -117,4 +118,16 @@ serie:
     status: descartado_14_12   # Correio 13/05/2026 cita filhos pelo nome (menores); só serve com fonte sem menores
     fonte: https://www.correio24horas.com.br/em-alta/pedro-scooby-apresenta-novo-integrante-da-familia-e-encanta-seguidores-com-nome-do-cachorro-0526
     observacao: "Visto 14/12; usar só como tema de raça sem celebridade."
+  - ordem: 15
+    artista: Aline Campos
+    pet: Caramelo (adotado; apareceu na porta dela)
+    raca: a confirmar
+    fonte: https://www.topfamosos.com.br/aline-campos-adota-cachorro-que-apareceu-em-sua-porta-e-celebra-ele-nos-escolheu/
+    observacao: "Candidato novo 21/12 (publicado 06/07/2026, lido; sem menores). Falta 2a fonte."
+  - ordem: 16
+    artista: Michele Andrade
+    pet: Caja (adotado apos subir no palco)
+    raca: a confirmar
+    fonte: https://www.topfamosos.com.br/michele-andrade-adota-cachorro-apos-invasao-emocionante-em-show-na-paraiba/
+    observacao: "Candidato novo 21/12 (publicado 23/04/2026, lido; sem menores). Falta 2a fonte; encaixa em Adocao."
   ligacao_com_produto: "cada edição aponta para o artigo do blog da raça/tema e para o produto do catálogo (config/catalogo_tema_produto.yaml)"

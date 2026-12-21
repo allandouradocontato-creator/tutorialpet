@@ -7,3 +7,4 @@
 2026-11-05 | J1/J2 ritmo e pilares | 1/1 artigos no ar, 0 sem página; Pet Celebridade atrasada 14 d | altera: reescrever à mão em vez de reaprovar após 3 reprovações
 2026-11-16 | série semanal só com candidato de fonte legível e sem menores; checar data da matéria antes de listar | n=2 descartados (matéria de 2021; cita menores) | mantém
 - 2026-12-14: capa 'proibida' se troca promovendo candidata livre (md5 fora de usadas/proibidas) com agents/15_visual --selecionar + build_site; candidatas IA com texto distorcido não servem; conferir sempre por montagem visual.
+- 2026-12-21 | J2 tema sazonal | 0 de 3 temas de Natal/fogos no ar, com prazo na nota da fila vencido (10/12, 18/12) | altera: tema com data vira linha E.. com prazo, o rodízio por pilar não lê nota

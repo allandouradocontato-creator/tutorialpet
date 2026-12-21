@@ -115,3 +115,4 @@ Pedido do Allan: registrar o que ganhamos para ampliar. Dados (conta antiga, acu
 - Decisão do Allan: VSL9 "E se fosse você?" v5 aprovada → fica DESLIGADA no conjunto "SP apto 25-55" como reserva; se a VSL8 (A Câmera) não performar, liga a VSL9.
 - Anúncio fila: "VSL9 E se fosse você v5 (fila)" id 120253654349290134 (OFF). Textos neutros (sem Thor/Carol). Cópia da VSL8 "— Cópia" id 120253654349280134 publicada ON para destravar "Preparando" (original 120253653024590134 segue em Preparando; só pausar quando a cópia entregar). Corte Resumo v5 (120253574006200134) segue ativo.
 - Método: vídeo >3,8 MB entra no Meta via Mídia > URL do vídeo (raw GitHub). Branch temporária `tmp-ad-video` não pôde ser apagada pelo proxy (git/gh bloqueados) → apagar pelo site do GitHub.
+- 21/12/2026: tema de blog com data (Natal, Réveillon) não se deixa só na fila: vira linha E.. com prazo 10 dias antes (os de Natal venceram sem publicar).

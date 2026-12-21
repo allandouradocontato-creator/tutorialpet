@@ -198,8 +198,9 @@ temas:
   data: '2026-10-16'
 - termo: como enriquecer o ambiente para caes idosos com mobilidade reduzida
   pilar: comportamento
-  status: rascunho_pronto
+  status: descartado
   data: '2026-10-17'
+  nota: 'V33 21/12: 3 reescritas reprovadas, descartado pelo Diretor de Conteudo'
 - termo: melhores tipos de comedouros slow feed para caes ansiosos
   pilar: produtos_compras
   status: rascunho_pronto
@@ -214,8 +215,9 @@ temas:
   data: '2026-10-18'
 - termo: como escolher a melhor guia e peitoral para cachorro
   pilar: produtos_compras
-  status: rascunho_pronto
+  status: descartado
   data: '2026-10-18'
+  nota: 'V33 21/12: 3 reescritas reprovadas, descartado pelo Diretor de Conteudo'
 - termo: quais legumes cachorro pode comer cozidos sem tempero
   pilar: alimentacao
   status: rascunho_pronto
@@ -278,8 +280,9 @@ temas:
   data: '2026-10-23'
 - termo: como acostumar gato filhote a usar a escova de dentes
   pilar: primeiros_passos_filhotes
-  status: rascunho_pronto
+  status: descartado
   data: '2026-10-23'
+  nota: 'V33 21/12: 3 reescritas reprovadas, descartado pelo Diretor de Conteudo'
 - termo: como organizar a rotina de passeios para cães de diferentes idades
   pilar: cuidados_diarios
   status: rascunho_pronto
@@ -301,8 +304,9 @@ temas:
   status: rascunho_pronto
 - termo: como acalmar cachorro idoso assustado com fogos de artificio
   pilar: comportamento
-  status: rascunho_pronto
+  status: descartado
   data: '2026-10-24'
+  nota: 'V33 21/12: 3 reescritas reprovadas, descartado pelo Diretor de Conteudo'
 - termo: melhores petiscos naturais mastigaveis para saude dental de caes
   pilar: produtos_compras
   status: rascunho_pronto
@@ -317,8 +321,9 @@ temas:
   data: '2026-10-24'
 - termo: como estimular o olfato de caes idosos dentro de casa
   pilar: primeiros_passos_filhotes
-  status: rascunho_pronto
+  status: descartado
   data: '2026-10-24'
+  nota: 'V33 21/12: 3 reescritas reprovadas, descartado pelo Diretor de Conteudo'
 - termo: como criar rotina de exercicios para caes braquicefalicos no calor
   pilar: cuidados_diarios
   status: rascunho_pronto
@@ -1709,7 +1714,8 @@ temas:
   data: '2026-12-15'
 - termo: como dessensibilizar cachorro com medo de fogos e trovoes
   pilar: comportamento
-  status: pendente
+  status: descartado
+  nota: '21/12: fundido com o tema de fogos (ficar calmo)'
 - termo: quais cuidados ter ao viajar de onibus com cachorro de grande porte
   pilar: utilidade_publica
   status: pendente
@@ -1756,3 +1762,8 @@ temas:
 - termo: como adaptar cachorro adotado adulto na nova casa
   pilar: adocao
   status: pendente
+- termo: poodle toy temperamento e cuidados da raça da Chihiro, pet da Bruna Marquezine
+  pilar: comportamento
+  status: rascunho_pronto
+  nota: 'Pet Celebridade (edicao 24/12); fatos com link na ficha 2026-12-21_plano_conteudo_semana.md'
+  data: '2026-12-21'

@@ -1,0 +1,23 @@
+# FICHA — Plano de conteúdo da semana — Diretor de Conteúdo e Blog / 2026-12-21 11:37 (Fortaleza)
+ALERTA: Pet Celebridade sem edição na semana de 14-20/12 (última 13/12). Natal/Réveillon sem artigo no ar (ceia, plantas, fogos).
+- Assunto e objetivo: ceia e plantas no ar até 22/12, fogos até 23/12, Pet Celebridade no ar 24/12, ritmo >= 1/dia.
+- Público: tutor adulto de cães e gatos, Brasil.
+- Pareceres: Vigia 21/12: rotinas ok, E317 aberta; Estrategista: gancho fraco (E312-E315, fora do blog); SEO (função absorvida): abaixo. Sem parecer de Conferente, Revisor de Coerência, Humorista, Utilidade Pública e Editor de Afiliados.
+- Anti-gap: (a) 2 artigos em 24 h; recentes com curl 200. (b) aprovados sem página: 0. (c) rascunhos ~210; fila com mais de 250 pendentes. Sem alerta de gap.
+- Auditoria AdSense 21/12: 1 FALHA (buraco histórico 20/11-08/12, sai da janela ~07/01).
+- SEO: 5 consultas com pouco clique = UNKNOWN (sem acesso ao Search Console). 5 reforços: cinto, caixa de transporte de gato, coleira/peitoral, arranhador, areia (sem mudança, nada aplicado). 3 temas por busca real (já na fila): carrapato, vermífugo adulto, gato pode comer ração de cachorro. Sitemap 200 (186 URLs), canonical ok, 0 404 nos recentes. Fonte de tráfego: links internos, sem leitura.
+- V33/E309: 6 slugs reprovados DESCARTADOS (rascunhos em data/content_writer/descartados/, fora de blog_reprovados, fila "descartado"). Fogos volta com tema novo já na fila. Não usar pacotes de vídeo desses 6 slugs.
+- Sazonal: a escolha automática por pilar não pega datas; os 3 temas entram por fora (E320, E321).
+- E317: abrigo e capa protetora seguem com o Vigia (promove 22/12); concordo com a opção A (publicar antes de usar o pacote).
+- Pet Celebridade (E301): 24/12 = Chihiro/Bruna Marquezine, rascunho pronto. Escolhida em vez da Amora (3 matérias, sem morte de pet recente no contexto). Amora fica para 31/12, agora com 2ª fonte. Candidatos novos: Aline Campos, Michele Andrade.
+  - Chihiro poodle toy, adoção no Japão: https://www.terra.com.br/vida-e-estilo/a-ciencia-confirma-muito-alem-do-carisma-a-cachorrinha-de-bruna-marquezine-chihiro-e-da-2-raca-mais-bem-colocada-em-ranking-com-133-concorrentes-por-forte-habilidade,f0057256ceb9f41ffc09b5b93db301b5xeu94xaa.html
+  - 2024 e capa de revista: https://www.estrelando.com.br/nota/2026/09/29/bruna-marquezine-posa-em-capa-de-revista-ao-lado-de-cachorro-que-adotou-com-o-ex-namorado-joao-guilherme-334737
+  - Passeio em feira: https://aloalobahia.com/noticias/2026/12/07/shawn-mendes-passeia-com-cachorra-de-bruna-marquezine-e-come-tapioca-em-feira-no-rio/
+  - Amora, 2ª fonte: https://midiamax.com.br/midiamais/famosos/2026/vivo-cadela-ana-maria-braga-destroi-salto-convidada-mais-voce/
+- Lote vet 6: data/pergunte_veterinaria/lote_revisao_2026-12-21.md.
+- Ideia (regra 36): série "Festas sem susto" (ceia, plantas, fogos). Atrai por busca de época; risco: saúde, só com fonte veterinária e sem dose; custo zero.
+- Conflito SEO x humor x utilidade pública: nenhum. Sazonal passa à frente do rodízio nesta semana.
+- Métrica: 4 artigos com 200 nas datas acima.
+- Ações: E320, E321, E322.
+- Pedido ao Allan: nenhum.
+- Status: aprovada pelo Diretor

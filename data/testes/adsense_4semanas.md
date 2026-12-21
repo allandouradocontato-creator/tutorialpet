@@ -7,3 +7,4 @@ Colunas: data | plano (3/4) | no ar | formatos | pilares | cliques blog | impres
 2026-10-26 | 3 | 1 às 06:29Z (+2 faltam, estoque 0) | - | - | - | - | 0 | 3 (buraco histórico, 5 sem capa, 7 sem Fontes)
 2026-10-29 | 3 | 0 às 11:55 (3 aprovados barrados na capa) | - | - | - | - | 0 | 1 (buraco histórico)
 2026-11-02 | 1+1/dia | 2 no ar (07:02Z, 10:27Z) | - | - | - | - | 0 | 3 (buraco histórico, 1 sem capa, 2 sem Fontes)
+2026-12-21 | 1/dia | 1 (regras de condomínio) | guia | utilidade_publica | UNKNOWN | UNKNOWN | 0 | 1 (buraco histórico)
