@@ -1,0 +1,18 @@
+# Ficha — campanha de audiência da semana (21 a 27/12) — CORTE 21/12
+- Departamento / Diretor / data-hora: Audiência e Redes / Diretor / 21/12 09:30 Fortaleza
+- Objetivo: 1º comentário de terceiro em FB ou IG até 24/12 09:30.
+- Público: tutor adulto de cachorro ou gato.
+- Dados (Zernio/Buffer 21/12 ~09:25): FB 20 (19 em 12/12, parado desde 13/12); IG 10 (parado); TikTok seguidores SEM DADO; comentário de terceiro 0 (o único por post é o link da própria página); DM novo 0. 20/12 FB 208 views, 3,7 s; IG 48 views, pulos 77%, 4,0 s; TikTok 19/12 133 views, 2,54 s; 20/12 65 views, 2,04 s (parcial).
+- Resultado do corte (FB >= 21, ou 1 terceiro, ou FB >= 5 s): NÃO ATINGIU -> NEUTRO (1 conteúdo em 2 redes, n<3). A enquete "DESTRÓI/DORME" nunca foi ao ar (E308 bloqueada); a legenda publicada tinha só uma pergunta aberta com "ou".
+- Pareceres:
+  - Operador 21/12: cachorro gigante não bateu a meta; trocar gancho no post de 22/12.
+  - Estrategista 21/12: gatilho nas 3 redes; encurtar para 15-25 s (E312) e refazer moldes de gancho (E313).
+  - Atendente / Humorista / TikTok: sem parecer (rotinas paradas).
+- Divergências: nenhuma.
+- DECISÃO: (1) os posts de 22/12 (arranhador, FB 10:00 e IG 11:00) ficam como estão: já abrem com pergunta; (2) a partir de 24/12 a legenda FB/IG TERMINA com pedido de resposta de 1 palavra: o nome do pet (uma peça por vez); (3) TikTok segue o Estrategista (E312-E315) e a repetição do campeão em 22/12 14:20; (4) sem isca nova, ManyChat parado, sem pedido novo ao Allan.
+- Isca/mimo (estado): Carteirinha do Pet (PDF pronto), ManyChat conta tutorialpetbr; Saudação, Boas-vindas, Resposta Padrão e fluxo do mimo seguem em rascunho, nada ao vivo sem ok escrito do Allan. Não revisados nesta rodada.
+- Textos aprovados (última linha da legenda): "E o seu gato, como se chama? Comente só o nome 🐱" / "E o seu cachorro, como se chama? Comente só o nome 🐶" (conforme o animal do vídeo).
+- Métrica e gatilhos (leitura 24/12 09:30, posts de 22/12; e 26/12 para os de 24/12): GANHOU = 1+ comentário de terceiro ou FB >= 21 ou IG >= 11; NEUTRO = 0 com menos de 3 conteúdos; PERDEU = 0 comentário de terceiro em 3 conteúdos com pergunta (20, 22 e 24/12) -> trocar o formato do post, não só a legenda.
+- Ações: E318 (Agendador, 22/12), E319 (Operador, 24/12).
+- Pedido ao Allan: nenhum novo.
+- Status: aprovada pelo Diretor

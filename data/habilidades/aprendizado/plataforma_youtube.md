@@ -11,3 +11,4 @@ Formato: data | hipótese | resultado (n, métrica) | mantém/altera regra
 2026-11-07 | sem YouTube nesta rodada | n=0 | mantém
 2026-11-09 | não aplicável (canal YouTube não aberto) | n=0 | mantém reserva
 2026-11-15 | skill lida (comentário de terceiro >= 1 a cada 5 posts; TikTok banido; YouTube sem canal ativo) | n=0 novos além da ficha | mantém
+2026-12-21 | skill lida; YouTube sem canal, em reserva | n=0 | mantém reserva

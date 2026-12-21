@@ -11,3 +11,4 @@ Agente: data/painel/agentes/diretor_audiencia.md (contrato de 22/10/2026). Uma l
 2026-12-16 | regra aplicada: economia (diretor_base 8): nada mudou desde a ficha de 15/12, só leitura de Zernio e linha no log | FB 20, IG 10, terceiro 0, DM 0 (n=0 mudanças) | mantém; corte 17/12
 2026-12-17 | diretor_audiencia: corte 17/12 NEUTRO, v2 segue, plano B 19/12 | FB 20, IG 10 | mantém
 2026-12-18 | diretor_audiencia: corte 19/12 vira NEUTRO sem teste (sem pacote FB/IG), corte válido 21/12, E304/E305 | FB 20, IG 10 | mantém
+2026-12-21 | corte 21/12 NEUTRO: a enquete aprovada em 19/12 não entrou na legenda; aprovar o texto ANTES de o post ser criado (E318), não depois | FB 20, IG 10, terceiro 0 | altera

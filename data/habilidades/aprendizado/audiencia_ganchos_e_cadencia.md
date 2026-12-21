@@ -50,3 +50,4 @@ Skill: biblioteca/habilidades/audiencia_ganchos_e_cadencia.md (v2, 22/10/2026). 
 2026-12-17 | gancho de pergunta de 1 palavra (E292) ainda não testado: posts 15-16/12 saíram antes do prazo | n=0 | mantém; medir 19/12
 2026-12-18 | regra aplicada: gatilho de corte da ficha só vale com teste rodado; post FB/IG de 18/12 não existiu | FB 20, IG 10, terceiro 0, pergunta de 1 palavra n=0 | mantém; corte válido 21/12
 2026-12-19 | regra aplicada: pergunta de 1 palavra no fim (E292/E299) | post 18/12 saiu sem a pergunta; FB 20, IG 10, terceiro 0 (n=0) | mantém; enquete binária nos posts de 20/12, corte 21/12
+2026-12-21 | regra aplicada (procedimento 3): retenção boa não há e comentário zero; uma peça por vez = só o CTA (nome do pet) a partir de 24/12 | n=1 conteúdo em 2 redes: terceiro 0, FB 3,7 s, IG 4,0 s | mantém
