@@ -1,7 +1,8 @@
 # Estratégia social (Estrategista de Redes Sociais, 16/10/2026 11:29). Só recomendação: nada aqui publica ou agenda sozinho.
 # Fontes: Zernio (FB, IG) e Buffer (TikTok). Metricool descontinuado em 13/10. Plano de mudança: data/social/plano_de_mudanca_16_10.md
-versao: 26
-atualizado_em: "2026-12-14 07:40 Fortaleza"
+versao: 27
+atualizado_em: "2026-12-21 07:30 Fortaleza"
+versao_anterior_atualizado_em_26: "2026-12-14 07:40"
 versao_anterior_atualizado_em_25: "2026-11-16 07:10"
 versao_anterior_atualizado_em_24: "2026-11-09 07:10"
 versao_anterior_atualizado_em_23: "2026-11-01 07:10"
@@ -33,7 +34,7 @@ horarios:
   facebook: {manha: "10:00", tarde: "14:00", noite: "19:00", curto: ["08:30", "21:00"]}   # 12:00 FECHADO em 01/11 (mediana 9 views, n9; E168)
   tiktok: {manha: "10:20", tarde: "14:20", noite: "20:20", meme_curto: "17:10"}
   instagram: {manha: "11:00 (TESTE E284: 12:30 por 3 dias)", tarde: "15:00", noite: "20:00", curto: ["21:10"]}   # 13:00 meme suspenso
-  grade_2_melhores: {facebook: ["10:00", "19:00"], instagram: ["11:00", "20:00"], tiktok: ["10:20", "20:20"]}
+  grade_2_melhores: {facebook: ["10:00", "14:00"], instagram: ["11:00", "20:00"], tiktok: ["10:20", "14:20"]}   # 21/12; FB/IG: 1 post a cada 2 dias em 10:00/11:00
   dias: [seg, ter, qua, qui, sex, sab, dom]
   base_01_11: "Posts >=24h, 13/10+: FB 08h 342 (n6), 10h 213 (n15), 14h 225 (n15), 19h 209 (n18), 21h 292 (n6), 12h 9 (n9); IG 11h 32 (n15), 20h 52 (n18), 21h 122 (n7, curtos); TikTok 10:21 197 (n10), 14:21 201 (n13), 20:21 185 (n18). Formato pesa mais que hora. Metricool Instagram 2026 (24 mi posts, 01/07/2026): pico 20h; alcance qua 11-13h; interacao sab 9-13h."
   base: "Nossos dados (n pequeno, parciais): FB 10h ~210, 19h ~240; IG 11h 55-67, 20h 39-101. Zernio best_time inconclusivo. Benchmark Metricool PT jul/2026: FB 10-14h; IG/TikTok pico 18-21h."
@@ -53,17 +54,17 @@ cta_artigo: "Confira o artigo completo em tutorialpet.com.br"
 cta_regras: "Link clicavel so no PRIMEIRO COMENTARIO (FB/IG). TikTok: digitar o dominio; NAO escrever 'link no perfil/na bio' (nao confirmado). Sem alegacao medica ('pode ser fatal', 'atrapalhando o crescimento'); saude = consulte o veterinario."
 modelos_legenda:   # {gancho}=pergunta do video; {valor}=1 linha de utilidade
   facebook:
-    - "{gancho}\n{valor}\n{pergunta}\n{cta_artigo}\n{hashtags_ate_3}"
-    - "{gancho}\nSalve para ver depois: {valor}\nVocê já passou por isso? Conta aqui.\n{cta_artigo}\n{hashtags_ate_3}"
-    - "{gancho}\n{valor}\nQual é o maior desafio com o seu {animal} nisso? Conta aqui.\n{cta_artigo}\n{hashtags_ate_3}"
+    - "{gancho}\n{valor}\n{pergunta}\n{cta_artigo}\nDicas com a médica veterinária @vetnatasha.\n{hashtags_ate_3}"
+    - "{gancho}\nSalve para ver depois: {valor}\nVocê já passou por isso? Conta aqui.\n{cta_artigo}\nDicas com a médica veterinária @vetnatasha.\n{hashtags_ate_3}"
+    - "{gancho}\n{valor}\nQual é o maior desafio com o seu {animal} nisso? Conta aqui.\n{cta_artigo}\nDicas com a médica veterinária @vetnatasha.\n{hashtags_ate_3}"
   instagram:
-    - "{gancho} {emoji}\n\n{valor}\n\n{pergunta}\n\n{cta_artigo}\n\n{hashtags_3a5}"
-    - "{gancho}\n\n{valor} Salva esse Reels para lembrar.\n\nQual dessas opções é a do seu {animal}? Responde nos comentários.\n\n{cta_artigo}\n\n{hashtags_3a5}"
-    - "{gancho}\n\n{valor}\n\nManda para quem cuida de um {animal} com você.\n\n{cta_artigo}\n\n{hashtags_3a5}"
+    - "{gancho} {emoji}\n\n{valor}\n\n{pergunta}\n\n{cta_artigo}\nDicas com a médica veterinária @vetnatasha.\n\n{hashtags_3a5}"
+    - "{gancho}\n\n{valor} Salva esse Reels para lembrar.\n\nQual dessas opções é a do seu {animal}? Responde nos comentários.\n\n{cta_artigo}\nDicas com a médica veterinária @vetnatasha.\n\n{hashtags_3a5}"
+    - "{gancho}\n\n{valor}\n\nManda para quem cuida de um {animal} com você.\n\n{cta_artigo}\nDicas com a médica veterinária @vetnatasha.\n\n{hashtags_3a5}"
   tiktok:
-    - "{gancho} {valor_curto} {pergunta_curta} {cta_artigo} {hashtags_3a5}"
-    - "{gancho} Salva esse vídeo. {pergunta_curta} {cta_artigo} {hashtags_3a5}"
-    - "{gancho} {valor_curto} Manda pra quem precisa ver. {cta_artigo} {hashtags_3a5}"
+    - "{gancho} {valor_curto} {pergunta_curta} {cta_artigo} Dicas com a médica veterinária @vetnatasha. {hashtags_3a5}"
+    - "{gancho} Salva esse vídeo. {pergunta_curta} {cta_artigo} Dicas com a médica veterinária @vetnatasha. {hashtags_3a5}"
+    - "{gancho} {valor_curto} Manda pra quem precisa ver. {cta_artigo} Dicas com a médica veterinária @vetnatasha. {hashtags_3a5}"
   react_produto:   # E169 (01/11): link SO no 1o comentario; sem "link na bio" ate o Allan confirmar a bio do IG
     facebook: "{gancho_produto}\n{valor_1_linha}\n{pergunta_binaria}\nVideo original: @{criador}\n#tutorialpet #{animal} #achadospet"
     instagram: "{gancho_produto}\n\n{valor_1_linha}\n{pergunta_binaria}\nVideo original: @{criador}\n\n#tutorialpet #{animal} #dicaspet #achadospet"
@@ -551,3 +552,30 @@ rodada_2026_12_14:   # data/social/estrategia_social.md (26a edicao); plano: dat
   perguntas_novas: {gato: ["Dia ou noite: quando o seu gato é mais ativo?", "Seu gato mia de madrugada? Sim ou não", "Já tentou passear com seu gato? Conta em uma palavra"], cachorro: ["Seu cachorro come rápido? Sim ou não", "Quantos passeios por dia? Responde com um número", "Qual o primeiro objeto que ele destruiu?"]}
   regra_pergunta: "pergunta de 1 palavra ou número, dita no fim do vídeo e repetida na legenda; 'Sim ou não' só na legenda = 0 comentários em 3 posts"
   painel_meta_2_semanas: {fb: "views mediana 240, tempo >=5 s", ig: "views mediana 110, skip <=60%", tiktok: "tempo >=4 s, 1 share a cada 4 posts", seguidores: "FB +1/dia, IG +1/dia"}
+perguntas_lote_2026_12_21:
+  cachorro_resgatado:   # TikTok 21/12
+    - "Seu cachorro foi adotado adulto ou filhote?"
+    - "Onde ele se esconde: debaixo da cama ou atrás do sofá?"
+    - "Quantos dias até ele chegar perto de você?"
+    - "Do que ele mais tem medo: barulho, visita ou rua?"
+    - "Qual nome você deu quando ele chegou?"
+  dois_gatos:   # TikTok 22/12
+    - "Seus gatos comem juntos ou separados?"
+    - "Quantos potes de ração você tem em casa?"
+    - "Quem come primeiro? Diz o nome."
+    - "Eles dormem juntos: sim ou nunca?"
+    - "Quanto tempo levou para se aceitarem?"
+  gato_e_agua:   # FB/IG 22/12 (E311, se for este o escolhido)
+    - "Água do seu gato: tigela ou fonte?"
+    - "Onde fica o pote: cozinha, sala ou quarto?"
+    - "Seu gato já bebeu do seu copo?"
+    - "Ele prefere a torneira? Sim ou não?"
+    - "Quantos potes de água há na sua casa?"
+rodada_2026_12_21:
+  gatilho: "FB 3,2-3,7 s; IG skip 77-79%; TikTok 1,7-2,5 s"
+  testes: {T1_duracao_s: "15-25", T2_gancho: "pergunta com numero, ate 8 palavras", T3_share: "cachorro grande"}
+  painel_ate_2027_01_04:
+    facebook: {views_mediana: 220, tempo_medio_s: 5, shares_semana: 1, comentarios_terceiros_semana: 1, seguidores: 23}
+    instagram: {views_mediana: 100, skip_max: 0.65, shares_ou_salvos_semana: 1, comentarios_terceiros_semana: 1, seguidores: 13}
+    tiktok: {views_mediana: 200, tempo_medio_s: 3, shares_por_4_posts: 1, comentarios_semana: 1}
+  plano: "data/social/plano_de_mudanca_2026-12-21.md"
