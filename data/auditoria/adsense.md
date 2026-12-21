@@ -1,4 +1,4 @@
-# Auditoria AdSense (2026-12-20)
+# Auditoria AdSense (2026-12-21)
 
 | Item | Resultado | Detalhe |
 |---|---|---|
@@ -9,8 +9,8 @@
 | ads.txt com pub-id | PASSA |  |
 | robots.txt nao bloqueia Mediapartners/Google | PASSA |  |
 | sitemap.xml | PASSA |  |
-| volume >= 30 artigos | PASSA | 168 artigos |
-| ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-20 (0 dias) |
+| volume >= 30 artigos | PASSA | 169 artigos |
+| ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-20 (1 dias) |
 | sem buracos > 3 dias nos ultimos 30 dias | FALHA | buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] |
 | artigos >= 900 palavras | PASSA | 0 curtos: [] |
 | estrutura com >= 3 subtitulos | PASSA | [] |
