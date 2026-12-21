@@ -1,6 +1,6 @@
 {
   "slug": "quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes",
-  "status": "aprovado",
+  "status": "agendado_parcial",
   "criado_em": "2026-12-19T14:44:41+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/quais-petiscos-naturais-congelados-refrescam-caes-nos-dias-quentes",
   "voz": {
@@ -27,5 +27,11 @@
     ],
     "em": "2026-12-19T14:46:13+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendado": {
+    "tiktok": {
+      "buffer_id": "6b29033a68c446cb9ac8ee56",
+      "para": "2026-12-21T14:20:00-03:00"
+    }
+  }
 }
