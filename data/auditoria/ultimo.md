@@ -1,11 +1,11 @@
-# Auditoria do processo — 2026-12-22 00:58 UTC
+# Auditoria do processo — 2026-12-22 01:17 UTC
 
-Pacote: `plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa` — 1 aviso(s)
+Pacote: `ceia-de-natal-e-ano-novo-o-que-cachorro-e-gato-podem-comer` — 1 aviso(s)
 
-- **OK ** duração 47 s (padrão: 15 a 60 s)
-- **OK ** volume geral -14.8 LUFS (padrão: -17 a -12; abaixo disso o vídeo soa fraco)
+- **OK ** duração 49 s (padrão: 15 a 60 s)
+- **OK ** volume geral -14.7 LUFS (padrão: -17 a -12; abaixo disso o vídeo soa fraco)
 - **OK ** gancho é FALADO na 1ª cena (não só texto na tela)
-- **OK ** gancho com 7 palavras (padrão: até ~12)
+- **OK ** gancho com 8 palavras (padrão: até ~12)
 - **OK ** gancho sem promessa de resultado/prazo
 - **OK ** nenhuma tag de emoção aparece na tela
 - **OK ** tags usadas: ['short pause', 'smiling', 'softly', 'thoughtful', 'warmly']
@@ -15,4 +15,4 @@ Pacote: `plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa` —
 - **OK ** CTA com a assinatura da Duda
 - **OK ** legenda com o link do artigo
 - **AVISO** legenda com o link do produto (landing)
-- **INFO** créditos ElevenLabs estimados nesta rodada: ~613 (saldo do plano: ver painel)
+- **INFO** créditos ElevenLabs estimados nesta rodada: ~629 (saldo do plano: ver painel)
