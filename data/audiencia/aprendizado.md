@@ -211,3 +211,11 @@ Decisão do dia: 3 vídeos no TikTok (petiscos 14:20, artrite 20:20, com legenda
 20/12 | FB/IG | cachorro gigante tédio (repetição) | pergunta de tédio | FB 208 (0 clique) / IG 58 views, 53 alcance, 4,26 s, 0 compart., 0 seguidor | não bate a meta de 48 h; gancho trocado no post de hoje (arranhador, pergunta de posição)
 21/12 | TikTok | cachorro resgatado treme (parcial ~21 h) | "cachorro resgatado treme?" | 64 views, 7 curtidas, 3,02 s | parcial fraco; fecha amanhã; tema medo/resgate fraco pela 3ª vez
 Direção (amostra pequena): só "cachorro gigante/energia" passou de 200 no TikTok; hoje 14:20 repete o campeão (leitura de 23/12: >= 200 views e >= 1 compart.). 0 seguidor novo no IG desde 09/12 e no FB desde 13/12.
+
+## 22/12/2026 19:22 (Operador, leitura 24 h, rodada da noite)
+21/12 | TikTok | cachorro resgatado treme | "cachorro resgatado treme?" | 130 views, 13 curtidas, 2,45 s, 0 compart. | <200: gancho não repete; medo/resgate fraco pela 3ª vez
+21/12 | TikTok | petiscos gelados (calorão) | "melancia ou banana?" | 141 views, 14 curtidas, 2,49 s | <200: não repetir o gancho
+21/12 | TikTok | idoso com artrite (~20 h, parcial) | "passeio curto ou longo?" | 134 views, 9 curtidas, 1,43 s | parcial; fecha amanhã
+22/12 | FB/IG | arranhador (pergunta de posição, ~6-7 h, parcial) | "longe ou colado no sofá?" | FB 95 views, 1 clique, 1 comentário / IG 19 views (skip 57%, 1 comentário), 0 seguidor | parcial; 1º comentário em IG/FB em dias; ler em 48 h
+22/12 | TikTok | gato estressa comendo (~6 h) | "gato estressa comendo?" | 46 views | parcial
+Direção (amostra pequena): 8 TikToks seguidos entre 117 e 200 views; só "cachorro gigante/energia" (15/12, 741) passou de 200; repetição às 14:20 de hoje ainda sem métrica (leitura de 23/12). 0 seguidor novo no IG desde 09/12 e no FB desde 13/12.

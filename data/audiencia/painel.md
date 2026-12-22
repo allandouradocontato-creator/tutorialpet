@@ -329,3 +329,13 @@ ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no 
 Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
 Views 24 h+: gato curioso 20/12 TikTok 140 (9 curtidas, 2,46 s) | cachorro gigante 20/12 FB 208 (0 clique) | IG 58 views, 53 alcance (4,26 s, 0 compart.). Parcial (~21 h): resgatado treme 21/12 TikTok 64 (7 curtidas, 3,02 s). Menos de 24 h: petiscos 21/12 14:20 e artrite 21/12 20:20 sem métrica ainda. Nenhum >= 200.
 Hoje (Fortaleza, na fila): FB 10:00 arranhador (Zernio 6b290b8a5e602b60eb4fe78d) + IG 11:00 (6b290b931414ae91d61f6426); TikTok 10:20 "gato estressa comendo" (Buffer 6b2829a8f2c012c1b7761feb) e 14:20 "cachorro grande energia" (6b29034418b726ae31c8d106, repetição do campeão 741). 23/12 TikTok 10:20 "gato bebe água" (6b290b94757db72e6df43522). 24/12 FB/IG flores da ceia (6b297bb8d7a5702652c62027 / ...4e89106). Teto Buffer: 3 de 10.
+
+## Rodada 22/12 19:22 (Operador de Audiência, nuvem, rodada da noite)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no TikTok Studio via PC). (2) Buffer: créditos de API = 0; extra de 20:20 de hoje NÃO criado (sem upload/URL pública; E325 aberta). TikTok hoje 2 de 3. (3) Fila TikTok: 23/12 10:20 e 24/12 10:20; 25/12 em diante VAZIO. (4) Zernio: mesmos 8 falhos antigos (mídia inacessível), não reenviados; Buffer: nenhum erro novo. (5) add_repo indisponível; usei o clone local (main 78739f8).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12) |
+| Instagram | 10 (161 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO | ? |
+Views 24 h+: resgatado treme 21/12 130 | petiscos 21/12 141. Parcial: artrite 21/12 20:20 134 (~20 h); gato estressa 22/12 10:20 46; FB arranhador 95 (1 clique, 1 comentário) | IG 19 (skip 57%). Cachorro grande 22/12 14:20 (repetição do campeão): sem métrica ainda. Nenhum >= 200.
+Fila: FB/IG 24/12 flores da ceia (Zernio); TikTok 23/12 10:20 "gato bebe água", 24/12 10:20 "cachorro pede comida na ceia". Teto Buffer: 2 de 10.
