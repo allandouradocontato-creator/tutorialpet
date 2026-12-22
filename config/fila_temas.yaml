@@ -1635,7 +1635,8 @@ temas:
   data: '2026-11-27'
 - termo: como planejar espaco seguro para caes e gatos em casas alugadas
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-22'
 - termo: regras de convivencia em condominio pet friendly para multianimais
   pilar: utilidade_publica
   status: pendente
@@ -1795,4 +1796,10 @@ temas:
   status: pendente
 - termo: como adaptar a rotina alimentar de pets seniors com necessidades diferentes
   pilar: alimentacao
+  status: pendente
+- termo: como ajudar o cao idoso a subir no carro com seguranca
+  pilar: utilidade_publica
+  status: pendente
+- termo: como lidar com ciume entre cao adulto e novo membro peludo
+  pilar: comportamento
   status: pendente

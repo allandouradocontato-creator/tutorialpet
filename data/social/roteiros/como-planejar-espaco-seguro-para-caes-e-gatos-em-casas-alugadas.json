@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como proteger casa alugada de cães e gatos sem reformas",
+  "gancho_3s": "Se perder a caução com cachorro continua acontecendo com você, começa por aqui.",
+  "cenas": [
+    {
+      "narracao": "Se perder a caução com cachorro continua acontecendo com você, começa por aqui.",
+      "visual_busca_banco_livre": "cute kitten looking at camera",
+      "texto_na_tela": "Seu gato destrói a porta alugada?"
+    },
+    {
+      "narracao": "[thoughtful] Proteja portas e rodapés sem furar a parede com películas transparentes ou barreiras móveis.",
+      "visual_busca_banco_livre": "cat scratching door close up",
+      "texto_na_tela": "Protetores sem furos"
+    },
+    {
+      "narracao": "[short pause] Para gatos, use películas de acrílico com fita dupla face para barrar as unhas.",
+      "visual_busca_banco_livre": "cat scratching wooden floor",
+      "texto_na_tela": "Películas transparentes"
+    },
+    {
+      "narracao": "Em janelas, prefira fixação por pressão para não danificar a alvenaria.",
+      "visual_busca_banco_livre": "cat looking out apartment window",
+      "texto_na_tela": "Redes removíveis"
+    },
+    {
+      "narracao": "Cachorros entediados atacam rodapés. Use portões de pressão para limitar os espaços.",
+      "visual_busca_banco_livre": "dog behind safety gate close up",
+      "texto_na_tela": "Portões de pressão"
+    },
+    {
+      "narracao": "[happy] Invista em arranhadores e tapetes olfativos para gastar a energia deles.",
+      "visual_busca_banco_livre": "dog playing with puzzle toy",
+      "texto_na_tela": "Gaste a energia dele"
+    },
+    {
+      "narracao": "[warmly] Em caso de dúvidas sobre comportamento ou saúde, consulte sempre um veterinário.",
+      "visual_busca_banco_livre": "veterinary clinic cat examination",
+      "texto_na_tela": "Consulte o veterinário"
+    }
+  ],
+  "chamada_final": "Quer aprender mais? Tem muito conteúdo no tutorialpet.com.br, vem com a gente. [smiling] Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#petsemcasaalugada",
+    "#gatos",
+    "#caes",
+    "#inquilinos",
+    "#dicaspet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nVai alugar casa com pets e tem medo de perder a caução?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas\n\n#petsemcasaalugada #gatos #caes #inquilinos #dicaspet",
+  "slug": "como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas",
+  "molde_gancho": "abertura_dor",
+  "cta_indice": 6
+}
