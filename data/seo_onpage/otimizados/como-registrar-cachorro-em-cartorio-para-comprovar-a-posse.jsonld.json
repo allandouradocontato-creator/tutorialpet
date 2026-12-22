@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como registrar cachorro em cartorio para comprovar a posse: guia prático",
+    "description": "Como registrar cachorro em cartorio para comprovar a posse? Descubra o que é mito, o que é lei e o passo a passo com base em fontes oficiais.",
+    "datePublished": "2026-12-21",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-registrar-cachorro-em-cartorio-para-comprovar-a-posse",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-registrar-cachorro-em-cartorio-para-comprovar-a-posse"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-registrar-cachorro-em-cartorio-para-comprovar-a-posse.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Existe RG ou Certidão de Nascimento oficial para cachorro em cartório?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. Isso é mito. Órgãos oficiais de registro civil de pessoas naturais não emitem certidões de nascimento ou documentos de identidade com validade civil para animais.  - **Quanto custa registrar a posse de um cachorro em cartório?** Os valores variam de acordo com a tabela de emolumentos de cada estado (regulamentada pelo Tribunal de Justiça local) e dependem se você optará por um registro de documento particular ou por uma ata notarial.  - **O registro em cartório substitui a carteira de vacinação e o microchip?** Não. O registro cartorário complementa os documentos de saúde e identificação física. O microchip e a caderneta assinada pelo médico-veterinário continuam sendo essenciais para provar que o animal recebe os cuidados adequados.  - **Perdi o comprovante de adoção, o registro em cartório resolve?** Sim. A declaração registrada em cartório atesta a sua posse pública e mansa sobre o animal, servindo como meio de prova em litígios sobre a guarda do pet."
+        }
+      }
+    ]
+  }
+}

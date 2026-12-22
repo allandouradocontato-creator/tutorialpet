@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Plantas de natal toxicas para cachorro e gato: quais evitar em casa: guia prático",
+    "description": "Plantas de natal toxicas para cachorro e gato: quais evitar em casa: guia prático. O fim de ano carrega uma atmosfera única de acolhimento. As luzes...",
+    "datePublished": "2026-12-22",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa"
+    },
+    "image": "https://tutorialpet.com.br/imagens/plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "A folha de pinheiro de plástico da árvore artificial também faz mal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, porque pedaços de plástico engolidos não são digeridos e podem causar obstrução mecânica no estômago ou no intestino, exigindo intervenção clínica ou cirúrgica."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O cheiro do lírio já é suficiente para intoxicar o gato?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não pelo aroma em si, mas o pólen do lírio se dispersa pelo ar facilmente, grudando no pelo do felino que se intoxica ao realizar sua higiene diária."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Cachorros adultos têm menos chance de mastigar plantas do que filhotes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cachorros idosos ou adultos costumam ser mais calmos, mas qualquer animal pode se interessar por uma folha nova levada pela brisa ou pelo estresse de ter visitas em casa."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso borrifar vinagre ou pimenta nas plantas para afastar o pet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evite pimenta ou substâncias cáusticas, pois elas machucam os olhos e o olfato sensível dos animais; prefira barreira física ou a troca por plantas seguras.  ---"
+        }
+      }
+    ]
+  }
+}
