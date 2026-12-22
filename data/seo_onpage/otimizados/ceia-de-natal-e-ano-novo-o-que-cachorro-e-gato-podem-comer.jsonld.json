@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Ceia de natal e ano novo: o que cachorro e gato podem comer: guia prático",
+    "description": "Ceia de natal e ano novo: o que cachorro e gato podem comer: guia prático. As festas de fim de ano reúnem a família ao redor da mesa, e os pets...",
+    "datePublished": "2026-12-22",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/ceia-de-natal-e-ano-novo-o-que-cachorro-e-gato-podem-comer",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/ceia-de-natal-e-ano-novo-o-que-cachorro-e-gato-podem-comer"
+    },
+    "image": "https://tutorialpet.com.br/imagens/ceia-de-natal-e-ano-novo-o-que-cachorro-e-gato-podem-comer.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Cachorro e gato podem comer bacalhau da ceia de Ano Novo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não se recomenda. O bacalhau costuma ser extremamente salgado e preparado com bastante azeite, alho e cebola. Se quiser oferecer peixe, use tilápia ou merluza cozida apenas em água e totalmente sem espinhas."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que fazer se o pet roubar um pedaço de panetone ou uva-passa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Retire o restante do alimento imediatamente da boca do animal, anote o que foi ingerido e a quantidade aproximada, e leve o pet sem demora a um pronto-socorro veterinário. Não provoque vômito em casa sem orientação profissional."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Filhotes e pets idosos podem comer comida da ceia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O trato gastrointestinal de filhotes e idosos costuma ser mais sensível a mudanças bruscas de rotina. Nesses casos, o mais seguro é manter a ração de costume e oferecer apenas um pedaço muito pequeno de peito de frango cozido ou petiscos específicos para a idade."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Pode colocar molho da carne ou azeite na comida do pet para dar sabor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Evite totalmente. Os molhos de assados concentram gordura animal derretida, temperos pesados, sal e cebola, componentes que podem provocar quadros de vômito e pancreatite mesmo em pequenas porções."
+        }
+      }
+    ]
+  }
+}
