@@ -1,3 +1,3 @@
 # slugs reprovados pelo editor de qualidade (04). Formato: <slug> <tentativas de reescrita automática>.
 # Regra (22/10/2026): reprovado NUNCA volta para blog_aprovados.txt sem passar pela reescrita; 3 tentativas e vira pendência humana.
-como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina 0
+como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina 1
