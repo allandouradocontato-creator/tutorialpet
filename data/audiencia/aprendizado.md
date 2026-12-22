@@ -205,3 +205,9 @@ Direção (amostra pequena): em 6 dias só "cachorro gigante/energia" passou de 
 20/12 | TikTok | gato curioso em casa pequena | "gato curioso em casa pequena?" | 65 views, 2,04 s (~21 h, parcial) | parcial fraco; fecha amanhã
 20/12 | FB/IG | cachorro gigante tédio (repetição) | "destrói a casa por tédio ou porque...?" | FB 208 / IG 48 (skip 77%, 4,0 s), 0 compart., 0 seguidor | não bate a meta de 48 h; trocar gancho no post de 22/12
 Decisão do dia: 3 vídeos no TikTok (petiscos 14:20, artrite 20:20, com legenda em pergunta) e repetir 1x o campeão de 741 views em 22/12 14:20 (E303/E315; ler ≥200 views e ≥1 share). Amostra pequena: direção, não causa.
+
+## 22/12/2026 07:41 (Operador, leitura 24 h)
+20/12 | TikTok | gato curioso em casa pequena | "gato curioso em casa pequena?" | 140 views, 9 curtidas, 2,46 s, 0 compart. | <200: gancho não repete (subiu de 65 parcial para 140)
+20/12 | FB/IG | cachorro gigante tédio (repetição) | pergunta de tédio | FB 208 (0 clique) / IG 58 views, 53 alcance, 4,26 s, 0 compart., 0 seguidor | não bate a meta de 48 h; gancho trocado no post de hoje (arranhador, pergunta de posição)
+21/12 | TikTok | cachorro resgatado treme (parcial ~21 h) | "cachorro resgatado treme?" | 64 views, 7 curtidas, 3,02 s | parcial fraco; fecha amanhã; tema medo/resgate fraco pela 3ª vez
+Direção (amostra pequena): só "cachorro gigante/energia" passou de 200 no TikTok; hoje 14:20 repete o campeão (leitura de 23/12: >= 200 views e >= 1 compart.). 0 seguidor novo no IG desde 09/12 e no FB desde 13/12.

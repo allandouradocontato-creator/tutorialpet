@@ -318,3 +318,14 @@ Hoje (Fortaleza): FB 10:00 + IG 11:00 cachorro gigante/tédio (Zernio 6b2668161e
 Views: TikTok 19/12 briga com o gato 133; 20/12 gato curioso 65 (~21 h, parcial). FB/IG 20/12 cachorro gigante: FB 208, IG 48 (pulos 77%, 0 compart., 0 seguidor).
 Erros: Buffer com posts antigos de novembro em 'error' (conta banida na época); Zernio 8 antigos. Nenhum novo.
 TikTok agendados: 21/12 10:20, 14:20 (petiscos), 20:20 (idoso com artrite); 22/12 10:20, 14:20 (repetição cachorro grande). FB/IG: 21/12 vazio (dia ímpar); 22/12 ainda não agendado (Agendador, E311).
+
+## Rodada 22/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no TikTok Studio via PC). (2) Extra NÃO criado hoje: créditos de API do Buffer = 0 e a branch media não respondeu ao fetch (timeout 2 min); TikTok hoje 2 de 3. (3) Fila TikTok só até 23/12 10:20; 24/12 em diante VAZIO. (4) Buffer: 4 TikToks de 10-13/11 em erro ("conta banida", antigos); Zernio: falhos antigos de mídia, não reenviados. (5) add_repo indisponível; usei o clone local (main e8f0ccc).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 20 | 0 (20 desde 13/12) |
+| Instagram | 10 (161 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 20; TikTok sem leitura.
+Views 24 h+: gato curioso 20/12 TikTok 140 (9 curtidas, 2,46 s) | cachorro gigante 20/12 FB 208 (0 clique) | IG 58 views, 53 alcance (4,26 s, 0 compart.). Parcial (~21 h): resgatado treme 21/12 TikTok 64 (7 curtidas, 3,02 s). Menos de 24 h: petiscos 21/12 14:20 e artrite 21/12 20:20 sem métrica ainda. Nenhum >= 200.
+Hoje (Fortaleza, na fila): FB 10:00 arranhador (Zernio 6b290b8a5e602b60eb4fe78d) + IG 11:00 (6b290b931414ae91d61f6426); TikTok 10:20 "gato estressa comendo" (Buffer 6b2829a8f2c012c1b7761feb) e 14:20 "cachorro grande energia" (6b29034418b726ae31c8d106, repetição do campeão 741). 23/12 TikTok 10:20 "gato bebe água" (6b290b94757db72e6df43522). 24/12 FB/IG flores da ceia (6b297bb8d7a5702652c62027 / ...4e89106). Teto Buffer: 3 de 10.
