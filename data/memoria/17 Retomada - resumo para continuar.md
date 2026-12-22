@@ -228,3 +228,6 @@ Livro: E300 e V31 feitas; E306 aberta (cobra Agendador, Vigia, Fábrica); ATRASA
 
 ## Decisões — Operação 20/12/2026 21:41 (Fortaleza)
 Contagem: abertas 4 (E274, E301, V33, E311) / fechadas hoje 15 (2 feitas com evidência, 1 bloqueada E308, 12 encerradas por superadas ou n<3) / atrasadas 0 / só Allan: E274 (upload Buffer), apagar vídeo da grama de trigo e ler seguidores TikTok, religar ou não o anúncio. Blog: 2 artigos em 24 h (200). FB/IG só dia par: próximo 22/12. Painel de Decisões rev 16, sem decisão nova.
+
+## Decisões — Operação 21/12/2026 21:50 (Fortaleza)
+Contagem: abertas 6 (E274, E301, V33, E317/E324, E320/E321/E323) / fechadas hoje 1 (V36) / atrasadas 0 / só Allan: E274 (upload Buffer), desligar vigia de comentários, apagar vídeo da grama de trigo, anúncio. Blog: 2 artigos em 24 h (200). Fila de temas ganhou prioridade "urgente" (Natal e fogos). Painel de Decisões sem decisão nova.

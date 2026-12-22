@@ -738,6 +738,7 @@ temas:
 - termo: como fazer o cachorro ficar calmo com fogos de artificio
   pilar: comportamento
   status: pendente
+  urgente: 3
 - termo: quanto tempo o filhote de gato pode ficar sozinho
   pilar: primeiros_passos_filhotes
   status: pendente
@@ -1205,11 +1206,13 @@ temas:
 - termo: 'plantas de natal toxicas para cachorro e gato: quais evitar em casa'
   pilar: cuidados_diarios
   status: pendente
+  urgente: 1
   nota: 'SERP 29/10: Petlove, Canaltech, portais; formato lista por planta + o que
     fazer. Saúde: fonte veterinária nomeada, sem dose. Vídeo: sim. Publicar até 10/12.'
 - termo: 'ceia de natal e ano novo: o que cachorro e gato podem comer'
   pilar: alimentacao
   status: pendente
+  urgente: 2
   nota: 'Lista pode/com cuidado/não pode com fonte veterinária; sem dose. Vídeo: sim.
     Publicar até 18/12.'
 - termo: 'enfeites e pisca-pisca de natal: riscos para gato e cachorro e como proteger'

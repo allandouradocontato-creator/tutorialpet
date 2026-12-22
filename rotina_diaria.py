@@ -85,6 +85,11 @@ def escolher_proximo(fila: dict, hoje: str | None = None) -> dict | None:
     pendentes = [t for t in fila["temas"] if t.get("status") == "pendente"]
     if not pendentes:
         return None
+    # 21/12/2026 (Operacao, V36/E320): tema sazonal com data (Natal, fogos) fura o rodizio: 'urgente: <n>' na fila vence tudo,
+    # pelo numero (1 primeiro). A fabrica vira o status para rascunho_pronto ao produzir, entao a marca se desfaz sozinha.
+    urgentes = sorted((t for t in pendentes if isinstance(t.get("urgente"), int)), key=lambda t: int(t["urgente"]))
+    if urgentes:
+        return urgentes[0]
     usados = [t for t in fila["temas"] if t.get("status") != "pendente" and t.get("data") and t.get("pilar")]
     usos_hoje: dict[str, int] = {}
     ultimo_uso: dict[str, str] = {}
