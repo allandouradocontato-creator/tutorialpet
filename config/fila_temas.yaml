@@ -737,8 +737,9 @@ temas:
   status: pendente
 - termo: como fazer o cachorro ficar calmo com fogos de artificio
   pilar: comportamento
-  status: pendente
+  status: rascunho_pronto
   urgente: 3
+  data: '2026-12-22'
 - termo: quanto tempo o filhote de gato pode ficar sozinho
   pilar: primeiros_passos_filhotes
   status: pendente
@@ -1788,4 +1789,10 @@ temas:
   status: pendente
 - termo: como escolher os melhores comedouros interativos para gatos comilões
   pilar: produtos_compras
+  status: pendente
+- termo: como lidar com ciume entre gatos adultos apos adocao recente
+  pilar: comportamento
+  status: pendente
+- termo: como adaptar a rotina alimentar de pets seniors com necessidades diferentes
+  pilar: alimentacao
   status: pendente
