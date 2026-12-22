@@ -1,0 +1,48 @@
+{
+  "titulo_video": "Plantas de Natal Tóxicas para Pets",
+  "gancho_3s": "Você já parou pra pensar nas plantas?",
+  "cenas": [
+    {
+      "narracao": "[thoughtful] Você já parou pra pensar nas plantas?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Plantas de Natal fazem mal?"
+    },
+    {
+      "narracao": "[softly] O bico-de-papagaio tem seiva irritante que causa salivação e vômito.",
+      "visual_busca_banco_livre": "poinsettia plant close up",
+      "texto_na_tela": "Bico-de-papagaio: risco"
+    },
+    {
+      "narracao": "Azevinho e visgo possuem bagas e substâncias que causam náuseas e batimentos alterados.",
+      "visual_busca_banco_livre": "holly berry plant close up",
+      "texto_na_tela": "Azevinho e visgo"
+    },
+    {
+      "narracao": "[thoughtful] Os lírios são um alerta máximo para felinos, pois podem causar falência renal aguda.",
+      "visual_busca_banco_livre": "white lily flower close up",
+      "texto_na_tela": "Lírios: alerta para gatos"
+    },
+    {
+      "narracao": "Os pinheiros naturais têm agulhas rígidas e seiva que irritam o sistema digestivo.",
+      "visual_busca_banco_livre": "pine tree needles close up",
+      "texto_na_tela": "Pinheiros e agulhas"
+    },
+    {
+      "narracao": "[short pause] Faça uma vistoria, retire folhagens de risco e prefira opções artificiais ou seguras.",
+      "visual_busca_banco_livre": "cat sitting near plant indoor",
+      "texto_na_tela": "Proteja seu pet"
+    }
+  ],
+  "chamada_final": "[smiling] Você sabia que a gente também tem um blog só sobre pets e sobre como crescer e aprender com eles? É só entrar em tutorialpet.com.br. [warmly] Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#pets",
+    "#gatos",
+    "#cachorros",
+    "#natal",
+    "#plantastoxicas"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nCuidado com as plantas de Natal! Elas podem ser perigosas para o seu pet.\n\n📖 Artigo completo: https://tutorialpet.com.br/plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa\n\n#pets #gatos #cachorros #natal #plantastoxicas",
+  "slug": "plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa",
+  "molde_gancho": "abertura_pensar",
+  "cta_indice": 3
+}

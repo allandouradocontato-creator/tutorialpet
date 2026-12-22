@@ -1205,10 +1205,11 @@ temas:
   data: '2026-11-16'
 - termo: 'plantas de natal toxicas para cachorro e gato: quais evitar em casa'
   pilar: cuidados_diarios
-  status: pendente
+  status: rascunho_pronto
   urgente: 1
   nota: 'SERP 29/10: Petlove, Canaltech, portais; formato lista por planta + o que
     fazer. Saúde: fonte veterinária nomeada, sem dose. Vídeo: sim. Publicar até 10/12.'
+  data: '2026-12-21'
 - termo: 'ceia de natal e ano novo: o que cachorro e gato podem comer'
   pilar: alimentacao
   status: pendente
@@ -1780,4 +1781,10 @@ temas:
   status: pendente
 - termo: como planejar viagens de carro longas com caes e gatos juntos
   pilar: utilidade_publica
+  status: pendente
+- termo: como acostumar o cão adulto a usar roupinhas nos dias frios
+  pilar: comportamento
+  status: pendente
+- termo: como escolher os melhores comedouros interativos para gatos comilões
+  pilar: produtos_compras
   status: pendente
