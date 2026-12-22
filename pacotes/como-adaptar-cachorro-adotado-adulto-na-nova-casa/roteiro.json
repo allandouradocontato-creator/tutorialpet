@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como Adaptar Cachorro Adulto no Novo Lar",
+  "gancho_3s": "3 coisas que ninguém te conta sobre cachorro adulto.",
+  "cenas": [
+    {
+      "narracao": "[smiling] 3 coisas que ninguém te conta sobre cachorro adulto.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Adotou e ele não se adapta?"
+    },
+    {
+      "narracao": "[warmly] Antes da chegada, prepara um cantinho tranquilo com caminha, potes e brinquedos seguros.",
+      "visual_busca_banco_livre": "dog lying on comfortable pet bed indoor",
+      "texto_na_tela": "Prepare um cantinho seguro"
+    },
+    {
+      "narracao": "[short pause] Nos primeiros dias, deixa o cachorro explorar o novo espaço no ritmo dele.",
+      "visual_busca_banco_livre": "dog sniffing floor indoors curious",
+      "texto_na_tela": "Deixe explorar sem pressa"
+    },
+    {
+      "narracao": "[thoughtful] Se ele se esconder, não força interações e evita visitas na primeira semana.",
+      "visual_busca_banco_livre": "shy dog sitting under table indoors",
+      "texto_na_tela": "Sem forçar contato"
+    },
+    {
+      "narracao": "Estabelece horários fixos para a alimentação e os passeios, porque a previsibilidade reduz a ansiedade.",
+      "visual_busca_banco_livre": "dog eating dry food from bowl",
+      "texto_na_tela": "Rotina e horários fixos"
+    },
+    {
+      "narracao": "Faz passeios curtos em ruas calmas, aumentando o percurso aos poucos.",
+      "visual_busca_banco_livre": "dog walking on grass park alone",
+      "texto_na_tela": "Passeios curtos e tranquilos"
+    },
+    {
+      "narracao": "[thoughtful] Se o cachorro ficar sem comer por mais de dois dias, consulta um médico-veterinário.",
+      "visual_busca_banco_livre": "relaxed dog lying on rug looking at camera",
+      "texto_na_tela": "Consulte o veterinário se necessário"
+    }
+  ],
+  "chamada_final": "[warmly] Conta nos comentários: qual a sua maior dúvida com o seu pet? A gente responde. Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#adocaoresponsavel",
+    "#caoadulto",
+    "#adestramentopositivo",
+    "#dicaspet",
+    "#bemestaranimal"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nAdotou um cachorro adulto? Veja o passo a passo para ele se sentir seguro!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-adaptar-cachorro-adotado-adulto-na-nova-casa\n\n#adocaoresponsavel #caoadulto #adestramentopositivo #dicaspet #bemestaranimal",
+  "slug": "como-adaptar-cachorro-adotado-adulto-na-nova-casa",
+  "molde_gancho": "abertura_lista_ninguem_conta",
+  "cta_indice": 7
+}
