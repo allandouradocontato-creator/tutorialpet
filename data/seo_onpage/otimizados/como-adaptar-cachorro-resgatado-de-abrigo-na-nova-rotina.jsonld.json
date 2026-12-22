@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como adaptar cachorro resgatado de abrigo na nova rotina: guia prático",
+    "description": "Como adaptar cachorro resgatado de abrigo na nova rotina: guia prático. Imagine chegar a um país totalmente desconhecido. Ninguém fala a sua língua....",
+    "datePublished": "2026-12-19",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quanto tempo leva para um cachorro de abrigo se adaptar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Leva de 3 semanas a 3 meses. Cada pet tem seu próprio ritmo."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O cachorro recém-adotado não quer comer, o que fazer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Recusar ração é normal nos dois primeiros dias. Aqueça a comida levemente. Se o jejum passar de 24 horas, consulte o médico-veterinário."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Devo corrigir o cachorro se ele errar o xixi?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nunca repreenda. Limpe com produto enzimático. Recompense quando ele acertar o local."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso passear na rua logo no primeiro dia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Apenas passeios curtos para necessidades. Use coleira firme e plaquinha. Evite parques cheios até atualizar as vacinas com o médico-veterinário.  ---"
+        }
+      }
+    ]
+  }
+}

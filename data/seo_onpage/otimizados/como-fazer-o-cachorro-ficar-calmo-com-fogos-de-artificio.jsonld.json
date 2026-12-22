@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como fazer o cachorro ficar calmo com fogos de artificio: guia prático",
+    "description": "Como fazer o cachorro ficar calmo com fogos de artificio: guia prático. Se você já passou por uma virada de ano ou jogo de futebol decisivo com um...",
+    "datePublished": "2026-12-22",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O que fazer se o meu cachorro tentar fugir durante os fogos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Mantenha portas, portões e janelas rigorosamente trancados. Cachorros em pânico podem saltar muros altos ou tentar escapar por qualquer brecha. Certifique-se também de que a coleira com a placa de identificação está firme no pescoço dele caso ocorra algum descuido."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso colocar algodão nos ouvidos do cachorro para abafar o som?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não é recomendado. O uso de algodão pode empurrar cera para o fundo do canal auditivo, causar infecções dolorosas ou se soltar e ficar preso, além de não abafar os barulhos graves que vibram através do chão e das paredes da casa."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Existe algum acessório que ajude a acalmar o cachorro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, as camisas de pressão ou faixas de compressão próprias para pets exercem uma pressão suave e constante no tronco do animal, simulando um abraço e ajudando a diminuir a frequência cardíaca em momentos de ansiedade leve a moderada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O medo de fogos piora conforme o cachorro envelhece?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Costuma piorar sim, especialmente se o cachorro começar a desenvolver problemas de audição ou visão que o deixam mais assustado com surpresas repentinas. Por isso, adaptar a rotina e o ambiente é fundamental para proteger cachorros na terceira idade, como explicamos em nosso guia sobre [como adaptar a rotina da casa para cachorros e gatos seniores](/como-adaptar-a-rotina-da-casa-para-caes-e-gatos-seniores)."
+        }
+      }
+    ]
+  }
+}
