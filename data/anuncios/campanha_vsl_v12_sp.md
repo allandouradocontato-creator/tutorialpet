@@ -304,3 +304,6 @@ EXTRA do Allan (31/10) valia para 01/11 e está em 01-15/11; não refiz os corte
 
 ## Perfil que clica - 13/12 (Auditor, rodada 13/12 09:35 Fortaleza; Windsor facebook, só conta 1956794111415592; 14/11-13/12)
 EXTRA do Allan (31/10) valia para 01/11 e está em 01-15/11; não refiz os cortes: sem gasto novo (campanha PAUSED, R$ 0,00 de 14/11 a 13/12). Eventos Explicativo_*: UNKNOWN. Última direção (n=14, não veredito, sem executar): Reels FB, SP, 25-34, sem Feed e sem 65+, só se o Allan religar; antes, conferir vendas na Kiwify.
+
+## Perfil que clica - 22/12 (Auditor, rodada 22/12 09:40 Fortaleza; Windsor facebook, só conta 1956794111415592; 14/11-22/12)
+EXTRA do Allan (31/10) valia para 01/11 e está em 01-15/11; não refiz os cortes: sem gasto novo (campanha PAUSED, R$ 0,00 de 14/11 a 22/12). Eventos Explicativo_*: UNKNOWN. Última direção (n=14, não veredito, sem executar): Reels FB, SP, 25-34, sem Feed e sem 65+, só se o Allan religar; antes, conferir vendas na Kiwify.
