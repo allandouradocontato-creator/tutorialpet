@@ -228,3 +228,9 @@ Direção (amostra pequena): 8 TikToks seguidos entre 117 e 200 views; só "cach
 22/12 | TikTok | cachorro grande energia (repetição do campeão 741) e plantas de Natal | - | sem métrica (Buffer defasado) | ler amanhã
 Direção (amostra pequena): 9 TikToks seguidos entre 46 e 168 views; só a 1ª postagem de "cachorro grande/energia" (741) passou de 200. FB 21 (+1 hoje), IG 10 (0 desde 09/12).
 Decisão do dia: TikTok 14:20 testa tema utilidade/regra de condomínio (cachorro, gancho em pergunta); sem repetir medo/resgate nem gato.
+
+## 23/12/2026 14:50 (análise pedida pelo Allan: último Reel do IG, 15 Reels de 10 a 22/12, fonte Zernio sincronizado 23/12 11:26)
+22/12 | IG | arranhador (gato, 37 s, valor na legenda + pergunta) | 43 views, alcance 32, tempo médio 25,0 s (67% do vídeo) contra mediana de 5,6 s nos 15; pulos 50% (mediana 61%); 1 comentário, 0 envio, 0 salvamento, 0 seguidor | alcance ABAIXO da mediana (73): retenção boa não virou distribuição; n=32 contas, amostra insuficiente
+Padrão nos 15 (amostra pequena): gato 7 posts, média 115 views e pulos 48-52% (exceto artrose 67%); cachorro 8 posts, média 64 views e pulos 58-80%. Alcance por post caiu junto com a frequência (11-13/12: 2-3 por dia, 69-171 views; 14-22/12: 1 por dia ou menos, 15-108). Em 15 Reels: 1 envio, 1 salvamento, 0 seguidor.
+A conferir: Zernio marca isAiGenerated=false nos 15 e a página web do Reel não mostra rótulo de IA; conferir no app antes de dar o rótulo como feito.
+Próximo teste (resultado em 24 h): repetir a ESTRUTURA do arranhador (gato, dor visível da casa, 35-40 s, valor na legenda, pergunta de 1 escolha) em 3 temas, 2 por dia; aprova com tempo médio >= 15 s em 2 de 3.
