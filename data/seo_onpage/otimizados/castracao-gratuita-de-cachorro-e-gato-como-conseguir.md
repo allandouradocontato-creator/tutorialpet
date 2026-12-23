@@ -54,7 +54,7 @@ imagem_fonte: pexels
 imagem_fotografo: Clarissa   Roley
 imagem_fotografo_url: https://www.pexels.com/@clarissa-roley-139936449
 imagem_url_pagina: https://www.pexels.com/photo/puppy-on-white-20028574/
-imagem_selecionada_em: '2026-12-23T10:31:33+00:00'
+imagem_selecionada_em: '2026-12-23T14:29:21+00:00'
 ---
 
 # Castração gratuita de cachorro e gato: como conseguir: guia prático

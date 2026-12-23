@@ -63,7 +63,7 @@ imagem_fonte: pexels
 imagem_fotografo: Impact Dog Crates
 imagem_fotografo_url: https://www.pexels.com/@impact-dog-crates-1789722873
 imagem_url_pagina: https://www.pexels.com/photo/bernese-mountain-dog-relaxing-indoors-28860731/
-imagem_selecionada_em: '2026-12-19T15:55:22+00:00'
+imagem_selecionada_em: '2026-12-23T14:40:47+00:00'
 ---
 
 # Como organizar a rotina de exercícios para cachorros idosos com artrite: guia prático

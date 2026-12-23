@@ -62,10 +62,10 @@ sugestoes_links_internos:
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio.jsonld.json
 imagem_capa: imagens/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio.jpg
 imagem_fonte: pexels
-imagem_fotografo: Sidde
-imagem_fotografo_url: https://www.pexels.com/@sidde-62197501
-imagem_url_pagina: https://www.pexels.com/photo/dog-lying-under-sofa-18948630/
-imagem_selecionada_em: '2026-12-22T17:01:12+00:00'
+imagem_fotografo: gabesdotphotos photographer
+imagem_fotografo_url: https://www.pexels.com/@gabesphotos
+imagem_url_pagina: https://www.pexels.com/photo/close-up-photo-of-dog-at-the-beach-11472384/
+imagem_selecionada_em: '2026-12-23T14:39:30+00:00'
 ---
 
 # Como fazer o cachorro ficar calmo com fogos de artificio: guia prático
