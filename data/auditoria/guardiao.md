@@ -1,12 +1,12 @@
-# Guardião de Marca e Variedade — como-adaptar-cachorro-adotado-adulto-na-nova-casa
-Parecer: **OK**
+# Guardião de Marca e Variedade — regras-para-ter-cachorro-em-condominio-segundo-a-lei
+Parecer: **REVISAR**
 
+- ATENÇÃO: gancho repetido de um dos últimos 5 vídeos (abertura_dor)
 - ok: sem cenas repetidas no vídeo
 - ok: 16 clipes, todos inéditos nos últimos 20 vídeos
-- ok: música alternada (lnplusmusic-happy-happy-music-611028.mp3)
+- ok: música alternada (alex-morgan-upbeat-591314.mp3)
 - ok: carimbo da marca disponível e aplicado pela montagem
 - ok: CTA diferente dos últimos vídeos
-- ok: gancho diferente dos últimos vídeos (abertura_lista_ninguem_conta)
 - ok: configuração da voz no padrão (eleven_v4, estabilidade 0.26)
 - ok: voz conferida no manifesto: Duda/Marianne (eleven_v4), 8 cenas ElevenLabs, 0 voz grátis
 - ok: coerência espécie cachorro: coerência não verificada (visão indisponível: HTTP 429: {
