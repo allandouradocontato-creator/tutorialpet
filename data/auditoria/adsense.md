@@ -9,7 +9,7 @@
 | ads.txt com pub-id | PASSA |  |
 | robots.txt nao bloqueia Mediapartners/Google | PASSA |  |
 | sitemap.xml | PASSA |  |
-| volume >= 30 artigos | PASSA | 175 artigos |
+| volume >= 30 artigos | PASSA | 176 artigos |
 | ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-22 (1 dias) |
 | sem buracos > 3 dias nos ultimos 30 dias | FALHA | buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] |
 | artigos >= 900 palavras | PASSA | 0 curtos: [] |
@@ -17,10 +17,10 @@
 | meta description em todos | PASSA | [] |
 | autoria/assinatura visivel | PASSA | [] |
 | capa unica por artigo | FALHA | 4 artigos em 2 grupos repetidos |
-| sem capa proibida (agressiva) | FALHA | ['como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina'] |
+| sem capa proibida (agressiva) | PASSA | [] |
 | todos com capa | PASSA | [] |
 | artigos de saude citam veterinario | PASSA | [] |
-| TODOS os artigos com secao Fontes e referencias (>=2 links) | PASSA | 0 sem fonte: [] |
+| TODOS os artigos com secao Fontes e referencias (>=2 links) | FALHA | 1 sem fonte: ['como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas'] |
 | sem texto de modelo visivel | PASSA |  |
 | autor nomeado (pessoa) nos artigos | PASSA | byline ainda 'Equipe Tutorial Pet' |
 | Sobre tem secao de equipe/autor | PASSA |  |
@@ -29,4 +29,4 @@
 ## Corrigir (3)
 - **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
 - **capa unica por artigo**: 4 artigos em 2 grupos repetidos -> refazer por tema (config/capas_refazer.txt)
-- **sem capa proibida (agressiva)**: ['como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina'] -> trocar
+- **TODOS os artigos com secao Fontes e referencias (>=2 links)**: 1 sem fonte: ['como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas'] -> pesquisar fontes reais e inserir antes do fechamento
