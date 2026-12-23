@@ -168,3 +168,4 @@
 2026-12-23 07:35 | ronda 07:19 F: 16 ativas SUCCEEDED, blog 0 hoje, TikTok 1 hoje (E325/E326, Buffer créditos 0) | promovi alugadas (09f5e1e) + dispatch publicar_blog e capas_coerentes (cota Gemini resetada) | conferir 11:19 F: curl 200, run verde, capas | mantém
 2026-12-23 11:25 | ronda 11:19 F: 22 rotinas SUCCEEDED, blog 1 hoje (07:29 F), TikTok 2/3 hoje e fila só até 24/12 (E325/E326/E328) | reforco_blog 51354544278 (alugadas sem Fontes) + capas_refazer 2 slugs (fogos, plantas-natal) | conferir 15:19 F: reforço verde, capas, auditoria | mantém
 2026-12-23 15:25 | ronda 15:19 F: 22 rotinas ok, blog 2 hoje, publicar_blog falhou 14:29 F (cota Gemini 429 na capa) | dispatch publicar_blog run 51405336397 SUCCESS; reforço e capas verdes | conferir 19:19 F: issue #101, TikTok 24/12 | mantém
+2026-12-23 | AdSense capa repetida/sem fonte + TikTok <3/dia | capas_refazer (seniores) + reforco_blog dispatch; fire_trigger Operador negado pelo auto | conferir 23:19 | mantém

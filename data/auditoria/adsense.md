@@ -16,7 +16,7 @@
 | estrutura com >= 3 subtitulos | PASSA | [] |
 | meta description em todos | PASSA | [] |
 | autoria/assinatura visivel | PASSA | [] |
-| capa unica por artigo | FALHA | 4 artigos em 2 grupos repetidos |
+| capa unica por artigo | FALHA | 2 artigos em 1 grupos repetidos |
 | sem capa proibida (agressiva) | PASSA | [] |
 | todos com capa | PASSA | [] |
 | artigos de saude citam veterinario | PASSA | [] |
@@ -28,5 +28,5 @@
 
 ## Corrigir (3)
 - **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-20', '2026-11-25'), ('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
-- **capa unica por artigo**: 4 artigos em 2 grupos repetidos -> refazer por tema (config/capas_refazer.txt)
+- **capa unica por artigo**: 2 artigos em 1 grupos repetidos -> refazer por tema (config/capas_refazer.txt)
 - **TODOS os artigos com secao Fontes e referencias (>=2 links)**: 1 sem fonte: ['como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas'] -> pesquisar fontes reais e inserir antes do fechamento
