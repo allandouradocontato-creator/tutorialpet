@@ -342,3 +342,14 @@ Fila: FB/IG 24/12 flores da ceia (Zernio); TikTok 23/12 10:20 "gato bebe água",
 
 ## Complemento 22/12 19:25 (Operador, a pedido do Vigia 19:19 F)
 create_post do Buffer FUNCIONA com video.url público (raw.githubusercontent, commit da branch media 46ae0d47) mesmo com créditos de API = 0 (balance 0 só aparece no rateLimit; E325 não é bloqueio). Agendados e confirmados no retorno (status scheduled): TikTok 22/12 20:20 plantas de Natal (6b2af860e4cc67a486c50020) e 24/12 14:20 fogos (6b2af868a30292cd83285f3c). TikTok hoje 3 de 3. Fila: 23/12 10:20 gato bebe água, 24/12 10:20 ceia, 24/12 14:20 fogos. 25/12+ vazio; sobram sem artigo/aprovação: espaço seguro alugadas, capa protetora. Teto Buffer: 4 de 10.
+
+## Rodada 23/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no TikTok Studio via PC). (2) Hoje TikTok 2 de 3: sem 3º vídeo seguro (pacotes restantes da media têm artigo 404, gancho "3 coisas que ninguém te conta" já reprovado, cachorro de rua/triste ou tema já usado); fila 25/12+ VAZIA. (3) Buffer créditos de API = 0 (create_post com URL pública segue funcionando); métricas do Buffer parecem defasadas (14:20 e 20:20 de 22/12 ainda em 0). (4) Zernio: mesmos 8 falhos antigos, não reenviados. (5) add_repo indisponível; usei o clone local (main c066a33).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | +1 (20 -> 21 em 23/12) |
+| Instagram | 10 (162 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
+Views 24 h+: gato estressa 22/12 10:20 TikTok 46 | resgatado treme 21/12 130 | petiscos 141 | artrite 134 (0 compart.). Sem métrica ainda (Buffer defasado): cachorro grande 22/12 14:20 (repetição do campeão), plantas de Natal 22/12 20:20. Nenhum >= 200.
+Hoje (Fortaleza): TikTok 10:20 "gato bebe água" (Buffer 6b290b94757db72e6df43522) + 14:20 "prédio pode proibir cachorro?" (6b2ba65e97ccd0c07eec72ee, pacote condomínio da media, 53 s, confirmado scheduled). FB/IG: nada (dia ímpar, certo). 24/12: FB/IG flores da ceia; TikTok 10:20 ceia, 14:20 fogos. Teto Buffer: 4 de 10.

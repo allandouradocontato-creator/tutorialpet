@@ -219,3 +219,12 @@ Direção (amostra pequena): só "cachorro gigante/energia" passou de 200 no Tik
 22/12 | FB/IG | arranhador (pergunta de posição, ~6-7 h, parcial) | "longe ou colado no sofá?" | FB 95 views, 1 clique, 1 comentário / IG 19 views (skip 57%, 1 comentário), 0 seguidor | parcial; 1º comentário em IG/FB em dias; ler em 48 h
 22/12 | TikTok | gato estressa comendo (~6 h) | "gato estressa comendo?" | 46 views | parcial
 Direção (amostra pequena): 8 TikToks seguidos entre 117 e 200 views; só "cachorro gigante/energia" (15/12, 741) passou de 200; repetição às 14:20 de hoje ainda sem métrica (leitura de 23/12). 0 seguidor novo no IG desde 09/12 e no FB desde 13/12.
+
+## 23/12/2026 07:41 (Operador, leitura 24 h)
+21/12 | TikTok | resgatado treme | pergunta | 130 views, 2,45 s, 0 compart. | <200: não repetir (3ª vez medo/resgate fraco)
+21/12 | TikTok | petiscos gelados | melancia ou banana | 141 views, 2,49 s | <200: não repetir
+21/12 | TikTok | idoso com artrite | passeio curto ou longo | 134 views, 1,43 s | <200: não repetir
+22/12 | TikTok | gato estressa comendo | pergunta | 46 views (~24 h) | <200: não repetir; gato no TikTok segue o mais fraco
+22/12 | TikTok | cachorro grande energia (repetição do campeão 741) e plantas de Natal | - | sem métrica (Buffer defasado) | ler amanhã
+Direção (amostra pequena): 9 TikToks seguidos entre 46 e 168 views; só a 1ª postagem de "cachorro grande/energia" (741) passou de 200. FB 21 (+1 hoje), IG 10 (0 desde 09/12).
+Decisão do dia: TikTok 14:20 testa tema utilidade/regra de condomínio (cachorro, gancho em pergunta); sem repetir medo/resgate nem gato.

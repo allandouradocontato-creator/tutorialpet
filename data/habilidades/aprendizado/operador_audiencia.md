@@ -6,3 +6,4 @@
 13/12/2026 | operador_audiencia | rodada | 3 pacotes de gato reprovados nos quadros (rua/mistura espécies/artigo 404): conferir artigo 200 E quadros antes de gastar tempo; estoque aprovável é o gargalo, não a agenda
 18/12/2026 | operador_audiencia | regra 24 h: TikTok cachorro gigante 741 views (200-999) vira ficha de repetição; sem pacote na media o laço não fecha; não agendar FB/IG antes do Agendador 08:15 (evita duplicata E298)
 2026-12-20 | operador_audiencia | rodada sem extras (Buffer sem upload/créditos 0); 4º dia seguido de TikTok <200 em temas de medo/filhote; só cachorro gigante passou de 200
+2026-12-23 | operador_audiencia | rodada: 2 de 3 no TikTok; estoque da media esgotado (3 reprovados no portão: artigo 404, gancho reprovado, cachorro triste); antes de agendar, checar artigo 200 + quadros; E328 aberta
