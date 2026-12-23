@@ -3,7 +3,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Por que gatos idosos dormem mais do que o normal: guia prático",
-    "description": "Descubra por que gatos idosos dormem mais do que o normal, quando isso faz parte da idade e os cuidados essenciais que você deve tomar.",
+    "description": "Entenda por que gatos idosos dormem mais do que o normal, conheça os sinais de alerta da velhice e saiba quando procurar o veterinário.",
     "datePublished": "2026-11-18",
     "inLanguage": "pt-BR",
     "author": {
@@ -14,8 +14,7 @@
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://tutorialpet.com.br/por-que-gatos-idosos-dormem-mais-do-que-o-normal"
-    },
-    "image": "https://tutorialpet.com.br/imagens/por-que-gatos-idosos-dormem-mais-do-que-o-normal.jpg"
+    }
   },
   "faq": {
     "@context": "https://schema.org",
@@ -23,10 +22,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "É normal o gato idoso dormir quase o dia todo?",
+        "name": "É normal o gato idoso dormir o dia todo?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim, em média eles dormem de 14 a 18 horas diárias, pois o metabolismo desacelera com a idade.  * **Como saber se o meu gato está dormindo por dor ou velhice?** Se ele demonstra rigidez ao levantar, evita pular em lugares altos ou mia ao ser tocado, pode ser dor. O médico-veterinário deve avaliar.  * **Devo acordar o gato idoso para comer ou interagir?** Não é recomendado. Deixe-o descansar, mas certifique-se de que ele está se alimentando e usando a caixa de areia nos momentos em que acorda.  * **O que muda na alimentação do gato sênior?** Eles costumam precisar de rações específicas para a idade, que protegem os rins e as articulações."
+          "text": "Sim, o envelhecimento reduz a energia e o metabolismo, fazendo com que o descanso ocupe até 18 a 20 horas diárias.  - **Como saber se o meu pet está com dor ao dormir?**   Se ele muda de posição constantemente, rosne ao ser tocado ou evite se esticar, a dor articular pode ser a causa do repouso excessivo.  - **Quais doenças causam sono profundo em felinos velhos?**   Insuficiência renal, hipertireoidismo, diabetes e disfunção cognitiva são as causas médicas mais frequentes.  - **Devo acordar o gato idoso para interagir?**   Não é recomendado. O sono é essencial para a recuperação física dele; prefira interagir quando ele se levantar por vontade própria.  - **Quando devo procurar o médico-veterinário urgentemente?**   Se o sono excessivo vier acompanhado de falta de apetite, prostração extrema, desorientação ou incapacidade de andar."
         }
       }
     ]

@@ -1,6 +1,6 @@
-# Relatório do Curador do Blog — 20/12/2026 18:22
+# Relatório do Curador do Blog — 23/12/2026 14:27
 
-216 artigos auditados, 90 com problema bloqueante.
+218 artigos auditados, 86 com problema bloqueante.
 
 - ok | abandono-de-animal-e-crime-multa-pena-e-o-que-fazer-se-nao-puder-mais-cuidar
     - [aviso] título com 78 caracteres (ideal até 70)
@@ -20,9 +20,6 @@
 - REPROVADO | arranhador-para-gato-qual-escolher
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
-- REPROVADO | ate-que-ponto-e-saudavel-vestir-cachorro-e-gato
-    - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
-    - [aviso] parágrafo acima de 130 palavras
 - ok | beneficios-da-grama-de-trigo-para-gatos-de-apartamento
 - REPROVADO | brinquedos-para-cachorro-que-fica-sozinho
     - [aviso] poucas fontes citadas com link (1): artigo precisa de mais fontes (meta: 3 ou mais)
@@ -48,6 +45,9 @@
     - [aviso] parágrafo acima de 130 palavras
 - ok | castracao-gratuita-e-vacina-publica-para-pets-como-achar-na-sua-cidade
     - [aviso] título com 85 caracteres (ideal até 70)
+- ok | ceia-de-natal-e-ano-novo-o-que-cachorro-e-gato-podem-comer
+    - [aviso] título com 73 caracteres (ideal até 70)
+    - [aviso] parágrafo acima de 130 palavras
 - REPROVADO | coleira-ou-peitoral-para-cachorro
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -61,9 +61,6 @@
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
     - [aviso] parágrafo acima de 130 palavras
-- ok | como-acalmar-cachorro-idoso-assustado-com-fogos-de-artificio
-    - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
-    - [aviso] título com 74 caracteres (ideal até 70)
 - ok | como-acostumar-cachorro-com-a-chegada-de-um-bebe
 - ok | como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente
     - [aviso] título com 75 caracteres (ideal até 70)
@@ -77,8 +74,6 @@
 - REPROVADO | como-acostumar-gato-e-cachorro-a-conviverem-em-paz
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
-- ok | como-acostumar-gato-filhote-a-usar-a-escova-de-dentes
-    - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
 - REPROVADO | como-acostumar-o-cachorro-a-cortar-as-unhas
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -91,10 +86,12 @@
 - REPROVADO | como-adaptar-a-rotina-de-caes-e-gatos-idosos-no-mesmo-ambiente
     - [bloqueante] link interno para página inexistente: como-organizar-a-rotina-de-alimentacao-de-cachorros-e-gatos-juntos
     - [aviso] título com 76 caracteres (ideal até 70)
+- ok | como-adaptar-cachorro-adotado-adulto-na-nova-casa
+    - [aviso] curto (896 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - ok | como-adaptar-cachorro-adotado-medroso-a-nova-rotina
 - ok | como-adaptar-cachorro-resgatado-com-medo-de-pessoas
 - ok | como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina
-    - [aviso] parágrafo acima de 130 palavras
+    - [aviso] curto (798 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - ok | como-adaptar-cachorro-resgatado-em-casa-com-criancas
     - [aviso] curto (872 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - ok | como-adotar-um-cachorro-passo-a-passo
@@ -136,14 +133,8 @@
     - [aviso] curto (744 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - ok | como-dar-banho-em-gato
 - ok | como-dar-remedio-para-gato-que-cospe
-- ok | como-enriquecer-o-ambiente-para-caes-idosos-com-mobilidade-reduzida
-    - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
-    - [aviso] título com 86 caracteres (ideal até 70)
 - ok | como-ensinar-cachorro-a-fazer-xixi-no-lugar-certo
-- REPROVADO | como-ensinar-comandos-basicos-para-adotados-adultos-resgatados
-    - [bloqueante] conteúdo raso: 638 palavras (piso interno 700; o Google não define mínimo, é bom senso de profundidade)
-    - [aviso] menos de 4 seções H2
-    - [aviso] título com 76 caracteres (ideal até 70)
+- ok | como-ensinar-comandos-basicos-para-adotados-adultos-resgatados
 - REPROVADO | como-ensinar-filhote-a-fazer-xixi-no-tapete-higienico
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -157,10 +148,6 @@
     - [bloqueante] conteúdo raso: 564 palavras (piso interno 700; o Google não define mínimo, é bom senso de profundidade)
     - [aviso] título com 72 caracteres (ideal até 70)
 - ok | como-escolher-a-melhor-fonte-de-agua-eletrica-para-gatos
-- REPROVADO | como-escolher-a-melhor-guia-e-peitoral-para-cachorro
-    - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
-    - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
-    - [aviso] parágrafo acima de 130 palavras
 - REPROVADO | como-escolher-caixa-de-transporte-para-viagem-de-aviao
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -198,10 +185,6 @@
 - REPROVADO | como-escovar-pelo-de-gato-que-nao-gosta-de-escova
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
-- ok | como-estimular-o-olfato-de-caes-idosos-dentro-de-casa
-    - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
-    - [aviso] título com 72 caracteres (ideal até 70)
-    - [aviso] parágrafo acima de 130 palavras
 - REPROVADO | como-evitar-a-obesidade-em-gatos-castrados-de-apartamento
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -232,6 +215,7 @@
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
     - [aviso] parágrafo acima de 130 palavras
+- ok | como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio
 - REPROVADO | como-fazer-o-gato-beber-mais-agua
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -312,12 +296,21 @@
     - [bloqueante] conteúdo raso: 642 palavras (piso interno 700; o Google não define mínimo, é bom senso de profundidade)
     - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] link interno para página inexistente: como-organizar-a-rotina-de-alimentacao-de-cachorros-e-gatos-todos-juntos
+- REPROVADO | como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas
+    - [aviso] curto (870 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
+    - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
+    - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
+    - [bloqueante] tema de saúde sem orientar a procurar o médico-veterinário
+    - [aviso] título com 77 caracteres (ideal até 70)
 - ok | como-planejar-espacos-verticais-seguros-para-gatos-idosos-com-artrose
     - [aviso] título com 83 caracteres (ideal até 70)
 - ok | como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato
     - [aviso] curto (887 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
     - [aviso] título com 71 caracteres (ideal até 70)
 - ok | como-preparar-a-casa-para-adotar-cachorro-medroso
+- ok | como-preparar-a-casa-para-receber-um-gato-adulto-resgatado-da-rua
+    - [aviso] curto (815 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
+    - [aviso] título com 79 caracteres (ideal até 70)
 - ok | como-preparar-um-espaco-seguro-para-adocao-de-caes-adultos-resgatados
     - [aviso] curto (873 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
     - [aviso] menos de 4 seções H2
@@ -328,6 +321,8 @@
     - [aviso] título com 78 caracteres (ideal até 70)
 - ok | como-receber-cachorro-adotado-medroso-nos-primeiros-dias
     - [aviso] parágrafo acima de 130 palavras
+- ok | como-registrar-cachorro-em-cartorio-para-comprovar-a-posse
+    - [aviso] título com 72 caracteres (ideal até 70)
 - ok | como-remover-subpelo-de-cachorro-na-epoca-de-muda
 - ok | como-saber-se-o-asfalto-esta-quente-para-passear
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
@@ -383,9 +378,7 @@
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
 - ok | gato-arranhando-o-sofa
     - [aviso] curto (878 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
-- REPROVADO | gato-miando-de-madrugada-o-que-fazer
-    - [bloqueante] conteúdo raso: 647 palavras (piso interno 700; o Google não define mínimo, é bom senso de profundidade)
-    - [bloqueante] link interno para página inexistente: adotar-um-gato-adulto-e-por-que-ele-e-mais-facil-do-que-parece
+- ok | gato-miando-de-madrugada-o-que-fazer
 - ok | gato-pode-comer-atum
     - [aviso] curto (830 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - ok | guia-para-transporte-seguro-de-pets-em-transporte-publico
@@ -437,13 +430,19 @@
     - [bloqueante] links internos insuficientes: 0 (mínimo 2)
 - ok | pinscher-temperamento-e-cuidados-da-raca-da-giselle-pet-da-luisa-sonza
     - [aviso] título com 75 caracteres (ideal até 70)
+- ok | plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa
+    - [aviso] título com 81 caracteres (ideal até 70)
+    - [aviso] parágrafo acima de 130 palavras
 - ok | plantas-toxicas-para-gatos
     - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
 - REPROVADO | pode-dar-sache-para-gato-todos-os-dias
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
-- REPROVADO | por-que-gatos-idosos-dormem-mais-do-que-o-normal
-    - [bloqueante] conteúdo raso: 666 palavras (piso interno 700; o Google não define mínimo, é bom senso de profundidade)
+- REPROVADO | poodle-toy-temperamento-e-cuidados-da-raca-da-chihiro-pet-da-bruna-marquezine
+    - [bloqueante] sem seção 'Perguntas frequentes'
+    - [bloqueante] sem seção 'Para fechar'
+    - [aviso] título com 82 caracteres (ideal até 70)
+- ok | por-que-gatos-idosos-dormem-mais-do-que-o-normal
 - REPROVADO | por-que-nao-pode-tosar-cachorro-de-pelagem-dupla
     - [bloqueante] link interno para página inexistente: como-como-remover-subpelo-de-cachorro-na-epoca-de-muda
 - ok | por-que-o-cachorro-come-grama
@@ -521,8 +520,7 @@
     - [bloqueante] tema de saúde sem orientar a procurar o médico-veterinário
     - [aviso] título com 79 caracteres (ideal até 70)
 - ok | regras-para-ter-cachorro-em-condominio-segundo-a-lei
-- REPROVADO | rotina-de-exercicios-mentais-para-caes-de-raca-gigante
-    - [bloqueante] conteúdo raso: 563 palavras (piso interno 700; o Google não define mínimo, é bom senso de profundidade)
+- ok | rotina-de-exercicios-mentais-para-caes-de-raca-gigante
 - ok | sinais-de-envelhecimento-em-gatos-senior-que-passam-despercebidos
     - [aviso] curto (839 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
     - [aviso] título com 79 caracteres (ideal até 70)
