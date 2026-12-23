@@ -1,0 +1,41 @@
+{
+  "titulo_video": "Regras de Ouro para Pets em Condomínio",
+  "gancho_3s": "Múltiplos pets em apartamento e vizinhos reclamando?",
+  "cenas": [
+    {
+      "narracao": "Quem tem mais de um pet em apartamento sabe que a convivência exige regras.",
+      "visual_busca_banco_livre": "multiple dogs in apartment interior",
+      "texto_na_tela": "Mais de um pet no apê?"
+    },
+    {
+      "narracao": "Nas áreas comuns, use guias e desça com os animais um de cada vez para evitar alvoroço.",
+      "visual_busca_banco_livre": "dog on leash walking hallway",
+      "texto_na_tela": "Guia obrigatória"
+    },
+    {
+      "narracao": "No elevador, se houver vizinhos receosos, prefira esperar o próximo.",
+      "visual_busca_banco_livre": "dog waiting elevator door",
+      "texto_na_tela": "Etiqueta no elevador"
+    },
+    {
+      "narracao": "Para evitar latidos excessivos e barulhos, invista em enriquecimento ambiental com brinquedos recheáveis.",
+      "visual_busca_banco_livre": "dog playing with interactive toy close up",
+      "texto_na_tela": "Controle o barulho"
+    },
+    {
+      "narracao": "Lembre-se sempre de respeitar o espaço alheio e consulte um profissional se houver ansiedade extrema.",
+      "visual_busca_banco_livre": "dog relaxing on rug calmly",
+      "texto_na_tela": "Respeite o espaço"
+    }
+  ],
+  "chamada_final": "Consulte o regimento do seu prédio e um veterinário em caso de dúvidas de saúde!",
+  "hashtags": [
+    "#pets",
+    "#condominio",
+    "#cachorros",
+    "#gatos",
+    "#apartamento"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nMúltiplos pets em apartamento e vizinhos reclamando?\n\n📖 Artigo completo: https://tutorialpet.com.br/regras-de-convivencia-em-condominio-pet-friendly-para-multianimais\n\n#pets #condominio #cachorros #gatos #apartamento",
+  "slug": "regras-de-convivencia-em-condominio-pet-friendly-para-multianimais"
+}
