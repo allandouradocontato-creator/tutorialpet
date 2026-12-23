@@ -1,6 +1,6 @@
-# Relatório do Curador do Blog — 23/12/2026 14:27
+# Relatório do Curador do Blog — 23/12/2026 22:25
 
-218 artigos auditados, 86 com problema bloqueante.
+220 artigos auditados, 88 com problema bloqueante.
 
 - ok | abandono-de-animal-e-crime-multa-pena-e-o-que-fazer-se-nao-puder-mais-cuidar
     - [aviso] título com 78 caracteres (ideal até 70)
@@ -64,6 +64,10 @@
 - ok | como-acostumar-cachorro-com-a-chegada-de-um-bebe
 - ok | como-acostumar-dois-gatos-adultos-a-comerem-no-mesmo-ambiente
     - [aviso] título com 75 caracteres (ideal até 70)
+- REPROVADO | como-acostumar-filhote-com-a-coleira-dentro-de-casa
+    - [aviso] curto (845 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
+    - [bloqueante] links internos insuficientes: 1 (mínimo 2)
+    - [bloqueante] link interno para página inexistente: com-com-quantos-meses-o-cachorro-pode-sair-na-rua
 - ok | como-acostumar-filhote-de-cachorro-a-usar-coleira-peitoral
     - [aviso] título com 72 caracteres (ideal até 70)
 - REPROVADO | como-acostumar-gato-adulto-com-coleira-e-passeio-externo
@@ -130,7 +134,6 @@
 - ok | como-criar-um-espaco-seguro-para-pets-idosos-com-baixa-visao
     - [aviso] título com 74 caracteres (ideal até 70)
 - ok | como-dar-banho-em-cachorro-filhote-pela-primeira-vez
-    - [aviso] curto (744 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - ok | como-dar-banho-em-gato
 - ok | como-dar-remedio-para-gato-que-cospe
 - ok | como-ensinar-cachorro-a-fazer-xixi-no-lugar-certo
@@ -391,8 +394,6 @@
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
     - [aviso] parágrafo acima de 130 palavras
 - ok | melhor-fonte-de-agua-para-gato-vale-a-pena
-    - [aviso] curto (794 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
-    - [aviso] parágrafo acima de 130 palavras
 - REPROVADO | melhores-brinquedos-interativos-para-caes-ansiosos-sozinhos
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -416,7 +417,6 @@
 - ok | o-que-fazer-quando-o-cachorro-come-muito-rapido
     - [aviso] curto (781 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - ok | o-que-fazer-quando-o-pet-come-lixo-na-rua
-    - [aviso] curto (763 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - ok | o-que-verificar-antes-de-comprar-caminha-ortopedica-para-cachorro-grande
     - [aviso] título com 86 caracteres (ideal até 70)
 - REPROVADO | o-que-verificar-ao-alugar-um-apartamento-pet-friendly-na-cidade
@@ -446,7 +446,6 @@
 - REPROVADO | por-que-nao-pode-tosar-cachorro-de-pelagem-dupla
     - [bloqueante] link interno para página inexistente: como-como-remover-subpelo-de-cachorro-na-epoca-de-muda
 - ok | por-que-o-cachorro-come-grama
-    - [aviso] curto (762 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - REPROVADO | por-que-o-gato-esconde-a-comida-na-tigela
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -519,6 +518,10 @@
 - REPROVADO | regras-de-condominio-para-animais-de-estimacao-direitos-e-deveres
     - [bloqueante] tema de saúde sem orientar a procurar o médico-veterinário
     - [aviso] título com 79 caracteres (ideal até 70)
+- REPROVADO | regras-de-convivencia-em-condominio-pet-friendly-para-multianimais
+    - [aviso] curto (806 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
+    - [bloqueante] tema de saúde sem orientar a procurar o médico-veterinário
+    - [aviso] título com 80 caracteres (ideal até 70)
 - ok | regras-para-ter-cachorro-em-condominio-segundo-a-lei
 - ok | rotina-de-exercicios-mentais-para-caes-de-raca-gigante
 - ok | sinais-de-envelhecimento-em-gatos-senior-que-passam-despercebidos

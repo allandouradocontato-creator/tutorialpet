@@ -3,7 +3,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Como dar banho em cachorro filhote pela primeira vez: guia prático",
-    "description": "Aprenda como dar banho em cachorro filhote pela primeira vez sem estresse. Guia prático com passo a passo simples para aplicar hoje mesmo.",
+    "description": "Como dar banho em cachorro filhote pela primeira vez: guia prático com dicas essenciais para acostumar seu pet sem trauma.",
     "datePublished": "2026-11-13",
     "inLanguage": "pt-BR",
     "author": {
@@ -14,8 +14,7 @@
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://tutorialpet.com.br/como-dar-banho-em-cachorro-filhote-pela-primeira-vez"
-    },
-    "image": "https://tutorialpet.com.br/imagens/como-dar-banho-em-cachorro-filhote-pela-primeira-vez.jpg"
+    }
   },
   "faq": {
     "@context": "https://schema.org",
@@ -23,10 +22,34 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Com quantos meses o filhote pode tomar o primeiro banho em casa?",
+        "name": "Pode usar secador de cabelo quente em filhotes?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Geralmente, o ideal é aguardar o término do protocolo de imunização recomendado, mas consulte sempre o médico-veterinário para avaliar a liberação exata do seu pet.  - **Posso usar secador de cabelo quente no filhote?** Não. O calor excessivo pode queimar a pele sensível do animal; use sempre a opção morna ou fria e em velocidade baixa.  - **Como evitar que entre água no ouvido do cachorro?** Coloque chumaços de algodão hidrofóbico (em formato de bolinha maior, nunca pequenos que possam sumir no canal auditivo) de leve nos ouvidos durante o banho.  - **O que fazer se o filhote ficar muito assustado?** Interrompa a água, fale com voz calma, faça carinho e ofereça um petisco. Nunca force o animal ao ponto de pânico extremo."
+          "text": "Não. O calor excessivo pode queimar a pele sensível do filhote e causar desidratação rápida. Use sempre a temperatura morna ou fria."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como evitar que entre água no ouvido do cachorro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O uso de algodão impermeável nas orelhas durante o banho é a melhor forma de proteger o canal auditivo contra infecções (otites)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso usar sabonete humano no filhote?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Nunca. O pH da pele dos cachorros é diferente do nosso, e sabonetes humanos removem a camada de proteção natural da pele do pet."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que fazer se o filhote chorar muito durante o banho?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Faça pausas, fale com tom acolhedor, ofereça petiscos e não force a barra. Se o estresse for extremo, finalize o banho rapidamente e tente novamente em outro dia."
         }
       }
     ]

@@ -2,8 +2,8 @@
   "article": {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Melhor fonte de agua para gato vale a pena: guia prático",
-    "description": "Descubra se a melhor fonte de agua para gato vale a pena. Guia prático com critérios de escolha, benefícios para a saúde e dicas reais.",
+    "headline": "Melhor fonte de água para gato vale a pena: guia prático",
+    "description": "Descubra se a melhor fonte de água para gato vale a pena, como ela estimula seu pet a beber mais e evite problemas renais comuns.",
     "datePublished": "2026-11-06",
     "inLanguage": "pt-BR",
     "author": {
@@ -14,8 +14,7 @@
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://tutorialpet.com.br/melhor-fonte-de-agua-para-gato-vale-a-pena"
-    },
-    "image": "https://tutorialpet.com.br/imagens/melhor-fonte-de-agua-para-gato-vale-a-pena.jpg"
+    }
   },
   "faq": {
     "@context": "https://schema.org",
@@ -23,10 +22,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "A água da fonte precisa ser filtrada antes de abastecer o aparelho?",
+        "name": "A fonte de água elétrica gasta muito energia?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim, usar água filtrada da sua própria casa aumenta a durabilidade do refil e garante maior pureza para o seu pet. * **Gatos podem tomar choque com esses aparelhos ligados na tomada?** Os modelos modernos operam com baixa voltagem através de fontes bivolt seguras, mas sempre compre produtos certificados pelo Inmetro. * **O motor fica ligado o dia todo ou preciso desligar à noite?** O ideal é manter o aparelho ligado ininterruptamente para garantir água fresca a qualquer hora e preservar a vida útil da bombinha. * **Quanto tempo duram os refis de carvão ativado?** Em média, os fabricantes recomendam a troca a cada trinta dias, mas isso pode variar conforme a quantidade de animais que usam o aparelho."
+          "text": "Não, a maioria das bombas utilizadas nesses aparelhos possui potência extremamente baixa, consumindo menos do que uma lâmpada comum e gerando um impacto quase imperceptível na conta de luz ao final do mês.  - **Com que frequência devo trocar a água e limpar a fonte?**     Em média, a água deve ser completada diariamente e totalmente trocada a cada dois ou três dias, fazendo a higienização completa do reservatório e da bomba para evitar o acúmulo de biofilme.  - **O filtro de carvão ativado precisa ser trocado sempre?**     Sim, o refil costuma durar em média de trinta a quarenta dias, dependendo do número de pets que utilizam o aparelho e da qualidade da água da sua região, sendo essencial substituí-lo para manter a filtragem eficiente.  - **E se faltar energia em casa, o gato fica sem água?**     A maioria das fontes elétricas retém um pequeno volume de água na própria bacia superior mesmo quando desligadas, mas é sempre prudente manter uma tigela tradicional de apoio caso ocorram quedas prolongadas de luz.  - **Posso usar qualquer água na fonte ou precisa ser filtrada?**     O ideal é abastecer o reservatório com água limpa e própria para consumo humano, o que prolonga a vida útil da bomba e garante que o seu melhor amigo receba um líquido totalmente seguro."
         }
       }
     ]

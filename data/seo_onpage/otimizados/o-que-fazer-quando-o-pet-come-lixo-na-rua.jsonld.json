@@ -3,7 +3,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "O que fazer quando o pet come lixo na rua: guia prático",
-    "description": "O que fazer quando o pet come lixo na rua: guia prático. Se eu te contar que já passei pela situação de ver meu cachorrinho dar o bote em um resto de...",
+    "description": "Saiba o que fazer quando o pet come lixo na rua com orientações práticas, riscos de intoxicação e quando procurar o médico-veterinário.",
     "datePublished": "2026-11-16",
     "inLanguage": "pt-BR",
     "author": {
@@ -14,8 +14,7 @@
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://tutorialpet.com.br/o-que-fazer-quando-o-pet-come-lixo-na-rua"
-    },
-    "image": "https://tutorialpet.com.br/imagens/o-que-fazer-quando-o-pet-come-lixo-na-rua.jpg"
+    }
   },
   "faq": {
     "@context": "https://schema.org",
@@ -23,34 +22,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "O pet pode ter diarreia depois de comer lixo?",
+        "name": "O que fazer se o cachorro comer plástico na rua?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Sim, o consumo de restos estragados costuma causar distúrbios gastrointestinais leves, mas que exigem monitoramento."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Devo deixar o pet em jejum se ele comer lixo?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Não altere a dieta sem recomendação veterinária; o jejum prolongado pode piorar o mal-estar estomacal."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Como saber se houve obstrução intestinal?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sinais como falta de apetite, abdômen rígido e dor ao toque aparecem em média de horas a dias após a ingestão."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Existe exame para confirmar intoxicação?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sim, o médico-veterinário pode solicitar exames de sangue e imagem para avaliar a gravidade do caso."
+          "text": "Remova o que sobrou da boca com cuidado e observe se há sinais de engasgo. Se houver vômito, diarreia ou falta de apetite, procure o médico-veterinário imediatamente, pois o plástico pode causar obstrução intestinal.  - **Posso dar carvão ativado por conta própria se ele comer algo tóxico?**   Não. O uso de qualquer substância para desintoxicação deve ser feito estritamente sob orientação do médico-veterinário, pois a dosagem errada ou o tipo errado de produto pode piorar o quadro.  - **Por que alguns cachorros parecem obcecados por lixo?**   Isso pode acontecer por instinto de escassez, tédio, ansiedade ou até por desbalanços nutricionais que causam apetite voraz (pica). Vale a pena investigar a saúde geral com o veterinário.  - **Como ensinar o comando \"deixa\" para evitar que ele pegue coisas no chão?**   Treine em um ambiente calmo dentro de casa usando um petisco na mão fechada, diga \"deixa\" e espere o pet se afastar. Quando ele ignorar o item, recompense-o com outro petisco diferente e mais saboroso."
         }
       }
     ]
