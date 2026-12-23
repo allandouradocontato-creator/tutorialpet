@@ -49,7 +49,7 @@ imagem_fonte: pexels
 imagem_fotografo: Erik Mclean
 imagem_fotografo_url: https://www.pexels.com/@introspectivedsgn
 imagem_url_pagina: https://www.pexels.com/photo/close-up-of-a-rottweiler-12727640/
-imagem_selecionada_em: '2026-12-19T15:33:08+00:00'
+imagem_selecionada_em: '2026-12-23T10:32:58+00:00'
 ---
 
 # Como acostumar filhote de cachorro a usar coleira peitoral: guia prático

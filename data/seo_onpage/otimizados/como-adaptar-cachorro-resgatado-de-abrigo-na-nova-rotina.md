@@ -42,10 +42,10 @@ sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina.jsonld.json
 imagem_capa: imagens/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina.jpg
 imagem_fonte: pexels
-imagem_fotografo: Suvan Chowdhury
-imagem_fotografo_url: https://www.pexels.com/@suvan-chowdhury-37305
-imagem_url_pagina: https://www.pexels.com/photo/white-medium-coat-medium-dog-144608/
-imagem_selecionada_em: '2026-12-22T17:00:34+00:00'
+imagem_fotografo: Brixiv
+imagem_fotografo_url: https://www.pexels.com/@brixiv
+imagem_url_pagina: https://www.pexels.com/photo/brown-and-white-short-coated-dog-lying-on-brown-leather-couch-6049557/
+imagem_selecionada_em: '2026-12-23T10:37:21+00:00'
 ---
 
 # Como adaptar cachorro resgatado de abrigo na nova rotina: guia prático

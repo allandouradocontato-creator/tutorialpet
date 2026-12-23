@@ -66,48 +66,15 @@
   },
   {
     "fonte": "pexels",
-    "id": 15650164,
-    "url_download": "https://images.pexels.com/photos/15650164/pexels-photo-15650164.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/cat-walking-near-pitcher-on-kitchen-desk-15650164/",
-    "fotografo": "Nam Quân Nguyễn",
-    "fotografo_url": "https://www.pexels.com/@nam-quan-nguy-n-459228913",
-    "largura": 3578,
-    "altura": 2433,
-    "query": "cute cat exploring kitchen counter alone",
+    "id": 14005287,
+    "url_download": "https://images.pexels.com/photos/14005287/pexels-photo-14005287.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-white-and-black-cat-while-standing-14005287/",
+    "fotografo": "gusat silviu",
+    "fotografo_url": "https://www.pexels.com/@modus-vivendi",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "cute cat exploring indoors isolated",
     "indice": 5,
     "arquivo": "data/visual/candidatos/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos/5.jpg"
-  },
-  {
-    "fonte": "ia-flux",
-    "id": "ia0",
-    "url_download": "",
-    "url_pagina": "https://www.tutorialpet.com.br",
-    "fotografo": "Tutorial Pet (imagem gerada por IA)",
-    "fotografo_url": "https://www.tutorialpet.com.br",
-    "query": "Professional photograph of a happy, healthy, well cared for cat, scene illustrat",
-    "indice": 6,
-    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos/6.jpg"
-  },
-  {
-    "fonte": "ia-flux",
-    "id": "ia1",
-    "url_download": "",
-    "url_pagina": "https://www.tutorialpet.com.br",
-    "fotografo": "Tutorial Pet (imagem gerada por IA)",
-    "fotografo_url": "https://www.tutorialpet.com.br",
-    "query": "Professional photograph of a happy, healthy, well cared for cat, scene illustrat",
-    "indice": 7,
-    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos/7.jpg"
-  },
-  {
-    "fonte": "ia-flux",
-    "id": "ia2",
-    "url_download": "",
-    "url_pagina": "https://www.tutorialpet.com.br",
-    "fotografo": "Tutorial Pet (imagem gerada por IA)",
-    "fotografo_url": "https://www.tutorialpet.com.br",
-    "query": "Professional photograph of a happy, healthy, well cared for cat, scene illustrat",
-    "indice": 8,
-    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos/8.jpg"
   }
 ]

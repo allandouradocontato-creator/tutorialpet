@@ -51,10 +51,10 @@ sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/castracao-gratuita-de-cachorro-e-gato-como-conseguir.jsonld.json
 imagem_capa: imagens/castracao-gratuita-de-cachorro-e-gato-como-conseguir.jpg
 imagem_fonte: pexels
-imagem_fotografo: Anna Shvets
-imagem_fotografo_url: https://www.pexels.com/@shvetsa
-imagem_url_pagina: https://www.pexels.com/photo/photo-of-a-french-bulldog-puppy-4587965/
-imagem_selecionada_em: '2026-12-19T15:31:58+00:00'
+imagem_fotografo: Clarissa   Roley
+imagem_fotografo_url: https://www.pexels.com/@clarissa-roley-139936449
+imagem_url_pagina: https://www.pexels.com/photo/puppy-on-white-20028574/
+imagem_selecionada_em: '2026-12-23T10:31:33+00:00'
 ---
 
 # Castração gratuita de cachorro e gato: como conseguir: guia prático
