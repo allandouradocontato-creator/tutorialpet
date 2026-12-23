@@ -1,14 +1,13 @@
-# Vigia de Rotinas — Dados até 2026-12-23 11:25 (Fortaleza)
-CORRIGI: 2 (reforco_blog.yml disparado run 51354544278 p/ artigo alugadas sem Fontes; 2 slugs em capas_refazer.txt p/ 2 grupos de capa repetida, push dispara capas_coerentes) | PRECISO DO ALLAN: 1 (E325/E326/E328: créditos de API do Buffer = 0; fila TikTok só até 24/12 17:20Z) | rotinas falhando: 0.
+# Vigia de Rotinas — Dados até 2026-12-23 15:25 (Fortaleza)
+CORRIGI: 1 (publicar_blog.yml falhou 14:29 F por cota Gemini 429 na capa de como-adaptar-cachorro-adotado-adulto; slug saiu de blog_aprovados; redisparado, run 51405336397 SUCCESS) | PRECISO DO ALLAN: 1 (Buffer com créditos de API 0: fila TikTok só até 24/12; E325/E326/E328) | rotinas falhando: 0.
 | rotina / engrenagem | estado | último resultado | problema | correção / idade |
 |---|---|---|---|---|
-| Triggers ativas (22) | ok | todas SUCCEEDED; só esta PENDING em curso | - | sem fire_trigger |
-| Blog | ok | 23/12 07:29 F (1 hoje, piso 1); site 200 | - | idade ~4 h; 189 páginas |
-| fabrica.yml | verde | 51146701041 success 22/12 16:16 F | - | ~19 h |
-| publicar_blog.yml | verde | 51308204721 success 23/12 07:21 F | falha 22/12 16:41 F já resolvida | ~4 h |
-| FB / IG | ok | último post 22/12; 24/12 agendado (Zernio) | 23 ímpar sem post é o certo | alerta só 25/12 após 16:15 F |
-| TikTok (Buffer) | ALERTA | 23/12: 1 enviado 10:20 F + 1 agendado 14:20 F; 24/12: 10:20 e 14:20 F; depois vazio | meta 3/dia; Buffer créditos API 0 | E325/E326/E328 abertas; Allan |
-| Posts em erro | aviso | 8 Zernio antigos (mídia/URL) | 0 Buffer em erro | não reenviar |
-| AdSense | 3 FALHA | buraco 20/11-08/12 (histórico, irreparável), capas repetidas (2 grupos), alugadas sem Fontes | reforço + capas disparados | conferir 15:19 F (E34) |
+| Triggers (ativas) | ok | todas SUCCEEDED; só esta PENDING (em curso) | - | sem fire_trigger |
+| Blog | ok | 2 publicações hoje (07:29 e 14:34 F); 189 páginas | issue #101 aberta (da falha das 14:29 F) | idade ~1 h; run verde 51405336397 |
+| fabrica.yml | verde | 51386482569 success 23/12 13:49 F | - | ~1,5 h |
+| publicar_blog.yml | verde | 51405336397 success 15:20 F | falha 51394835063 (cota Gemini) | slug reprovado volta pela reescrita da fábrica |
+| capas_coerentes / reforco_blog | verde | success 11:21 F | - | AdSense a conferir amanhã |
+| FB / IG | ok | 22/12 publicado; 24/12 agendado (Zernio) | 8 posts antigos em erro de mídia | não reenviar; 23 ímpar sem post é o certo |
+| TikTok (Buffer) | ALERTA | Buffer créditos API = 0, lista indisponível | fila só até 24/12; meta 3/dia | Allan: E326 A (agendar pela web do Buffer) |
 | Créditos ElevenLabs | sem dado | - | - | - |
-Número do dia: rotinas falhando = 0. Funciona: publicar_blog e fábrica verdes, 1 artigo/dia cumprido. Falta: 3º TikTok/dia e fila após 24/12; teste grátis: agendar pela interface web do Buffer (E326 A).
+Número do dia: rotinas falhando = 0. Funciona: blog 2 artigos hoje, fábrica verde. Falta: TikTok após 24/12; teste grátis: agendar pela interface web do Buffer.
