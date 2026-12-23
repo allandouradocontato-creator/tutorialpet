@@ -67,3 +67,12 @@ Produção própria · só carimbo da marca · Reel <= 3 min · rótulo IA se Du
 
 ### (g) Itens [N] — validar antes de gastar/automatizar
 Limite de 5 hashtags (fonte secundária, dez/2025); link na legenda IG não clicável; links externos reduzem alcance (não confirmado); clickbait (página oficial não lida); "Follow to DM"; punição por repost (imprensa); critérios de monetização de Reels; nomes dos botões do seletor de IA. Validar com Claude in Chrome nas páginas oficiais antes de decisão de alto risco.
+
+## Reforço de entrega no Instagram (23/12/2026) — garimpo do perfil @afonsomolina, conferido na fonte
+Origem: 15 reels transcritos em 23/12/2026; cada dica conferida em fonte oficial. Arquivo vivo do garimpo: data/audiencia/dicas_viralizacao_instagram.md (rotina diária até 28/12).
+1. **Rótulo de IA virou item de corte [CONFIRMADA]**: desde dez/2026 o Instagram tira das recomendações para público novo o post realista de IA (vídeo fotorrealista, voz realista, e agora também foto) publicado SEM o rótulo; perfil reincidente pode perder a elegibilidade. Todo vídeo com Duda, Natasha em avatar, avatar do Allan ou voz clonada sai com o rótulo marcado (Metricool: instagramData.isAiGenerated=true; Buffer: metadata.instagram.isAiGenerated=true). Legenda ou roteiro escrito por IA NÃO exige rótulo. Fonte: help.instagram.com/761121959519495 e anúncio do Instagram de 02/12/2026.
+2. **Envio vale mais que curtida [CONFIRMADA, Mosseri]**: tempo assistido, envios por alcance e curtidas por alcance, nessa ordem de peso para alcançar não seguidores. Jogada: a chamada padrão do Reel de utilidade é "Manda para quem…" (modelos já existem em config/estrategia_social.yaml); nunca pedir curtida.
+3. **Palavra-chave do tema na legenda, não no comentário [CONFIRMADA, Instagram]**: a busca lê a legenda. A primeira linha da legenda leva a palavra que o dono do pet digitaria na busca.
+4. **Vários posts por dia [SEM CONFIRMAÇÃO do número "45% dos recomendados têm menos de 24 h"]**: não muda a grade; só vira regra com teste próprio.
+5. **Renomear o áudio e pôr enquete no Reel [SEM CONFIRMAÇÃO de efeito no alcance]**: só existe no app do celular, não passa pelos agendadores. Fica como teste manual do Allan, não como regra.
+6. **Reel de até 7 s sem fala, com gancho no título e conteúdo na legenda [formato, coerente com tempo assistido]**: candidato a par de teste contra o Reel de 45-50 s.
