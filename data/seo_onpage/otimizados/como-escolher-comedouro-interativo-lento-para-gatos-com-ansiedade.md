@@ -2,7 +2,7 @@
 titulo: 'Como escolher comedouro interativo lento para gatos com ansiedade: guia prático'
 meta_description: 'Como escolher comedouro interativo lento para gatos com ansiedade:
   guia prático. Eu também já passei por aquela angústia de ver meu gato esvaziar o...'
-data: '2026-11-21'
+data: '2026-12-24'
 status: otimizado_seo
 slug: como-escolher-comedouro-interativo-lento-para-gatos-com-ansiedade
 termo_origem: como escolher comedouro interativo lento para gatos com ansiedade
@@ -10,7 +10,7 @@ pilar: produtos_compras
 intencao_busca: informacional
 autor: ''
 site_id: pets-tutores-iniciantes
-gerado_em: '2026-11-21T11:27:40+00:00'
+gerado_em: '2026-12-24T11:27:40+00:00'
 aviso_saude_aplicavel: false
 estrutura_abertura: direto_ao_topico
 voz: de_tutor_para_tutor
