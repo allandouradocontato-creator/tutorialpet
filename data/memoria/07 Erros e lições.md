@@ -250,3 +250,4 @@ Formato: data | erro | causa | como evitar. Consultar antes de repetir um proces
 - 21/12/2026 E316: rotinas declararam "Buffer sem upload" (E274) e deixaram o TikTok com 1 vídeo/dia; create_post aceita video.url público. Testar o agendamento real antes de declarar bloqueio.
 - 21/12/2026: temas sazonais (Natal, fogos) ficaram na fila com prazo só na nota e venceram sem publicar; o rodízio por pilar não lê nota. Tema com data vira linha E.. com prazo.
 - 22/12/2026 E327: "créditos de API do Buffer = 0" no rateLimit foi lido como bloqueio de create_post; não é (create_post com video.url público agendou normalmente). Testar o agendamento antes de declarar bloqueio (reforça E316).
+- 24/12/2026 E328: artigo reescrito da fila foi ao ar com data do rascunho antigo (2026-11-21), então "artigo novo de hoje" falhou no sitemap/schema. Rotina 1+1 confere datePublished=hoje e corrige data nas 4 fontes (rascunho, otimizados md/jsonld, aprovados) + redispara publicar_blog.
