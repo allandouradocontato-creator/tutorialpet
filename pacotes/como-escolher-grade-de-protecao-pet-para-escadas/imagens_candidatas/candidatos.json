@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 25525289,
+    "url_download": "https://images.pexels.com/photos/25525289/pexels-photo-25525289.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/puppy-on-stairs-25525289/",
+    "fotografo": "Jon Matthews",
+    "fotografo_url": "https://www.pexels.com/@jon-matthews-429152508",
+    "largura": 2500,
+    "altura": 2000,
+    "query": "dog sitting near stairs",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-escolher-grade-de-protecao-pet-para-escadas/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 4034260,
+    "url_download": "https://images.pexels.com/photos/4034260/pexels-photo-4034260.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/white-and-brown-short-coated-dog-lying-on-concrete-floor-4034260/",
+    "fotografo": "Marcelo Chagas",
+    "fotografo_url": "https://www.pexels.com/@marcelochagas",
+    "largura": 8000,
+    "altura": 5333,
+    "query": "dog sitting near stairs",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-escolher-grade-de-protecao-pet-para-escadas/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 34271238,
+    "url_download": "https://images.pexels.com/photos/34271238/pexels-photo-34271238.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/black-and-white-portrait-of-a-dog-on-steps-34271238/",
+    "fotografo": "Alexey Baikov",
+    "fotografo_url": "https://www.pexels.com/@baikoo",
+    "largura": 2981,
+    "altura": 2059,
+    "query": "dog sitting near stairs",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-escolher-grade-de-protecao-pet-para-escadas/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 19824848,
+    "url_download": "https://images.pexels.com/photos/19824848/pexels-photo-19824848.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-dog-lying-on-the-steps-in-front-of-a-house-19824848/",
+    "fotografo": "Daria Rohova",
+    "fotografo_url": "https://www.pexels.com/@daria-rohova-901305820",
+    "largura": 3000,
+    "altura": 2000,
+    "query": "dog sitting near stairs",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-escolher-grade-de-protecao-pet-para-escadas/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 6539319,
+    "url_download": "https://images.pexels.com/photos/6539319/pexels-photo-6539319.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/dog-tied-on-the-staircase-6539319/",
+    "fotografo": "Charl Durand",
+    "fotografo_url": "https://www.pexels.com/@charldurand",
+    "largura": 5443,
+    "altura": 3449,
+    "query": "dog sitting near stairs",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-escolher-grade-de-protecao-pet-para-escadas/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 40429216,
+    "url_download": "https://images.pexels.com/photos/40429216/pexels-photo-40429216.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/orange-and-white-cat-relaxing-on-granite-stairs-40429216/",
+    "fotografo": "İrfan Simsar",
+    "fotografo_url": "https://www.pexels.com/@irfansimsar",
+    "largura": 3440,
+    "altura": 2580,
+    "query": "cat near stairs indoor",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-escolher-grade-de-protecao-pet-para-escadas/5.jpg"
+  }
+]

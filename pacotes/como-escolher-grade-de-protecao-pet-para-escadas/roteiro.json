@@ -1,0 +1,47 @@
+{
+  "titulo_video": "Como escolher grade de proteção para escadas",
+  "gancho_3s": "Você já parou pra pensar que 5 centímetros evitam acidentes?",
+  "cenas": [
+    {
+      "narracao": "Você já parou pra pensar que 5 centímetros evitam acidentes?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Sua escada é um perigo?"
+    },
+    {
+      "narracao": "[thoughtful] No topo da escada, use só portões parafusados na parede, nunca os de pressão.",
+      "visual_busca_banco_livre": "dog looking down stairs close up",
+      "texto_na_tela": "Topo da escada: sempre parafusado!"
+    },
+    {
+      "narracao": "[short pause] Na base da escada, os modelos de pressão são bem práticos e não estragam a parede.",
+      "visual_busca_banco_livre": "dog sitting near stairs inside house",
+      "texto_na_tela": "Base da escada: modelo de pressão"
+    },
+    {
+      "narracao": "Meça bem o vão. A distância entre as hastes deve ter no máximo cinco centímetros.",
+      "visual_busca_banco_livre": "puppy looking through gate bars",
+      "texto_na_tela": "Espaçamento máximo de 5 cm"
+    },
+    {
+      "narracao": "[smiling] No topo, prefira portões sem soleira no chão para evitar qualquer tropeço.",
+      "visual_busca_banco_livre": "dog standing behind safety gate",
+      "texto_na_tela": "Topo: sem barra no chão"
+    },
+    {
+      "narracao": "[warmly] Pra animais mais velhos, essa barreira evita quedas graves e protege a coluna.",
+      "visual_busca_banco_livre": "senior dog lying on floor resting",
+      "texto_na_tela": "Proteção para pets idosos"
+    }
+  ],
+  "chamada_final": "Comenta aqui embaixo: o seu pet também faz isso? Eu quero saber! Aqui é a Duda, do Tutorial Pet. [warmly]",
+  "hashtags": [
+    "#segurancapet",
+    "#caesegatos",
+    "#dicapet",
+    "#cuidadoscompets"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSua escada oferece risco de queda para o seu pet? Veja como escolher a grade correta!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-escolher-grade-de-protecao-pet-para-escadas\n\n#segurancapet #caesegatos #dicapet #cuidadoscompets",
+  "slug": "como-escolher-grade-de-protecao-pet-para-escadas",
+  "molde_gancho": "abertura_pensar",
+  "cta_indice": 1
+}
