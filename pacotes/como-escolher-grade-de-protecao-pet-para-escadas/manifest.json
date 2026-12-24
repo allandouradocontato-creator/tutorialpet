@@ -1,6 +1,6 @@
 {
   "slug": "como-escolher-grade-de-protecao-pet-para-escadas",
-  "status": "aprovado",
+  "status": "agendado_parcial",
   "criado_em": "2026-12-24T10:41:17+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/como-escolher-grade-de-protecao-pet-para-escadas",
   "voz": {
@@ -26,5 +26,8 @@
     ],
     "em": "2026-12-24T10:41:59+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendamentos": {
+    "tiktok": "Buffer 6b2cffbef4651c6202f30935 em 24/12 20:20"
+  }
 }
