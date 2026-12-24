@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 144608,
+    "url_download": "https://images.pexels.com/photos/144608/pexels-photo-144608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/white-medium-coat-medium-dog-144608/",
+    "fotografo": "Suvan Chowdhury",
+    "fotografo_url": "https://www.pexels.com/@suvan-chowdhury-37305",
+    "largura": 2048,
+    "altura": 1365,
+    "query": "dog tangled fur close up",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 12503321,
+    "url_download": "https://images.pexels.com/photos/12503321/pexels-photo-12503321.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-photo-of-a-dog-sleeping-12503321/",
+    "fotografo": "Barnabas Davoti",
+    "fotografo_url": "https://www.pexels.com/@barnabas-davoti-31615494",
+    "largura": 7952,
+    "altura": 5304,
+    "query": "dog tangled fur close up",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 5840815,
+    "url_download": "https://images.pexels.com/photos/5840815/pexels-photo-5840815.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-of-a-tangled-fur-5840815/",
+    "fotografo": "kaboompics",
+    "fotografo_url": "https://www.pexels.com/@karola-g",
+    "largura": 6720,
+    "altura": 4480,
+    "query": "dog tangled fur close up",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 35698946,
+    "url_download": "https://images.pexels.com/photos/35698946/pexels-photo-35698946.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/35698946/",
+    "fotografo": "Erwin Bosman",
+    "fotografo_url": "https://www.pexels.com/@erwin-bosman-118283",
+    "largura": 8048,
+    "altura": 5368,
+    "query": "dog tangled fur close up",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 5420744,
+    "url_download": "https://images.pexels.com/photos/5420744/pexels-photo-5420744.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/nose-of-dog-5420744/",
+    "fotografo": "kaboompics",
+    "fotografo_url": "https://www.pexels.com/@karola-g",
+    "largura": 6720,
+    "altura": 4480,
+    "query": "dog tangled fur close up",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 1436139,
+    "url_download": "https://images.pexels.com/photos/1436139/pexels-photo-1436139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cream-toy-poodle-puppy-in-bathtub-1436139/",
+    "fotografo": "Benjamin Lehman",
+    "fotografo_url": "https://www.pexels.com/@benjaminlehman",
+    "largura": 5760,
+    "altura": 3840,
+    "query": "matted dog fur grooming",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/5.jpg"
+  }
+]
