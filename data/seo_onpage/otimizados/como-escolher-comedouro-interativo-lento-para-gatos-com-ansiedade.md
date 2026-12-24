@@ -17,7 +17,7 @@ voz: de_tutor_para_tutor
 coluna: Dúvida de Tutor
 assinatura: Equipe Tutorial Pet
 revisado_por_agente_04: true
-revisado_em: '2026-12-24T14:27:01+00:00'
+revisado_em: '2026-12-24T15:26:42+00:00'
 checagens_qualidade:
 - checagem: legibilidade
   severidade: aviso
@@ -33,7 +33,7 @@ checagens_qualidade:
 titulo_seo: Como escolher comedouro interativo lento para gatos com
 keyword_density: 0.0
 otimizado_por_agente_05: true
-otimizado_em: '2026-12-24T14:27:01+00:00'
+otimizado_em: '2026-12-24T15:26:42+00:00'
 checagens_seo:
 - título original (79 caracteres) excede o recomendado para <title> — gerado 'titulo_seo'
   truncado para uso na tag de página, H1 do artigo mantido intacto.
@@ -58,7 +58,7 @@ imagem_fonte: pexels
 imagem_fotografo: Helena Jankovičová Kováčová
 imagem_fotografo_url: https://www.pexels.com/@helen1
 imagem_url_pagina: https://www.pexels.com/photo/cats-playing-with-interactive-puzzle-toy-indoors-41356154/
-imagem_selecionada_em: '2026-12-24T14:27:01+00:00'
+imagem_selecionada_em: '2026-12-24T15:26:42+00:00'
 ---
 
 # Como escolher comedouro interativo lento para gatos com ansiedade: guia prático

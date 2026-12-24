@@ -17,7 +17,7 @@ voz: de_tutor_para_tutor
 coluna: Dúvida de Tutor
 assinatura: Equipe Tutorial Pet
 revisado_por_agente_04: true
-revisado_em: '2026-12-24T14:27:01+00:00'
+revisado_em: '2026-12-24T15:26:42+00:00'
 checagens_qualidade:
 - checagem: legibilidade
   severidade: aviso
