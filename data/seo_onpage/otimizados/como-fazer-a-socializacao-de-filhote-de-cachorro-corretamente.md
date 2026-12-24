@@ -62,10 +62,10 @@ sugestoes_links_internos:
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente.jsonld.json
 imagem_capa: imagens/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente.jpg
 imagem_fonte: pexels
-imagem_fotografo: JacLou- DL
-imagem_fotografo_url: https://www.pexels.com/@jaclou-dl
-imagem_url_pagina: https://www.pexels.com/photo/adorable-puppy-exploring-garden-vegetation-37936450/
-imagem_selecionada_em: '2026-12-23T14:38:10+00:00'
+imagem_fotografo: Clarissa   Roley
+imagem_fotografo_url: https://www.pexels.com/@clarissa-roley-139936449
+imagem_url_pagina: https://www.pexels.com/photo/black-puppy-dog-in-snow-20028648/
+imagem_selecionada_em: '2026-12-24T18:44:05+00:00'
 ---
 
 # Como fazer a socialização de filhote de cachorro corretamente: guia prático

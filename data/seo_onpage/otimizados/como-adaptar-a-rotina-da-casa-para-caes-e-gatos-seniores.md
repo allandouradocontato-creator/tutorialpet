@@ -11,8 +11,9 @@ site_id: pets-tutores-iniciantes
 gerado_em: '2026-10-26T19:15:24+00:00'
 aviso_saude_aplicavel: false
 titulo: Como adaptar a rotina da casa para cachorros e gatos seniores
-meta_description: Como adaptar a rotina da casa para cachorros e gatos seniores. O envelhecimento
-  dos animais de estimação acontece de forma gradual e silenciosa. Cachorros e...
+meta_description: Como adaptar a rotina da casa para cachorros e gatos seniores. O
+  envelhecimento dos animais de estimação acontece de forma gradual e silenciosa.
+  Cachorros e...
 autor: ''
 atualizado_em: '2026-10-26'
 revisao_profunda: true
@@ -44,10 +45,10 @@ sugestoes_links_internos:
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-adaptar-a-rotina-da-casa-para-caes-e-gatos-seniores.jsonld.json
 imagem_capa: imagens/como-adaptar-a-rotina-da-casa-para-caes-e-gatos-seniores.jpg
 imagem_fonte: pexels
-imagem_fotografo: Nathan J Hilton
-imagem_fotografo_url: https://www.pexels.com/@nathanjhilton
-imagem_url_pagina: https://www.pexels.com/photo/close-up-portrait-of-a-ginger-tabby-cat-32762928/
-imagem_selecionada_em: '2026-10-28T15:29:48+00:00'
+imagem_fotografo: Erwin Bosman
+imagem_fotografo_url: https://www.pexels.com/@erwin-bosman-118283
+imagem_url_pagina: https://www.pexels.com/photo/portrait-of-a-senior-long-haired-chihuahua-dog-39541343/
+imagem_selecionada_em: '2026-12-24T18:40:38+00:00'
 ---
 
 # Como adaptar a rotina da casa para cachorros e gatos seniores

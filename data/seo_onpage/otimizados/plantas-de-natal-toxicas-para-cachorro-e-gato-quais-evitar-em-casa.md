@@ -66,10 +66,10 @@ sugestoes_links_internos:
 dados_estruturados_arquivo: data/seo_onpage/otimizados/plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa.jsonld.json
 imagem_capa: imagens/plantas-de-natal-toxicas-para-cachorro-e-gato-quais-evitar-em-casa.jpg
 imagem_fonte: pexels
-imagem_fotografo: Nathan J Hilton
-imagem_fotografo_url: https://www.pexels.com/@nathanjhilton
-imagem_url_pagina: https://www.pexels.com/photo/close-up-portrait-of-a-ginger-tabby-cat-32762928/
-imagem_selecionada_em: '2026-12-22T01:37:52+00:00'
+imagem_fotografo: Nothing Ahead
+imagem_fotografo_url: https://www.pexels.com/@ian-panelo
+imagem_url_pagina: https://www.pexels.com/photo/a-kitten-sitting-in-a-flower-pot-15958815/
+imagem_selecionada_em: '2026-12-24T18:50:09+00:00'
 ---
 
 # Plantas de natal toxicas para cachorro e gato: quais evitar em casa: guia prático

@@ -46,10 +46,10 @@ sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/primeiros-30-dias-do-pet-adotado-regra-3-3-3-e-checklist.jsonld.json
 imagem_capa: imagens/primeiros-30-dias-do-pet-adotado-regra-3-3-3-e-checklist.jpg
 imagem_fonte: pexels
-imagem_fotografo: Erwin Bosman
-imagem_fotografo_url: https://www.pexels.com/@erwin-bosman-118283
-imagem_url_pagina: https://www.pexels.com/photo/adorable-fluffy-puppy-on-white-background-38959287/
-imagem_selecionada_em: '2026-12-23T14:45:38+00:00'
+imagem_fotografo: Sam Lion
+imagem_fotografo_url: https://www.pexels.com/@sam-lion
+imagem_url_pagina: https://www.pexels.com/photo/yorkshire-terrier-dogs-looking-in-different-directions-on-white-background-5731875/
+imagem_selecionada_em: '2026-12-24T18:51:23+00:00'
 imagens_corpo:
 - arquivo: imagens/primeiros-30-dias-do-pet-adotado-regra-3-3-3-e-checklist-corpo-1.jpg
   alt: primeiros 30 dias do pet adotado regra 3 3 3 e checklist

@@ -76,38 +76,5 @@
     "query": "dog resting indoors",
     "indice": 5,
     "arquivo": "data/visual/candidatos/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina/5.jpg"
-  },
-  {
-    "fonte": "ia-flux",
-    "id": "ia0",
-    "url_download": "",
-    "url_pagina": "https://www.tutorialpet.com.br",
-    "fotografo": "Tutorial Pet (imagem gerada por IA)",
-    "fotografo_url": "https://www.tutorialpet.com.br",
-    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
-    "indice": 6,
-    "arquivo": "data/visual/candidatos/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina/6.jpg"
-  },
-  {
-    "fonte": "ia-flux",
-    "id": "ia1",
-    "url_download": "",
-    "url_pagina": "https://www.tutorialpet.com.br",
-    "fotografo": "Tutorial Pet (imagem gerada por IA)",
-    "fotografo_url": "https://www.tutorialpet.com.br",
-    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
-    "indice": 7,
-    "arquivo": "data/visual/candidatos/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina/7.jpg"
-  },
-  {
-    "fonte": "ia-flux",
-    "id": "ia2",
-    "url_download": "",
-    "url_pagina": "https://www.tutorialpet.com.br",
-    "fotografo": "Tutorial Pet (imagem gerada por IA)",
-    "fotografo_url": "https://www.tutorialpet.com.br",
-    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
-    "indice": 8,
-    "arquivo": "data/visual/candidatos/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina/8.jpg"
   }
 ]
