@@ -3,7 +3,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Como planejar espaco seguro para caes e gatos em casas alugadas: guia prático",
-    "description": "Como planejar espaco seguro para caes e gatos em casas alugadas: guia prático. Alugar uma casa com animais de estimação exige o mesmo nível de...",
+    "description": "Como planejar espaco seguro para caes e gatos em casas alugadas: guia prático. Mudar para uma casa alugada com animais de estimação exige planejamento...",
     "datePublished": "2026-12-22",
     "inLanguage": "pt-BR",
     "author": {
@@ -14,8 +14,7 @@
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://tutorialpet.com.br/como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas"
-    },
-    "image": "https://tutorialpet.com.br/imagens/como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas.jpg"
+    }
   },
   "faq": {
     "@context": "https://schema.org",
@@ -23,10 +22,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "O proprietário pode proibir animais em casa alugada?",
+        "name": "Como proteger paredes e rodapés de aluguel contra mordidas de cachorro?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Em tese, a jurisprudência protege o direito à convivência com animais, desde que não tragam danos graves ao imóvel ou incômodo excessivo, mas o diálogo franco no início da locação evita conflitos contratuais desnecessários.  - **Como evitar que o gato arranhe os móveis planejados da casa alugada?**   Disponibilize arranhadores verticais e horizontais bem perto dos locais que ele costuma atacar e use sprays atrativos de catnip para direcionar o interesse dele para o lugar certo.  - **O que fazer com o cheiro de xixi em pisos de madeira ou laminados?**   Use removedores enzimáticos específicos para pets imediatamente; produtos comuns com cloro fixam o cheiro e estimulam o cachorro a repetir o erro no mesmo piso.  - **Posso instalar portas basculantes ou portões de segurança sem furar a parede?**   Sim, existem portões de pressão ajustáveis no mercado que dispensam furos na parede, sendo perfeitos para delimitar áreas em imóveis alugados."
+          "text": "Utilize barreiras físicas de acrílico ou telas de contenção presas por pressão, além de oferecer brinquedos recheados para gastar a energia que seria direcionada aos móveis.  - **Posso instalar telas de proteção em janelas de casa alugada?** Sim, mas o ideal é conversar com o proprietário ou usar estruturas com molduras de alumínio encaixadas que não danifiquem a alvenaria original.  - **O que fazer se o pet demonstrar muito estresse após a mudança?** Respeite o tempo dele, mantenha rotinas de alimentação e passeios e, se os sintomas persistirem, consulte um médico-veterinário para avaliar suporte comportamental.  - **Como evitar que o gato destrua os móveis embutidos do imóvel alugado?** Disponibilize arranhadores robustos bem perto dos locais de risco e utilize sprays atrativos nos brinquedos próprios para direcionar o comportamento."
         }
       }
     ]

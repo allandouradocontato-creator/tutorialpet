@@ -1,6 +1,6 @@
-# Relatório do Curador do Blog — 23/12/2026 22:25
+# Relatório do Curador do Blog — 24/12/2026 10:48
 
-220 artigos auditados, 88 com problema bloqueante.
+221 artigos auditados, 87 com problema bloqueante.
 
 - ok | abandono-de-animal-e-crime-multa-pena-e-o-que-fazer-se-nao-puder-mais-cuidar
     - [aviso] título com 78 caracteres (ideal até 70)
@@ -177,6 +177,7 @@
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
 - ok | como-escolher-fonte-de-agua-ideal-para-gatos-que-tem-medo
     - [aviso] título com 71 caracteres (ideal até 70)
+- ok | como-escolher-grade-de-protecao-pet-para-escadas
 - ok | como-escolher-rampa-pet-para-sofa-e-cama-alta
 - ok | como-escolher-shampoo-para-cachorro-de-pele-sensivel
     - [aviso] curto (799 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
@@ -299,11 +300,7 @@
     - [bloqueante] conteúdo raso: 642 palavras (piso interno 700; o Google não define mínimo, é bom senso de profundidade)
     - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] link interno para página inexistente: como-organizar-a-rotina-de-alimentacao-de-cachorros-e-gatos-todos-juntos
-- REPROVADO | como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas
-    - [aviso] curto (870 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
-    - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
-    - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
-    - [bloqueante] tema de saúde sem orientar a procurar o médico-veterinário
+- ok | como-planejar-espaco-seguro-para-caes-e-gatos-em-casas-alugadas
     - [aviso] título com 77 caracteres (ideal até 70)
 - ok | como-planejar-espacos-verticais-seguros-para-gatos-idosos-com-artrose
     - [aviso] título com 83 caracteres (ideal até 70)
