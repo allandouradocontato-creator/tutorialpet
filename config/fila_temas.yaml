@@ -1655,7 +1655,8 @@ temas:
   status: pendente
 - termo: quais documentos sao necessarios para viajar de onibus com cachorro
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-24'
 - termo: como evitar que gatos idosos rejeitem a nova racao senior
   pilar: alimentacao
   status: pendente
@@ -1806,4 +1807,10 @@ temas:
   status: pendente
 - termo: como lidar com ciume entre cao adulto e novo membro peludo
   pilar: comportamento
+  status: pendente
+- termo: como evitar que gatos idosos briguem porterritorio com novos moveis
+  pilar: comportamento
+  status: pendente
+- termo: como identificar sinais de estresse em caes durante viagens longas
+  pilar: utilidade_publica
   status: pendente

@@ -1,0 +1,48 @@
+{
+  "titulo_video": "Documentos obrigatórios para viajar de ônibus com cachorro",
+  "gancho_3s": "Seu cachorro precisa de documento para viajar?",
+  "cenas": [
+    {
+      "narracao": "[thoughtful] Seu cachorro precisa de documento para viajar?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Perdido com a papelada da viagem?"
+    },
+    {
+      "narracao": "[softly] Olha, segundo a ANTT, o documento principal pro embarque é o Atestado de Saúde.",
+      "visual_busca_banco_livre": "dog looking out window close up",
+      "texto_na_tela": "Atestado de saúde obrigatório"
+    },
+    {
+      "narracao": "[short pause] Ele deve ser emitido por um veterinário e vale só por uns dez dias.",
+      "visual_busca_banco_livre": "dog sitting calm indoor",
+      "texto_na_tela": "Validade de 10 dias"
+    },
+    {
+      "narracao": "Além disso, a carteira de vacinação tem que estar em dia, principalmente a antirrábica.",
+      "visual_busca_banco_livre": "dog vaccination card pet portrait",
+      "texto_na_tela": "Vacina antirrábica em dia"
+    },
+    {
+      "narracao": "Também confere o peso exigido e se a caixa de transporte é rígida e ventilada.",
+      "visual_busca_banco_livre": "dog inside transport box",
+      "texto_na_tela": "Caixa de transporte adequada"
+    },
+    {
+      "narracao": "[warmly] Na bolsinha dele, leve água, saquinhos e um tapete higiênico pro fundo da caixa.",
+      "visual_busca_banco_livre": "dog travel accessories bowl",
+      "texto_na_tela": "Itens essenciais na bolsa"
+    }
+  ],
+  "chamada_final": "[smiling] Compartilha com quem tem um pet em casa, vai ajudar muito. Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#cachorro",
+    "#viagemdeonibus",
+    "#pet",
+    "#viagemcompet",
+    "#dicaspet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nVai viajar de ônibus com seu cachorro e não sabe quais documentos levar?\n\n📖 Artigo completo: https://tutorialpet.com.br/quais-documentos-sao-necessarios-para-viajar-de-onibus-com-cachorro\n\n#cachorro #viagemdeonibus #pet #viagemcompet #dicaspet",
+  "slug": "quais-documentos-sao-necessarios-para-viajar-de-onibus-com-cachorro",
+  "molde_gancho": "abertura_problema_pet",
+  "cta_indice": 2
+}
