@@ -600,7 +600,8 @@ temas:
   status: pendente
 - termo: como escolher grade de protecao pet para escadas
   pilar: produtos_compras
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-24'
 - termo: como cortar a unha do gato em casa com seguranca
   pilar: cuidados_diarios
   status: pendente
