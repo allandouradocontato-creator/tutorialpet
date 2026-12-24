@@ -1,13 +1,13 @@
-# Vigia de Rotinas — Dados até 2026-12-24 07:25 (Fortaleza)
-CORRIGI: 3 disparos (E34: conferir 11:19) | PRECISO DO ALLAN: 0 | rotinas falhando: 0.
+# Vigia de Rotinas — Dados até 2026-12-24 11:50 (Fortaleza)
+CORRIGI: 1 (artigo do dia no ar, curl 200) | PRECISO DO ALLAN: 0 | rotinas falhando: 0.
 | rotina / engrenagem | estado | último resultado | problema | correção / idade |
 |---|---|---|---|---|
-| Triggers (15 ativas) | ok | todas SUCCEEDED; só esta PENDING (em curso) | - | sem fire_trigger necessário |
-| Blog | ATENÇÃO | 2 artigos em 23/12 (último 14:34 F); 0 hoje às 07:25 | fabrica.yml das 06:00 F não disparou (cron descartado); issue #101 aberta (corrigida, run 51405336397 verde) | dispatch fabrica.yml 10:21Z; idade do último ~17 h |
-| fabrica.yml | disparada | último verde 23/12 13:49 F (~17,5 h) | cron 06:00 F perdido | dispatch REST feito |
-| publicar_blog.yml | verde | 51405336397 success 23/12 15:20 F | - | ~16 h |
-| AdSense (auditoria) | 3 FALHA | buraco nov/dez (histórico), capa repetida (plantas-de-natal = seniores), alugadas sem Fontes | Gemini 429 na noite de 23/12 (capas e reforço não aplicaram) | dispatch capas_coerentes + reforco_blog (slug alugadas) 10:22Z |
-| FB / IG | ok | 22/12 publicado; 24/12 (par) agendado Zernio (2 posts) | 8 posts antigos em erro de mídia (nov-dez) | não reenviar; 25 ímpar vazio é o certo |
-| TikTok (Buffer) | ok | 3 agendados nas próximas 24 h (24/12 10:20 e 14:20, 25/12 10:20) | fila acaba 25/12; 4 erros antigos (conta banida, 10-13/11) | E326/E329 abertas; Operador roda 07:41 F |
+| Triggers (14 ativas) | ok | todas SUCCEEDED; só esta PENDING (em curso) | - | sem fire_trigger necessário |
+| Blog | corrigido | 7018a29 em 24/12 11:2x F; comedouro-interativo no ar (200) | publicar_blog 51577537372 (08:41 F) falhou: capa de regras-de-convivencia sem foto válida (Gemini 503/429, Cloudflare 429); issue #102 | promovi 1 aprovado com candidatas (44f0c99); run 51603610595 verde. Idade do último: 0 h |
+| fabrica.yml | verde | 51564503960 success 24/12 07:21 F | - | ~4 h |
+| publicar_blog.yml | verde | 51603610595 success 24/12 | falha das 08:41 F resolvida | 0 h |
+| AdSense (auditoria) | 2 FALHA | buraco nov/dez (histórico), capa repetida (2 artigos, 1 grupo) | capas_refazer já tem slugs (fogos, plantas, seniores) | capas_coerentes depende de cota Gemini; conferir 15:19 F |
+| FB / IG | ok | 24/12 (par) agendado Zernio; 1 agendado à frente (26/12) | 8 posts antigos em erro de mídia (nov-dez) | não reenviar; 25 ímpar vazio é o certo |
+| TikTok (Buffer) | ok | 4 agendados: 24/12 14:20 e 20:20, 25/12 10:20, 26/12 10:20 | 4 erros antigos (conta banida, 10-13/11); créditos API Buffer 0 (não bloqueia create_post, E327) | estoque cobre até 26/12 |
 | Créditos ElevenLabs | sem dado | - | - | - |
-Número do dia: rotinas falhando = 0. Funciona: publicar_blog verde, 15 rotinas SUCCEEDED, TikTok 3 em 24 h. Falta: artigo de hoje (fábrica redisparada); teste grátis: conferir 11:19 F o run da fábrica e a página no ar.
+Número do dia: rotinas falhando = 0. Funciona: fábrica verde, publicar_blog verde, TikTok 4 agendados. Falta: capas repetidas (cota Gemini); teste grátis: conferir 15:19 F o run de capas_coerentes e a auditoria.
