@@ -206,3 +206,9 @@
 1. **"Gato ou cachorro: quem acordou a casa primeiro hoje?" (enquete de 1 palavra, 25/12 manhã)** — Natal acorda todo pet cedo; resposta imediata. Risco: baixo (sem dica de saúde). Custo: nenhum (só legenda).
 2. **"Foto do pet no Natal" (convite a comentar com o nome, 26/12)** — quem comenta volta para se ver; liga com a "chamada dos nomes". Risco: médio (foto de terceiro: só pedir o nome em texto, sem repostar foto sem ok; sem menor de idade). Custo: baixo.
 3. **"Meta do pet para 2027 em 1 palavra" (carrossel estático, 30/12)** — fecha o ano com pergunta curta, aproveita a Retrospectiva de 28-30/12. Risco: baixo (sem dieta, sem alegação veterinária). Custo: baixo.
+| 2026-12-24 09:30 | Diretor de Audiência | CORTE 24/12 NEUTRO: Zernio FB 21 (+1 em 23/12, n=1), IG 10 (parado desde 09/12), TikTok sem dado (E184); terceiro 0 (só nosso link nos 2 posts de 22/12), DM novo 0 (1 não lido = restaurante); retenção IG 25 s, distribuição fraca; posts de 24/12 (pedido do nome) = 3º conteúdo com pergunta, leitura 26/12 (E331); PERDEU = trocar formato p/ carrossel/enquete; ficha 2026-12-24_audiencia_rodada.md; skills não relidas (sem decisão nova); add_repo indisponível, repo já clonado |
+
+## Ideias novas (regra 36) — 24/12/2026
+1. **"Amigo secreto do pet" (carrossel estático, 27-28/12: 1 slide, pergunta "qual presente o seu pet ganhou?" em 1 palavra)** — pós-Natal, resposta imediata; funciona sem vídeo. Risco: baixo (sem dica de saúde). Custo: baixo.
+2. **"Pet na virada: enquete de 1 palavra" (legenda, 31/12: fogos = esconde, dorme, late)** — três opções fecham a resposta num toque. Risco: médio (bem-estar: sem remédio, mandar procurar veterinário). Custo: nenhum.
+3. **"Nome do pet em 2027" (carrossel com os nomes comentados em 2026, 30/12)** — quem comentou volta para se ver; só vale se houver ≥ 3 nomes. Risco: baixo (só nome do pet). Custo: baixo.
