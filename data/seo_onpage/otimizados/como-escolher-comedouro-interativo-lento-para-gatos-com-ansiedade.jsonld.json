@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como escolher comedouro interativo lento para gatos com ansiedade: guia prático",
+    "description": "Como escolher comedouro interativo lento para gatos com ansiedade: guia prático. Eu também já passei por aquela angústia de ver meu gato esvaziar o...",
+    "datePublished": "2026-11-21",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-escolher-comedouro-interativo-lento-para-gatos-com-ansiedade",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-escolher-comedouro-interativo-lento-para-gatos-com-ansiedade"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-escolher-comedouro-interativo-lento-para-gatos-com-ansiedade.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O comedouro lento serve para ração úmida e seca?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, muitos modelos de silicone ou cerâmica aceitam ambos os tipos de alimento, mas os comedouros em formato de labirinto profundo funcionam melhor com ração seca.  - **Meu gato pode ficar bravo e parar de comer no início?**   É normal haver estranhamento. Se ele recusar, volte um passo e use petiscos muito cheirosos para criar uma associação positiva com o novo objeto.  - **Com que frequência devo lavar o comedouro interativo?**   O ideal é higienizar o acessório diariamente com água morna e sabão neutro para evitar acúmulo de gordura e bactérias.  - **Existe risco do gato machucar as unhas no comedouro?**   Se você escolher marcas de boa qualidade feitas de silicone macio ou cerâmica lisa, o risco de ferimento é praticamente nulo."
+        }
+      }
+    ]
+  }
+}
