@@ -234,3 +234,11 @@ Decisão do dia: TikTok 14:20 testa tema utilidade/regra de condomínio (cachorr
 Padrão nos 15 (amostra pequena): gato 7 posts, média 115 views e pulos 48-52% (exceto artrose 67%); cachorro 8 posts, média 64 views e pulos 58-80%. Alcance por post caiu junto com a frequência (11-13/12: 2-3 por dia, 69-171 views; 14-22/12: 1 por dia ou menos, 15-108). Em 15 Reels: 1 envio, 1 salvamento, 0 seguidor.
 A conferir: Zernio marca isAiGenerated=false nos 15 e a página web do Reel não mostra rótulo de IA; conferir no app antes de dar o rótulo como feito.
 Próximo teste (resultado em 24 h): repetir a ESTRUTURA do arranhador (gato, dor visível da casa, 35-40 s, valor na legenda, pergunta de 1 escolha) em 3 temas, 2 por dia; aprova com tempo médio >= 15 s em 2 de 3.
+
+## 24/12/2026 07:41 (Operador, leitura 24 h)
+22/12 | TikTok | gato estressa comendo | pergunta | 195 views, 6 curtidas, 1,63 s | <200: não repetir (ficou perto, mas gato segue fraco)
+22/12 | TikTok | cachorro grande/energia (repetição do campeão 741) | "brinquedo ou passeio?" | 139 views, 19 curtidas, 1,38 s, 0 compart. | <200: repetição NÃO reproduziu o campeão (leitura de 23/12 reprovada: sem >= 200 views nem compart.); não repetir o gancho
+22/12 | TikTok | plantas de Natal | "o seu pet já mexeu?" | 158 views, 18 curtidas, 1 coment., 1,96 s | <200: não repetir
+21/12 | TikTok | artrite / petiscos (fechados) | - | 143 / 143 views, 1,40 s / 2,49 s | <200
+22/12 | FB/IG | arranhador (pergunta de posição, E319) | "longe ou colado no sofá?" | FB alcance 219, 3 reações, 1 clique / IG 43 views, 25 s médio, 0 compart., 0 salvamento | teste da pergunta: NEUTRO (0 comentário de terceiro nos dois, 0 seguidor); retenção do IG boa, distribuição não
+Direção (amostra pequena): 12 TikToks seguidos entre 46 e 195 views; o 741 de 15/12 não se repetiu com o mesmo tema (139). Retenção segue 1,4-2,5 s em todos; o gargalo é o primeiro segundo, não o tema. Parciais de 23/12 (gato bebe água 82, condomínio 101) fecham amanhã.

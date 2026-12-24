@@ -353,3 +353,15 @@ ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no 
 Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
 Views 24 h+: gato estressa 22/12 10:20 TikTok 46 | resgatado treme 21/12 130 | petiscos 141 | artrite 134 (0 compart.). Sem métrica ainda (Buffer defasado): cachorro grande 22/12 14:20 (repetição do campeão), plantas de Natal 22/12 20:20. Nenhum >= 200.
 Hoje (Fortaleza): TikTok 10:20 "gato bebe água" (Buffer 6b290b94757db72e6df43522) + 14:20 "prédio pode proibir cachorro?" (6b2ba65e97ccd0c07eec72ee, pacote condomínio da media, 53 s, confirmado scheduled). FB/IG: nada (dia ímpar, certo). 24/12: FB/IG flores da ceia; TikTok 10:20 ceia, 14:20 fogos. Teto Buffer: 4 de 10.
+
+## Rodada 24/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no TikTok Studio via PC). (2) TikTok hoje 2 de 3 (10:20 ceia, 14:20 fogos); 20:20 vazio: fetch da branch media estourou o tempo de novo (60 s), sem insumo; E329 já passa 24/12 20:20 e 25/12 20:20+ ao Agendador 08:15. (3) Buffer créditos de API = 0 (create_post com URL pública segue valendo). (4) Zernio: mesmos 8 falhos antigos (mídia inacessível), não reenviados; Buffer sem erro novo. (5) add_repo indisponível; usei o clone local (main 12a1032).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | 0 (+1 em 23/12) |
+| Instagram | 10 (162 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
+Views 24 h+ (Buffer, sync 24/12 02:45): gato estressa 22/12 10:20 195 (6 curtidas, 1,63 s) | cachorro grande 22/12 14:20 (repetição do campeão 741) 139 (19 curtidas, 1,38 s, 0 compart.) | plantas de Natal 22/12 20:20 158 (18 curtidas, 1 coment., 1,96 s) | artrite 21/12 143 (1,4 s) | petiscos 21/12 143 (2,49 s). Parcial (~14-18 h): gato bebe água 23/12 82 (2,26 s) | prédio/condomínio 23/12 101 (1,82 s). Nenhum >= 200.
+FB/IG 22/12 (teste da pergunta, E319): FB 240 impressões, 219 alcance, 3 reações, 1 clique, único comentário é o NOSSO link; IG 43 views, alcance 32, 25 s de tempo médio, único comentário é o NOSSO link; 0 seguidor novo (FB +1 só em 23/12, sem relação provada). Comentário de terceiro: 0 nos dois.
+Fila: TikTok 24/12 10:20 ceia (6b2a5c3d4922e6db9381d8f9), 14:20 fogos (6b2af868a30292cd83285f3c), 25/12 10:20 aluguel com pet (6b2c1e3d19ced2050a66c4c5); FB/IG 24/12 flores da ceia (Zernio 6b297bb8.../6b297bba...). Teto Buffer: 3 de 10.
