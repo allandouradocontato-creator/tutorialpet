@@ -1,3 +1,2 @@
 # slugs reprovados pelo editor de qualidade (04). Formato: <slug> <tentativas de reescrita automática>.
 # Regra (22/10/2026): reprovado NUNCA volta para blog_aprovados.txt sem passar pela reescrita; 3 tentativas e vira pendência humana.
-o-que-colocar-no-tapete-de-lamber-para-cachorro 0
