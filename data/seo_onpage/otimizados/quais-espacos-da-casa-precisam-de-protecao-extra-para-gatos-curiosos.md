@@ -50,10 +50,10 @@ sugestoes_links_internos: []
 dados_estruturados_arquivo: data/seo_onpage/otimizados/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos.jsonld.json
 imagem_capa: imagens/quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos.jpg
 imagem_fonte: pexels
-imagem_fotografo: Swapnil Kulkarni
-imagem_fotografo_url: https://www.pexels.com/@majjatantu
-imagem_url_pagina: https://www.pexels.com/photo/close-up-photo-a-kitten-8860939/
-imagem_selecionada_em: '2026-12-24T18:52:32+00:00'
+imagem_fotografo: 大 董
+imagem_fotografo_url: https://www.pexels.com/@724211268
+imagem_url_pagina: https://www.pexels.com/photo/adorable-ginger-kitten-with-white-cat-indoors-34389853/
+imagem_selecionada_em: '2026-12-25T22:54:04+00:00'
 ---
 
 # Quais espaços da casa precisam de proteção extra para gatos curiosos: guia prático

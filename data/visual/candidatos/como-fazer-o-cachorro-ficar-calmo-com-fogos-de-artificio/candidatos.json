@@ -66,15 +66,48 @@
   },
   {
     "fonte": "pexels",
-    "id": 24595746,
-    "url_download": "https://images.pexels.com/photos/24595746/pexels-photo-24595746.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/portrait-of-a-cute-looking-puppy-in-the-daylight-24595746/",
-    "fotografo": "William Prado",
-    "fotografo_url": "https://www.pexels.com/@william-prado-1302103031",
-    "largura": 2880,
-    "altura": 1920,
-    "query": "dog shivering in fear indoor",
+    "id": 36688830,
+    "url_download": "https://images.pexels.com/photos/36688830/pexels-photo-36688830.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/golden-retriever-playing-on-kolobrzeg-beach-36688830/",
+    "fotografo": "Michał Robak",
+    "fotografo_url": "https://www.pexels.com/@michalrobak",
+    "largura": 7008,
+    "altura": 4672,
+    "query": "shaking dog alone indoors",
     "indice": 5,
     "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio/5.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia0",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 6,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio/6.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia1",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 7,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio/7.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia2",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 8,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio/8.jpg"
   }
 ]

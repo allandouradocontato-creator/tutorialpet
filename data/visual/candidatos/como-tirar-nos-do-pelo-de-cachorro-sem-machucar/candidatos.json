@@ -66,15 +66,48 @@
   },
   {
     "fonte": "pexels",
-    "id": 1436139,
-    "url_download": "https://images.pexels.com/photos/1436139/pexels-photo-1436139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/cream-toy-poodle-puppy-in-bathtub-1436139/",
-    "fotografo": "Benjamin Lehman",
-    "fotografo_url": "https://www.pexels.com/@benjaminlehman",
-    "largura": 5760,
-    "altura": 3840,
-    "query": "matted dog fur grooming",
+    "id": 8498543,
+    "url_download": "https://images.pexels.com/photos/8498543/pexels-photo-8498543.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-person-brushing-the-dog-s-fur-8498543/",
+    "fotografo": "Yaroslav Shuraev",
+    "fotografo_url": "https://www.pexels.com/@yaroslav-shuraev",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "matted dog hair grooming",
     "indice": 5,
     "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/5.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia0",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 6,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/6.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia1",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 7,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/7.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia2",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 8,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/8.jpg"
   }
 ]

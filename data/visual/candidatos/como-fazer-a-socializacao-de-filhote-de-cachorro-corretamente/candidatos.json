@@ -66,15 +66,48 @@
   },
   {
     "fonte": "pexels",
-    "id": 33334460,
-    "url_download": "https://images.pexels.com/photos/33334460/pexels-photo-33334460.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/adorable-cream-chihuahua-puppy-studio-portrait-33334460/",
-    "fotografo": "Clarissa   Roley",
-    "fotografo_url": "https://www.pexels.com/@clarissa-roley-139936449",
-    "largura": 6000,
-    "altura": 4000,
-    "query": "playful puppy closeup studio shot",
+    "id": 19781200,
+    "url_download": "https://images.pexels.com/photos/19781200/pexels-photo-19781200.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cute-labrador-puppy-19781200/",
+    "fotografo": "Sohani Kamat",
+    "fotografo_url": "https://www.pexels.com/@sohanikamat",
+    "largura": 5861,
+    "altura": 3907,
+    "query": "golden retriever puppy studio shot",
     "indice": 5,
     "arquivo": "data/visual/candidatos/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente/5.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia0",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 6,
+    "arquivo": "data/visual/candidatos/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente/6.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia1",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 7,
+    "arquivo": "data/visual/candidatos/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente/7.jpg"
+  },
+  {
+    "fonte": "ia-flux",
+    "id": "ia2",
+    "url_download": "",
+    "url_pagina": "https://www.tutorialpet.com.br",
+    "fotografo": "Tutorial Pet (imagem gerada por IA)",
+    "fotografo_url": "https://www.tutorialpet.com.br",
+    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
+    "indice": 8,
+    "arquivo": "data/visual/candidatos/como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente/8.jpg"
   }
 ]
