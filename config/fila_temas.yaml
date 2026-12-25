@@ -563,7 +563,8 @@ temas:
   status: pendente
 - termo: o que colocar no tapete de lamber para cachorro
   pilar: alimentacao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-25'
 - termo: como tirar nós dos pelos de cachorro sem tosar
   pilar: cuidados_diarios
   status: pendente
@@ -1813,5 +1814,11 @@ temas:
   pilar: comportamento
   status: pendente
 - termo: como identificar sinais de estresse em caes durante viagens longas
+  pilar: utilidade_publica
+  status: pendente
+- termo: como plantar graminha para gato em apartamento passo a passo
+  pilar: alimentacao
+  status: pendente
+- termo: como tirar o rga e registrar pet na prefeitura
   pilar: utilidade_publica
   status: pendente
