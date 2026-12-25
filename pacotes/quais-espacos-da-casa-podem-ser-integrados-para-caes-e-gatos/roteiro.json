@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como integrar a casa para cães e gatos em paz",
+  "gancho_3s": "3 coisas que ninguém te conta sobre cães e gatos.",
+  "cenas": [
+    {
+      "narracao": "3 coisas que ninguém te conta sobre cães e gatos.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Cachorro e gato brigam na sala?"
+    },
+    {
+      "narracao": "[warmly] Unir o espaço do cachorro e do gato na sala pede zonas bem separadas.",
+      "visual_busca_banco_livre": "dog resting living room",
+      "texto_na_tela": "Zonas distintas na sala"
+    },
+    {
+      "narracao": "[thoughtful] O cachorro quer a caminha no chão, mas o gato prefere lugares altos.",
+      "visual_busca_banco_livre": "cat sitting high shelf looking down",
+      "texto_na_tela": "Cachorro no chão, gato no alto"
+    },
+    {
+      "narracao": "[softly] Na cozinha, evite juntar os potes de ração no mesmo nível.",
+      "visual_busca_banco_livre": "dog eating food bowl close up",
+      "texto_na_tela": "Nada de potes juntos"
+    },
+    {
+      "narracao": "[short pause] Deixe o comedouro do cachorro embaixo e a tigela do gato no alto.",
+      "visual_busca_banco_livre": "cat eating from elevated bowl",
+      "texto_na_tela": "Comedouro do gato alto"
+    },
+    {
+      "narracao": "[smiling] Cuide para que os corredores fiquem livres e seguros.",
+      "visual_busca_banco_livre": "cat walking hallway floor",
+      "texto_na_tela": "Corredores livres"
+    },
+    {
+      "narracao": "[thoughtful] Se rolar muito estresse ou briga por espaço, vale falar com um veterinário.",
+      "visual_busca_banco_livre": "dog looking around alert",
+      "texto_na_tela": "Procure o veterinário"
+    }
+  ],
+  "chamada_final": "[warmly] Manda pra aquele amigo que acabou de ganhar um pet. Ele vai agradecer! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#caesegatos",
+    "#gatosincriveis",
+    "#cachorrosfofos",
+    "#bemestarpet",
+    "#dicapet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nDescubra como integrar a casa para cães e gatos viverem em paz!\n\n📖 Artigo completo: https://tutorialpet.com.br/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos\n\n#caesegatos #gatosincriveis #cachorrosfofos #bemestarpet #dicapet",
+  "slug": "quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos",
+  "molde_gancho": "abertura_lista_ninguem_conta",
+  "cta_indice": 5
+}
