@@ -2,7 +2,7 @@
 titulo: 'Como tirar nós do pelo de cachorro sem machucar: guia prático'
 meta_description: Aprenda como tirar nós do pelo de cachorro sem machucar a pele.
   Guia prático com passo a passo seguro para o seu melhor amigo.
-data: '2026-12-24'
+data: '2026-12-25'
 status: aprovado_qualidade
 slug: como-tirar-nos-do-pelo-de-cachorro-sem-machucar
 termo_origem: como tirar nós do pelo de cachorro sem machucar
