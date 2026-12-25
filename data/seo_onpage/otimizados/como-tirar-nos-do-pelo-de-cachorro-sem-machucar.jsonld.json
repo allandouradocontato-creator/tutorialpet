@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como tirar nós do pelo de cachorro sem machucar: guia prático",
+    "description": "Aprenda como tirar nós do pelo de cachorro sem machucar a pele. Guia prático com passo a passo seguro para o seu melhor amigo.",
+    "datePublished": "2026-12-24",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-tirar-nos-do-pelo-de-cachorro-sem-machucar",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-tirar-nos-do-pelo-de-cachorro-sem-machucar"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-tirar-nos-do-pelo-de-cachorro-sem-machucar.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Posso usar tesoura comum para cortar os nós do meu cachorro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não é recomendado, a menos que você tenha muita experiência e utilize uma tesoura com ponta arredondada. A pele do cachorro sobe facilmente entre os nós e o risco de cortes profundos é alto. Dê preferência a pentes ou cortadores de nós específicos.  * **Meu cachorro chora e morde quando tento tirar um nó. O que fazer?** Isso indica que o nó está puxando a pele e causando dor real, ou que o pet já associa a escovação a uma experiência ruim. Pare imediatamente, ofereça um petisco saboroso para quebrar a tensão e tente novamente mais tarde, em partes menores, ou procure um profissional de banho e tosa.  * **Com que frequência devo escovar o cachorro para evitar nós?** Cachorros de pelagem longa ou cacheada precisam de escovação diária. Já os de pelo curto podem ser escovados em média duas a três vezes por semana, mas confirme sempre a frequência ideal com o médico-veterinário do seu pet.  * **Molhar o nó ajuda a retirá-lo?** Geralmente não. Se o pelo estiver embolado e você molhar sem antes desembaraçar, a água faz as fibras incharem e o nó aperta ainda mais, virando um verdadeiro feltro difícil de remover. Use apenas fluidos desembaraçadores secos ou específicos para essa finalidade."
+        }
+      }
+    ]
+  }
+}
