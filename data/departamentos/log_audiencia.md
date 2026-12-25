@@ -212,3 +212,9 @@
 1. **"Amigo secreto do pet" (carrossel estático, 27-28/12: 1 slide, pergunta "qual presente o seu pet ganhou?" em 1 palavra)** — pós-Natal, resposta imediata; funciona sem vídeo. Risco: baixo (sem dica de saúde). Custo: baixo.
 2. **"Pet na virada: enquete de 1 palavra" (legenda, 31/12: fogos = esconde, dorme, late)** — três opções fecham a resposta num toque. Risco: médio (bem-estar: sem remédio, mandar procurar veterinário). Custo: nenhum.
 3. **"Nome do pet em 2027" (carrossel com os nomes comentados em 2026, 30/12)** — quem comentou volta para se ver; só vale se houver ≥ 3 nomes. Risco: baixo (só nome do pet). Custo: baixo.
+| 2026-12-25 09:30 | Diretor de Audiência | SEM MUDANÇA (NEUTRO): Zernio 25/12 ~09:20: FB 21 (parado desde 23/12), IG 10 (parado desde 09/12), TikTok sem dado (E184); comentário de terceiro 0 (os 2 posts de 24/12, pedido do nome do pet, só têm o link da própria página), DM novo 0 (1 não lido = restaurante, divulgação); ficha 2026-12-24_audiencia_rodada.md mantida, leitura oficial 26/12 (E331: PERDEU = carrossel/enquete de 1 palavra); sem linha E nova, sem pedido ao Allan; gargalo de produção TikTok segue em E334/E335 (Agendador/PC); add_repo indisponível, repo já clonado |
+
+## Ideias novas (regra 36) — 25/12/2026
+1. **"Fim de ano com o pet: o que ele mais odeia?" (carrossel estático, 29/12, 3 opções de 1 palavra: banho, escova, unha)** — todo tutor tem resposta na ponta da língua. Risco: baixo (sem dica de saúde; só pedir a opção). Custo: baixo.
+2. **"Quem manda na casa: o pet ou você?" (enquete de legenda, 27/12)** — humor leve que convida resposta de 1 palavra e marcação de amigo. Risco: baixo. Custo: nenhum.
+3. **"Pet no primeiro dia de 2027" (Reel de fotos de banco livre, 01/01, pergunta: o seu acorda cedo ou dorme até tarde?)** — sazonal, resposta imediata. Risco: baixo (sem menor de idade, sem alegação veterinária). Custo: baixo.
