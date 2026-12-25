@@ -242,3 +242,10 @@ Próximo teste (resultado em 24 h): repetir a ESTRUTURA do arranhador (gato, dor
 21/12 | TikTok | artrite / petiscos (fechados) | - | 143 / 143 views, 1,40 s / 2,49 s | <200
 22/12 | FB/IG | arranhador (pergunta de posição, E319) | "longe ou colado no sofá?" | FB alcance 219, 3 reações, 1 clique / IG 43 views, 25 s médio, 0 compart., 0 salvamento | teste da pergunta: NEUTRO (0 comentário de terceiro nos dois, 0 seguidor); retenção do IG boa, distribuição não
 Direção (amostra pequena): 12 TikToks seguidos entre 46 e 195 views; o 741 de 15/12 não se repetiu com o mesmo tema (139). Retenção segue 1,4-2,5 s em todos; o gargalo é o primeiro segundo, não o tema. Parciais de 23/12 (gato bebe água 82, condomínio 101) fecham amanhã.
+
+## 25/12/2026 07:41 (Operador, leitura 24 h)
+23/12 | TikTok | gato bebe água | "quantas vezes no pote?" | 89 views, 0 comentário, 0 compart., 2,2 s | <200: não repetir; gato segue o mais fraco
+23/12 | TikTok | prédio pode proibir cachorro? (condomínio, 53 s) | "apartamento ou casa?" | 111 views, 0 compart., 1,73 s | <200: não repetir o gancho
+24/12 | TikTok | ceia / fogos / escada | - | métrica ainda 0 no Buffer (sync de 24/12 19:17, <24 h) | ler em 26/12
+Direção (amostra pequena): 14 TikToks seguidos entre 46 e 195 views (só o de 15/12, 741, passou de 200); tempo médio 1,4-2,5 s em todos. FB 21 e IG 10 sem ganho (IG 10 desde 09/12).
+Decisão do dia: sem insumo seguro para vídeo novo (ver execucao.md E335); nenhum gancho já reprovado volta; E331 (leitura dos posts FB/IG de 24/12) fica para 26/12.
