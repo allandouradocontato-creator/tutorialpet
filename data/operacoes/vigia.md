@@ -1,13 +1,14 @@
-# Vigia de Rotinas — Dados até 2026-12-25 07:25 (Fortaleza)
-CORRIGI: 0 (1 disparo pendente de conferência, E34) | PRECISO DO ALLAN: 0 | rotinas falhando: 0.
-| rotina / engrenagem | estado | último resultado | problema | correção / idade |
+# Vigia de Rotinas — Dados até 2026-12-25 11:20 (Fortaleza)
+Número do dia: rotinas falhando/suspensas = 0 (Vigia 14:19Z está PENDING = esta rodada). 26 rotinas desligadas desde 22/10 por decisão (ver 17 Retomada).
+| item | estado | último run / idade | problema | correção |
 |---|---|---|---|---|
-| Triggers (14 ativas) | ok | todas SUCCEEDED; só esta PENDING (em curso) | - | sem fire_trigger necessário |
-| Blog | 0 artigos hoje (07:25 F) | último no ar: comedouro-interativo 24/12 (curl 200 na home) | cron 06:07 F da fabrica não rodou (2º dia seguido); issues #101/#102 ainda abertas (históricas) | dispatch fabrica.yml run 51769830178 (queued 07:22 F); conferir 11:19 F; idade ~20 h (<30 h) |
-| fabrica.yml | disparada | última verde 24/12 16:17 F (push) | cron perdido | run 51769830178 queued; idade última verde ~15 h |
-| publicar_blog.yml | verde | 51613823668 success 24/12 12:22 F | - | ~19 h |
-| AdSense (auditoria) | 1 FALHA | buraco nov/dez (histórico, não corrigível) | capas repetidas sumiram da lista | seguir 1 artigo/dia |
-| FB / IG | ok | Zernio: 1 agendado à frente (dia par 26/12) | 8 posts antigos em erro de mídia | 25 ímpar vazio é o certo (adendo 20/12) |
-| TikTok (Buffer) | ok | 4 agendados: 25/12 10:20, 26, 27, 28 | 4 erros antigos (conta banida, nov); créditos API 0 não bloqueia (E327) | estoque cobre até 28/12 |
-| Créditos ElevenLabs | sem dado | - | - | - |
-Número do dia: rotinas falhando = 0. Funciona: TikTok com 4 dias de estoque, publicar_blog verde. Falta: artigo de hoje (fábrica em fila); teste grátis: se o cron 06:07 F falhar de novo amanhã, mover o slot para minuto fora de :07.
+| Rotinas ativas (14) | ok | todas SUCCEEDED | nenhuma vencida | — |
+| fabrica.yml | verde | 25/12 07:22 F (dispatch 51769830178) | cron 06:07 F perdido de novo; rascunho do dia saiu 07:30 F sem aprovação | rascunho promovido (abaixo) |
+| publicar_blog.yml | rodando | run 51798789734 disparado 11:20 F por push | 24/12 11:41Z falhou (issue #102 aberta) | aguardar run; conferir 15:19 F (E34) |
+| Blog (idade) | 0 artigo hoje às 11:20; último no ar 24/12 15:26 UTC (~20 h) | — | abaixo do piso 1/dia | promovi `o-que-colocar-no-tapete-de-lamber-para-cachorro 0` (commit fc2a7ec) |
+| Issues abertas | #101, #102 (blog não publicou 23 e 24/12), #103 SAUDE | — | #103 = 0 artigo hoje | fecham quando o artigo sair |
+| FB/IG (Zernio) | ok | últimos publicados 24/12; 1 agendado dia par 26/12 | 28/12 sem pacote v2 | ímpar vazio é o certo (adendo 20/12); 8 erros antigos de mídia (nov/dez) |
+| TikTok (Buffer) | atenção | agendados 26, 27 e 28/12 | hoje 25/12 sem post agendado; 4 erros antigos (conta banida, nov) | sem pacote v2 aprovado; Agendador roda 12:15 F |
+| Créditos ElevenLabs | sem dado | — | — | — |
+| AdSense | 1 FALHA | buraco nov/dez (histórico) | não corrigível | seguir 1 artigo/dia |
+Funciona: fábrica verde, estoque TikTok até 28/12, FB/IG até 26/12. Falta: pacote padrao_post_v2 aprovado para 28/12 e TikTok 29/12+; teste grátis: mover cron da fábrica do minuto :07 para fora do pico.
