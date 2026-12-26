@@ -1,6 +1,6 @@
-# Relatório do Curador do Blog — 24/12/2026 10:48
+# Relatório do Curador do Blog — 26/12/2026 14:31
 
-221 artigos auditados, 87 com problema bloqueante.
+226 artigos auditados, 89 com problema bloqueante.
 
 - ok | abandono-de-animal-e-crime-multa-pena-e-o-que-fazer-se-nao-puder-mais-cuidar
     - [aviso] título com 78 caracteres (ideal até 70)
@@ -180,7 +180,6 @@
 - ok | como-escolher-grade-de-protecao-pet-para-escadas
 - ok | como-escolher-rampa-pet-para-sofa-e-cama-alta
 - ok | como-escolher-shampoo-para-cachorro-de-pele-sensivel
-    - [aviso] curto (799 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
 - REPROVADO | como-escolher-tapete-higienico-lavavel-para-cachorro-em-apartamento
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -198,9 +197,7 @@
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
 - ok | como-evitar-choque-termico-em-cachorros-nos-dias-quentes
     - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
-- REPROVADO | como-evitar-que-gatos-idosos-percam-peso-na-velhice
-    - [aviso] curto (805 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
-    - [bloqueante] link interno para página inexistente: sinais-de-envelhecimento-gatos-senior-que-passam-despercebidos
+- ok | como-evitar-que-gatos-idosos-percam-peso-na-velhice
 - ok | como-evitar-que-o-filhote-chore-a-noite
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
 - ok | como-fazer-a-socializacao-de-filhote-de-cachorro-corretamente
@@ -220,6 +217,7 @@
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
     - [aviso] parágrafo acima de 130 palavras
 - ok | como-fazer-o-cachorro-ficar-calmo-com-fogos-de-artificio
+- ok | como-fazer-o-cachorro-parar-de-latir-para-campainha
 - REPROVADO | como-fazer-o-gato-beber-mais-agua
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -341,6 +339,9 @@
 - REPROVADO | como-tirar-cheiro-de-xixi-de-cachorro-do-quintal
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
+- REPROVADO | como-tirar-nos-do-pelo-de-cachorro-sem-machucar
+    - [bloqueante] links internos insuficientes: 1 (mínimo 2)
+    - [bloqueante] link interno para página inexistente: como-manter-a-pelagem-de-cachorros-senior-livre-de-nos-sem-estresse
 - REPROVADO | como-tirar-pelo-de-cachorro-do-sofa-e-da-roupa
     - [aviso] curto (840 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
     - [bloqueante] link interno para página inexistente: como-como-remover-subpelo-de-cachorro-na-epoca-de-muda
@@ -401,6 +402,8 @@
     - [aviso] poucas fontes citadas com link (2): artigo precisa de mais fontes (meta: 3 ou mais)
     - [aviso] título com 76 caracteres (ideal até 70)
     - [aviso] parágrafo acima de 130 palavras
+- REPROVADO | o-que-colocar-no-tapete-de-lamber-para-cachorro
+    - [bloqueante] tema de saúde sem orientar a procurar o médico-veterinário
 - REPROVADO | o-que-comprar-antes-de-adotar-um-gatinho
     - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
     - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
@@ -464,6 +467,13 @@
 - ok | quais-cuidados-ter-ao-viajar-de-onibus-com-caes-e-gatos
 - ok | quais-documentos-levar-para-viajar-de-onibus-com-caes-e-gatos
     - [aviso] título com 75 caracteres (ideal até 70)
+- ok | quais-documentos-sao-necessarios-para-viajar-de-onibus-com-cachorro
+    - [aviso] título com 81 caracteres (ideal até 70)
+- REPROVADO | quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos
+    - [aviso] curto (851 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
+    - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
+    - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
+    - [aviso] título com 74 caracteres (ideal até 70)
 - ok | quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos
     - [aviso] título com 82 caracteres (ideal até 70)
 - ok | quais-frutas-cachorro-pode-comer-no-verao-com-seguranca

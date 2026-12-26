@@ -3,7 +3,7 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Como evitar que gatos idosos percam peso na velhice: guia prático",
-    "description": "Descubra como evitar que gatos idosos percam peso na velhice com um guia prático, dicas de cardápio e cuidados essenciais no dia a dia.",
+    "description": "Veja como evitar que gatos idosos percam peso na velhice com ajustes de calorias, textura da comida, comedouros adequados e acompanhamento.",
     "datePublished": "2026-12-08",
     "inLanguage": "pt-BR",
     "author": {
@@ -14,8 +14,7 @@
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://tutorialpet.com.br/como-evitar-que-gatos-idosos-percam-peso-na-velhice"
-    },
-    "image": "https://tutorialpet.com.br/imagens/como-evitar-que-gatos-idosos-percam-peso-na-velhice.jpg"
+    }
   },
   "faq": {
     "@context": "https://schema.org",
@@ -23,10 +22,34 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Todo gato idoso vai ficar magrinho na velhice?",
+        "name": "É normal o gato perder um pouco de peso quando fica velho?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Não necessariamente. Embora seja comum perder massa muscular, a magreza excessiva não deve ser tratada como algo natural da idade sem investigação.  * **Posso dar comida caseira para engordar meu gato idoso?** Apenas com orientação veterinária rigorosa. A comidinha caseira precisa ser balanceada para não sobrecarregar os rins, que já costumam estar sensíveis nessa fase.  * **Com que frequência devo pesar meu gato idoso?** O ideal é fazer uma pesagem em casa ou na clínica a cada mês para notar qualquer variação antes que ela se torne visível a olho nu.  * **O que fazer se o gato recusar completamente a ração?** Procure um médico-veterinário imediatamente. A recusa total de alimentos por mais de 24 horas pode causar problemas graves no fígado dos felinos."
+          "text": "Não é considerado saudável. Embora haja perda gradual de massa muscular decorrente da idade (sarcopenia), quedas rápidas ou visíveis na balança apontam para digestão deficiente, problemas renais, dentários, hormonais ou dor crônica."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quantas vezes por dia devo alimentar um gato idoso?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O ideal costuma ser entre 4 e 6 pequenas refeições por dia. Porções menores facilitam a digestão, mantêm o alimento sempre fresco e aromático e evitam sobrecarga no estômago sensível do animal sênior."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso dar suplementos calóricos por conta própria para o gato engordar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. Suplementos concentrados em gordura ou fósforo podem sobrecarregar o fígado ou acelerar lesões renais comuns na velhice felina. Qualquer suplemento deve ser orientado por um médico-veterinário após exames de rotina."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como saber se o gato está muito magro debaixo dos pelos longos?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Passe as mãos suavemente pelas laterais do corpo: se as costelas, ossos do quadril e vértebras da coluna estiverem excessivamente proeminentes e sem uma fina camada de gordura protetora, o felino está abaixo do peso ideal."
         }
       }
     ]
