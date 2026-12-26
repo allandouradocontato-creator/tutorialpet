@@ -1,0 +1,40 @@
+{
+  "titulo_video": "Como Fazer o Cachorro Parar de Latir para a Campainha",
+  "gancho_3s": "A campainha toca e seu cachorro surta correndo e latindo para a porta?",
+  "cenas": [
+    {
+      "narracao": "A campainha toca e seu cachorro surta correndo e latindo para a porta?",
+      "visual_busca_banco_livre": "dog barking alert door looking",
+      "texto_na_tela": "Seu cão surta com a campainha?"
+    },
+    {
+      "narracao": "Gritar 'não' só faz ele achar que você está latindo junto e aumentar a euforia.",
+      "visual_busca_banco_livre": "excited dog barking indoor",
+      "texto_na_tela": "Não grite com ele!"
+    },
+    {
+      "narracao": "Primeiro, grave o som no celular e toque bem baixinho, dando petiscos enquanto ele relaxa.",
+      "visual_busca_banco_livre": "dog eating treats floor calm",
+      "texto_na_tela": "Dessensibilize o som"
+    },
+    {
+      "narracao": "Depois, ensine o comando para ele ir até a caminha dele, longe da entrada.",
+      "visual_busca_banco_livre": "dog walking to dog bed lying down",
+      "texto_na_tela": "Ensine o comando 'caminha'"
+    },
+    {
+      "narracao": "Por fim, toque o áudio e mande o pet para o lugar, entregando um brinquedo recheado.",
+      "visual_busca_banco_livre": "dog lying on bed chewing toy",
+      "texto_na_tela": "Campainha = ir para o lugar"
+    }
+  ],
+  "chamada_final": "Salve este vídeo e comece esse treino com paciência hoje mesmo!",
+  "hashtags": [
+    "#adestramentocanino",
+    "#comportamentocanino",
+    "#dicaspet",
+    "#caes"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nA campainha toca e seu cachorro surta correndo e latindo para a porta?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-fazer-o-cachorro-parar-de-latir-para-campainha\n\n#adestramentocanino #comportamentocanino #dicaspet #caes",
+  "slug": "como-fazer-o-cachorro-parar-de-latir-para-campainha"
+}

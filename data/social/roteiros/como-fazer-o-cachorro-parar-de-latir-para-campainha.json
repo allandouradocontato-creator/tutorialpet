@@ -1,0 +1,47 @@
+{
+  "titulo_video": "Como Fazer o Cachorro Parar de Latir para a Campainha",
+  "gancho_3s": "Se você tem cachorro e quer calma, assiste isso.",
+  "cenas": [
+    {
+      "narracao": "[smiling] Se você tem cachorro e quer calma, assiste isso.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro surta com a campainha?"
+    },
+    {
+      "narracao": "[thoughtful] A campainha toca e seu cachorro sai correndo e latindo pra porta?",
+      "visual_busca_banco_livre": "dog barking alert door looking",
+      "texto_na_tela": "Seu cão surta com a campainha?"
+    },
+    {
+      "narracao": "[softly] Gritar \"não\" só faz ele achar que você tá latindo junto e piora tudo.",
+      "visual_busca_banco_livre": "excited dog barking indoor",
+      "texto_na_tela": "Não grite com ele!"
+    },
+    {
+      "narracao": "[warmly] Primeiro, grave o barulho e toque bem baixinho, dando petisco com ele calmo.",
+      "visual_busca_banco_livre": "dog eating treats floor calm",
+      "texto_na_tela": "Dessensibilize o som"
+    },
+    {
+      "narracao": "[thoughtful] Depois, ensine ele a ir pra caminha dele, bem longe da entrada.",
+      "visual_busca_banco_livre": "dog walking to dog bed lying down",
+      "texto_na_tela": "Ensine o comando 'caminha'"
+    },
+    {
+      "narracao": "[excited] Por fim, solte o som e mande ele pro lugar com um brinquedo recheado.",
+      "visual_busca_banco_livre": "dog lying on bed chewing toy",
+      "texto_na_tela": "Campainha = ir para o lugar"
+    }
+  ],
+  "chamada_final": "[smiling] Quer aprender mais? Tem muito conteúdo no tutorialpet.com.br, vem com a gente. Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#adestramentocanino",
+    "#comportamentocanino",
+    "#dicaspet",
+    "#caes"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nA campainha toca e seu cachorro surta correndo e latindo para a porta?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-fazer-o-cachorro-parar-de-latir-para-campainha\n\n#adestramentocanino #comportamentocanino #dicaspet #caes",
+  "slug": "como-fazer-o-cachorro-parar-de-latir-para-campainha",
+  "molde_gancho": "abertura_chamada_direta",
+  "cta_indice": 6
+}
