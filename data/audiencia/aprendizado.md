@@ -249,3 +249,15 @@ Direção (amostra pequena): 12 TikToks seguidos entre 46 e 195 views; o 741 de 
 24/12 | TikTok | ceia / fogos / escada | - | métrica ainda 0 no Buffer (sync de 24/12 19:17, <24 h) | ler em 26/12
 Direção (amostra pequena): 14 TikToks seguidos entre 46 e 195 views (só o de 15/12, 741, passou de 200); tempo médio 1,4-2,5 s em todos. FB 21 e IG 10 sem ganho (IG 10 desde 09/12).
 Decisão do dia: sem insumo seguro para vídeo novo (ver execucao.md E335); nenhum gancho já reprovado volta; E331 (leitura dos posts FB/IG de 24/12) fica para 26/12.
+
+## 26/12/2026 07:41 (Operador, leitura 24 h)
+23/12 | TikTok | gato bebe água | "quantas vezes no pote?" | 93 views, 0 comentário, 0 compart., 2,11 s | <200: não repetir
+23/12 | TikTok | prédio pode proibir cachorro? | "apartamento ou casa?" | 127 views, 0 compart., 1,86 s | <200: não repetir
+24/12 | TikTok | ceia de Natal | - | 94 views, 1 compart., 1,66 s | <200: não repetir
+24/12 | TikTok | fogos | "treme com barulho?" | 130 views, 1 compart., 2,32 s | <200: não repetir (1 compart.)
+24/12 | TikTok | escada | - | 91 views (parcial ~8 h), 1,83 s | fecha amanhã
+24/12 | FB | flores da ceia (gato, pergunta "nome do gato", E331) | "como se chama?" | alcance 126, 1 reação, 1 comentário (autoria não conferida), 0 clique, 0 seguidor | NEUTRO
+24/12 | IG | flores da ceia (gato, 40 s) | "como se chama?" | 116 views, alcance 98, 6,3 s médio, pulos 58,4%, 0 compart., 0 salvamento, 0 seguidor | NEUTRO (pior retenção que o arranhador 22/12: 25 s)
+E31 resultado: pergunta de 1 palavra (nome do pet) = NEUTRO, 0 comentário de terceiro confirmado; FB 21 e IG 10 sem ganho. Ficha do Diretor: se PERDEU/NEUTRO repetido, trocar para carrossel/enquete.
+Direção (amostra pequena): 17 TikToks seguidos entre 46 e 195 views (só 15/12, 741, passou de 200); tempo médio 1,4-2,5 s em todos; nenhum >= 1.000 nem 200-999, então não há formato a replicar. Gargalo segue o 1º segundo, não o tema.
+Decisão do dia: nenhum gancho reprovado volta; 14:20 e 20:20 de hoje sem insumo no portão (E336 com Agendador 08:15); prioridade é testar abertura nova (movimento + texto no 1º 1,5 s), não novo tema.
