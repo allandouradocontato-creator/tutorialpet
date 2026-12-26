@@ -1,5 +1,5 @@
 ---
-data: '2026-12-25'
+data: '2026-12-26'
 status: otimizado_seo
 slug: quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos
 termo_origem: quais espacos da casa podem ser integrados para caes e gatos
