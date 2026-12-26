@@ -1,6 +1,6 @@
-# Relatório do Curador do Blog — 26/12/2026 14:31
+# Relatório do Curador do Blog — 26/12/2026 15:29
 
-226 artigos auditados, 89 com problema bloqueante.
+226 artigos auditados, 88 com problema bloqueante.
 
 - ok | abandono-de-animal-e-crime-multa-pena-e-o-que-fazer-se-nao-puder-mais-cuidar
     - [aviso] título com 78 caracteres (ideal até 70)
@@ -469,10 +469,8 @@
     - [aviso] título com 75 caracteres (ideal até 70)
 - ok | quais-documentos-sao-necessarios-para-viajar-de-onibus-com-cachorro
     - [aviso] título com 81 caracteres (ideal até 70)
-- REPROVADO | quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos
-    - [aviso] curto (851 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
-    - [aviso] poucas fontes citadas com link (0): artigo precisa de mais fontes (meta: 3 ou mais)
-    - [bloqueante] secao 'Fontes e referencias' ausente ou com menos de 2 links externos https reais (use paginas institucionais: cfmv.gov.br, msdvetmanual.com, aaha.org, etc.)
+- ok | quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos
+    - [aviso] curto (860 palavras): confira se o tema foi respondido por completo (o Google não define tamanho mínimo)
     - [aviso] título com 74 caracteres (ideal até 70)
 - ok | quais-espacos-da-casa-precisam-de-protecao-extra-para-gatos-curiosos
     - [aviso] título com 82 caracteres (ideal até 70)

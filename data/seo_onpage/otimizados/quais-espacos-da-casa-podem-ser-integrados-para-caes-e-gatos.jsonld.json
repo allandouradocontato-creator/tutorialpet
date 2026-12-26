@@ -3,8 +3,8 @@
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "Quais espacos da casa podem ser integrados para caes e gatos: guia prático",
-    "description": "Quais espacos da casa podem ser integrados para caes e gatos: guia prático. Quando abrimos a porta de casa e também a porta do peito para acolher...",
-    "datePublished": "2026-12-26",
+    "description": "Quais espacos da casa podem ser integrados para caes e gatos: guia prático. Integrar a casa para acomodar cachorros e gatos ao mesmo tempo exige...",
+    "datePublished": "2026-12-25",
     "inLanguage": "pt-BR",
     "author": {
       "@type": "Organization",
@@ -14,8 +14,7 @@
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": "https://tutorialpet.com.br/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos"
-    },
-    "image": "https://tutorialpet.com.br/imagens/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos.jpg"
+    }
   },
   "faq": {
     "@context": "https://schema.org",
@@ -23,10 +22,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Posso usar o mesmo cômodo para a caixa de areia do gato e a cama do cachorro?",
+        "name": "Onde devo colocar a caixa de areia em uma casa integrada?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Não é recomendado. Os gatos valorizam extrema privacidade e higiene na hora de fazer as necessidades, e o cachorro por perto pode gerar estresse crônico no felino.  - **Como evitar que o cachorro coma a ração do gato?** Elevando o comedouro do gato para um móvel onde apenas ele consiga saltar, mantendo a comida fora do alcance do cachorro.  - **Qual é o primeiro passo para integrar a casa toda?** Identificar os hábitos de cada pet e garantir que o gato sempre tenha rotas de fuga verticais em todos os cômodos sociais.  - **Quando devo procurar um médico-veterinário?** Sempre que notar sinais persistentes de estresse, agressividade na disputa por espaço ou perda de apetite em qualquer um dos animais da casa."
+          "text": "A caixa de areia deve ficar em um local silencioso, de acesso exclusivo para o gato, longe da circulação intensa do cachorro e dos potes de comida.  - **Posso usar o mesmo cômodo para alimentar os dois pets?** Sim, mas em alturas diferentes. O gato deve comer em superfícies elevadas e o cachorro no chão, garantindo paz durante a refeição.  - **Como evitar que o cachorro persiga o gato na sala integrada?** Crie rotas de fuga verticais para o felino e gaste a energia do cachorro com passeios regulares e brinquedos interativos.  - **Quais móveis protegem melhor o gato na integração?** Prateleiras, arranhadores altos e estantes firmes ajudam o gato a transitar por cima sem contato direto com o cachorro."
         }
       }
     ]
