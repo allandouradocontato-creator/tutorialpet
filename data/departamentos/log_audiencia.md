@@ -218,3 +218,9 @@
 1. **"Fim de ano com o pet: o que ele mais odeia?" (carrossel estático, 29/12, 3 opções de 1 palavra: banho, escova, unha)** — todo tutor tem resposta na ponta da língua. Risco: baixo (sem dica de saúde; só pedir a opção). Custo: baixo.
 2. **"Quem manda na casa: o pet ou você?" (enquete de legenda, 27/12)** — humor leve que convida resposta de 1 palavra e marcação de amigo. Risco: baixo. Custo: nenhum.
 3. **"Pet no primeiro dia de 2027" (Reel de fotos de banco livre, 01/01, pergunta: o seu acorda cedo ou dorme até tarde?)** — sazonal, resposta imediata. Risco: baixo (sem menor de idade, sem alegação veterinária). Custo: baixo.
+| 2026-12-26 09:30 | Diretor de Audiência | CORTE 26/12 PERDEU: FB 21 (parado desde 23/12), IG 10 (parado desde 09/12), TikTok sem dado (E184); 0 comentário de terceiro nos 3 conteúdos com pergunta (posts de 24/12 só têm o link da própria página); DM novo 0 (restaurante); decisão: trocar formato para carrossel/enquete de 1 palavra, sem link no 1º comentário; ficha 2026-12-26_audiencia_troca_formato.md; E338; sem pedido ao Allan; skills não relidas (sem linha de aprendizado nova); add_repo indisponível, repo já clonado |
+
+## Ideias novas (regra 36) — 26/12/2026
+1. **"Resolução do pet para 2027" (carrossel, 3 opções: passear mais, brincar mais, dormir na cama)** — todo tutor escolhe uma na hora. Risco: baixo (sem saúde). Custo: baixo.
+2. **"Maior bagunça do Natal" (enquete de legenda: papel de presente, árvore, caixa)** — humor leve e resposta de 1 palavra. Risco: baixo (árvore: sem alegação de perigo). Custo: nenhum.
+3. **"Pet de pelúcia ou bola?" (carrossel de 2 slides, 27/12)** — escolha binária, fácil de marcar amigo. Risco: baixo. Custo: baixo.
