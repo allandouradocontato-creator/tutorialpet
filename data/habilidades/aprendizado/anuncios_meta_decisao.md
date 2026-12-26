@@ -49,3 +49,4 @@ Skill: biblioteca/habilidades/anuncios_meta_decisao.md (v2, 22/10/2026). Uma lin
 2026-12-23 | sem gasto desde 13/11, nada novo a decidir | n=14 inícios, 0 vendas, R$ 0,00 na semana | mantém
 2026-12-24 | sem gasto desde 13/11, nada novo a decidir | n=14 inícios, 0 vendas, R$ 0,00 na semana | mantém
 2026-12-25 | sem gasto desde 13/11, nada novo a decidir | n=14 inícios, 0 vendas, R$ 0,00 na semana | mantém
+2026-12-26 | sem gasto desde 13/11, nada novo a decidir | n=14 inícios, 0 vendas, R$ 0,00 na semana | mantém
