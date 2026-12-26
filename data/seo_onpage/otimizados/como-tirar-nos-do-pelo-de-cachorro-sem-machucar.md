@@ -55,10 +55,10 @@ sugestoes_links_internos:
 dados_estruturados_arquivo: data/seo_onpage/otimizados/como-tirar-nos-do-pelo-de-cachorro-sem-machucar.jsonld.json
 imagem_capa: imagens/como-tirar-nos-do-pelo-de-cachorro-sem-machucar.jpg
 imagem_fonte: pexels
-imagem_fotografo: Suvan Chowdhury
-imagem_fotografo_url: https://www.pexels.com/@suvan-chowdhury-37305
-imagem_url_pagina: https://www.pexels.com/photo/white-medium-coat-medium-dog-144608/
-imagem_selecionada_em: '2026-12-25T15:25:29+00:00'
+imagem_fotografo: Anja van der Leij
+imagem_fotografo_url: https://www.pexels.com/@losgabello
+imagem_url_pagina: https://www.pexels.com/photo/adorable-fluffy-puppy-with-expressive-eyes-40016597/
+imagem_selecionada_em: '2026-12-26T14:24:25+00:00'
 ---
 
 # Como tirar nós do pelo de cachorro sem machucar: guia prático
