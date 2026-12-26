@@ -10,23 +10,21 @@
 | robots.txt nao bloqueia Mediapartners/Google | PASSA |  |
 | sitemap.xml | PASSA |  |
 | volume >= 30 artigos | PASSA | 179 artigos |
-| ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-25 (1 dias) |
+| ultimo artigo <= 2 dias | PASSA | ultimo em 2026-12-26 (0 dias) |
 | sem buracos > 3 dias nos ultimos 30 dias | FALHA | buracos: [('2026-11-25', '2026-12-08')] |
 | artigos >= 900 palavras | PASSA | 0 curtos: [] |
 | estrutura com >= 3 subtitulos | PASSA | [] |
 | meta description em todos | PASSA | [] |
 | autoria/assinatura visivel | PASSA | [] |
 | capa unica por artigo | PASSA | 0 artigos em 0 grupos repetidos |
-| sem capa proibida (agressiva) | FALHA | ['como-tirar-nos-do-pelo-de-cachorro-sem-machucar'] |
+| sem capa proibida (agressiva) | PASSA | [] |
 | todos com capa | PASSA | [] |
 | artigos de saude citam veterinario | PASSA | [] |
-| TODOS os artigos com secao Fontes e referencias (>=2 links) | FALHA | 1 sem fonte: ['quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos'] |
+| TODOS os artigos com secao Fontes e referencias (>=2 links) | PASSA | 0 sem fonte: [] |
 | sem texto de modelo visivel | PASSA |  |
 | autor nomeado (pessoa) nos artigos | PASSA | byline ainda 'Equipe Tutorial Pet' |
 | Sobre tem secao de equipe/autor | PASSA |  |
 | privacidade cita Google/AdSense e cookies | PASSA |  |
 
-## Corrigir (3)
+## Corrigir (1)
 - **sem buracos > 3 dias nos ultimos 30 dias**: buracos: [('2026-11-25', '2026-12-08')] -> manter 1+ artigo/dia
-- **sem capa proibida (agressiva)**: ['como-tirar-nos-do-pelo-de-cachorro-sem-machucar'] -> trocar
-- **TODOS os artigos com secao Fontes e referencias (>=2 links)**: 1 sem fonte: ['quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos'] -> pesquisar fontes reais e inserir antes do fechamento
