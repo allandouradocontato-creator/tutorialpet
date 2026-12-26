@@ -1,15 +1,13 @@
-# Vigia de Rotinas — Dados até 2026-12-26 07:30 (Fortaleza)
-Número do dia: rotinas falhando/suspensas = 0 (Vigia 07:19 PENDING = esta rodada). 14 ativas, 26 desligadas desde 22/10 por decisão.
+# Vigia de Rotinas — Dados até 2026-12-26 11:30 (Fortaleza)
+Número do dia: rotinas falhando/suspensas = 0 (14 ativas, todas SUCCEEDED, nenhuma vencida; Vigia 11:19 PENDING = esta rodada).
 | item | estado | último run / idade | problema | correção |
 |---|---|---|---|---|
-| Rotinas ativas (14) | ok | todas SUCCEEDED, nenhuma vencida | — | — |
-| fabrica.yml | disparada | verde 25/12 13:47 F (~17,5 h); cron 06:07 F de hoje NÃO rodou (de novo) | blog 0 hoje | dispatch run 51933955150 (em andamento às 07:30) |
-| publicar_blog.yml | pendente na fila | verde 25/12 12:37 F; run 51933958000 pending | espera a rodada de capas (concorrência) | conferir 11:19 F (E34) |
-| capas_coerentes.yml | em andamento | run 22:25Z de 25/12 "verde" mas Gemini 429 em tudo (nenhuma capa trocada) | capa proibida em como-tirar-nos-do-pelo... segue; AdSense 2 FALHA | refiz config/capas_refazer.txt só com 2 slugs, run 51933958055 (cota Gemini resetada) |
-| Blog (idade) | 0 artigos hoje; último 25/12 (~15 h) | piso 1/dia | rascunhos sem página: vários, nenhum aprovado | promovi capa-protetora (commit d5e3440; fecha V37/E324, 404 há 4 dias) |
+| fabrica.yml / publicar_blog.yml | ok | verdes 07:21 F (~4 h) | — | — |
+| Blog (idade) | 1 artigo hoje (07:55 F, piso 1 ok) | 3,5 h | capa-protetora segue 404 (sem capa: Pexels sem tema, Gemini timeout/503, Cloudflare 429) | dispatch capas_coerentes run 51960345168 |
+| AdSense | 3 FALHA | buraco 25/11-08/12 (histórico); capa agressiva em como-tirar-nos-do-pelo; 1 artigo sem Fontes (quais-espacos-da-casa...) | capas: mesma causa 429 | dispatch reforco_blog run 51960343017 (fontes) + capas_coerentes |
+| FB/IG (Zernio) | ok | 26/12 (par) publicados; 27 ímpar vazio é o certo | E338 (carrossel) cobre 27/12 | — |
+| TikTok (Buffer) | ATENÇÃO | hoje 1 de 3 (10:20 F); 14:20/20:20 vazios; 27 e 28/12 só 10:20 | créditos API = 0; E336/E337 abertas | Agendador roda 12:15 F; sem fire_trigger (já rodou 08:15, Operador 07:41) |
 | Issues abertas | 0 | — | — | — |
-| FB/IG (Zernio) | ok | 26/12 (par) agendado FB+IG; ímpar vazio é o certo | 8 erros antigos de mídia (nov) | nenhuma |
-| TikTok (Buffer) | atenção | hoje 10:20 F agendado (1 de 3); 27 e 28/12 10:20 | 14:20/20:20 vazios; créditos API Buffer = 0 | E336 (Agendador 08:15 F) já cobre; sem fire_trigger (Agendador roda 08:15 sozinho) |
-| Créditos ElevenLabs | sem dado | — | — | — |
-| AdSense | 2 FALHA | buraco 25/11-08/12 (histórico, não corrigível); capa proibida | capa agressiva | ver capas_coerentes acima |
-Idade do último resultado: artigo 15 h | TikTok 20 h (25/12 10:20 F) | FB/IG 24/12 | fábrica verde 17,5 h.
+| ElevenLabs | sem dado | — | — | — |
+Idade do último resultado: artigo 3,5 h | TikTok 1 h (10:20 F) | FB/IG 26/12 | fábrica verde 4 h.
+E34: conferir 15:19 F capas_coerentes/reforco verdes + commit + AdSense sem FALHA de capa/fonte.
