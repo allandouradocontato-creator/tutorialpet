@@ -1682,7 +1682,8 @@ temas:
   status: pendente
 - termo: como reciclar potes e garrafas para criar brinquedos de enriquecimento ambiental
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-26'
 - termo: como ajudar caes senior a subirem na cama sem esforco
   pilar: utilidade_publica
   status: pendente
@@ -1823,4 +1824,10 @@ temas:
   status: pendente
 - termo: como tirar o rga e registrar pet na prefeitura
   pilar: utilidade_publica
+  status: pendente
+- termo: como apresentar um novo pet para caes adultos experientes da casa
+  pilar: comportamento
+  status: pendente
+- termo: quais os melhores materiais de arranhadores para gatos que destroem moveis
+  pilar: produtos_compras
   status: pendente
