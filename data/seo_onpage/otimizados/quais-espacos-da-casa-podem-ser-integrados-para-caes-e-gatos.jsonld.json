@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Quais espacos da casa podem ser integrados para caes e gatos: guia prático",
+    "description": "Quais espacos da casa podem ser integrados para caes e gatos: guia prático. Quando abrimos a porta de casa e também a porta do peito para acolher...",
+    "datePublished": "2026-12-25",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos"
+    },
+    "image": "https://tutorialpet.com.br/imagens/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Posso usar o mesmo cômodo para a caixa de areia do gato e a cama do cachorro?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não é recomendado. Os gatos valorizam extrema privacidade e higiene na hora de fazer as necessidades, e o cachorro por perto pode gerar estresse crônico no felino.  - **Como evitar que o cachorro coma a ração do gato?** Elevando o comedouro do gato para um móvel onde apenas ele consiga saltar, mantendo a comida fora do alcance do cachorro.  - **Qual é o primeiro passo para integrar a casa toda?** Identificar os hábitos de cada pet e garantir que o gato sempre tenha rotas de fuga verticais em todos os cômodos sociais.  - **Quando devo procurar um médico-veterinário?** Sempre que notar sinais persistentes de estresse, agressividade na disputa por espaço ou perda de apetite em qualquer um dos animais da casa."
+        }
+      }
+    ]
+  }
+}

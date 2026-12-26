@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 31308251,
+    "url_download": "https://images.pexels.com/photos/31308251/pexels-photo-31308251.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cozy-cat-and-dog-relaxing-indoors-on-bed-31308251/",
+    "fotografo": "Ricardo Oliveira",
+    "fotografo_url": "https://www.pexels.com/@ricardo-oliveira-317251078",
+    "largura": 8256,
+    "altura": 6192,
+    "query": "dog cat living room no people",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 5482608,
+    "url_download": "https://images.pexels.com/photos/5482608/pexels-photo-5482608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/man-touching-a-dalmatian-dog-on-sofa-and-smiling-5482608/",
+    "fotografo": "Bethany Ferr",
+    "fotografo_url": "https://www.pexels.com/@bethany-ferr",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "dog cat living room no people",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 10160237,
+    "url_download": "https://images.pexels.com/photos/10160237/pexels-photo-10160237.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/girl-hugging-dog-at-home-10160237/",
+    "fotografo": "Dmitry Egorov",
+    "fotografo_url": "https://www.pexels.com/@egorov",
+    "largura": 5616,
+    "altura": 3744,
+    "query": "dog cat living room no people",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 36802162,
+    "url_download": "https://images.pexels.com/photos/36802162/pexels-photo-36802162.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cozy-indoor-scene-with-a-dog-and-fish-tank-36802162/",
+    "fotografo": "Ayyeee Ayyeee",
+    "fotografo_url": "https://www.pexels.com/@ayyeee-ayyeee-434363205",
+    "largura": 6240,
+    "altura": 4160,
+    "query": "dog cat living room no people",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 16264420,
+    "url_download": "https://images.pexels.com/photos/16264420/pexels-photo-16264420.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-bengal-cat-and-a-yorkshire-terrier-in-a-room-16264420/",
+    "fotografo": "Helena Jankovičová Kováčová",
+    "fotografo_url": "https://www.pexels.com/@helen1",
+    "largura": 4086,
+    "altura": 2719,
+    "query": "dog cat living room no people",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 4056463,
+    "url_download": "https://images.pexels.com/photos/4056463/pexels-photo-4056463.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/shiba-inu-sitting-on-yellow-armchair-4056463/",
+    "fotografo": "cottonbro studio",
+    "fotografo_url": "https://www.pexels.com/@cottonbro",
+    "largura": 5816,
+    "altura": 3877,
+    "query": "pets shared space interior no humans",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos/5.jpg"
+  }
+]
