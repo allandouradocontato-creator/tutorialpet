@@ -2,7 +2,7 @@
 titulo: 'Quais espacos da casa podem ser integrados para caes e gatos: guia prático'
 meta_description: 'Quais espacos da casa podem ser integrados para caes e gatos: guia
   prático. Quando abrimos a porta de casa e também a porta do peito para acolher...'
-data: '2026-12-25'
+data: '2026-12-26'
 status: otimizado_seo
 slug: quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos
 termo_origem: quais espacos da casa podem ser integrados para caes e gatos

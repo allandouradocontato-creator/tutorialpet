@@ -2,7 +2,7 @@
 titulo: 'Quais espacos da casa podem ser integrados para caes e gatos: guia prático'
 meta_description: Descubra quais espaços da casa podem ser integrados para cachorros
   e gatos com segurança, unindo o lar e o coração do seu melhor amigo.
-data: '2026-12-25'
+data: '2026-12-26'
 status: aprovado_qualidade
 slug: quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos
 termo_origem: quais espacos da casa podem ser integrados para caes e gatos
