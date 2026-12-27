@@ -3,7 +3,7 @@ titulo: 'Como reciclar potes e garrafas para criar brinquedos de enriquecimento 
   guia prático'
 meta_description: 'Como reciclar potes e garrafas para criar brinquedos de enriquecimento
   ambiental: guia prático. Eu confesso que, no começo, olhava para a lixeira cheia...'
-data: '2026-12-26'
+data: '2026-12-27'
 status: otimizado_seo
 slug: como-reciclar-potes-e-garrafas-para-criar-brinquedos-de-enriquecimento-ambiental
 termo_origem: como reciclar potes e garrafas para criar brinquedos de enriquecimento
