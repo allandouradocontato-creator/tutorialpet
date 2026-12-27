@@ -90,7 +90,7 @@
   },
   {
     "fonte": "ia-flux",
-    "id": "ia1",
+    "id": "ia2",
     "url_download": "",
     "url_pagina": "https://www.tutorialpet.com.br",
     "fotografo": "Tutorial Pet (imagem gerada por IA)",
@@ -98,16 +98,5 @@
     "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
     "indice": 7,
     "arquivo": "data/visual/candidatos/como-reciclar-potes-e-garrafas-para-criar-brinquedos-de-enriquecimento-ambiental/7.jpg"
-  },
-  {
-    "fonte": "ia-flux",
-    "id": "ia2",
-    "url_download": "",
-    "url_pagina": "https://www.tutorialpet.com.br",
-    "fotografo": "Tutorial Pet (imagem gerada por IA)",
-    "fotografo_url": "https://www.tutorialpet.com.br",
-    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
-    "indice": 8,
-    "arquivo": "data/visual/candidatos/como-reciclar-potes-e-garrafas-para-criar-brinquedos-de-enriquecimento-ambiental/8.jpg"
   }
 ]
