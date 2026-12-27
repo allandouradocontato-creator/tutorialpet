@@ -1,0 +1,48 @@
+{
+  "titulo_video": "Como ajudar seu cachorro idoso a subir na cama sem dor",
+  "gancho_3s": "Seu cachorro idoso hesita antes de pular?",
+  "cenas": [
+    {
+      "narracao": "Seu cachorro idoso hesita antes de pular?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Ele sente dor pra subir?"
+    },
+    {
+      "narracao": "Com a idade, pular na cama pode machucar as articulações do seu cachorro.",
+      "visual_busca_banco_livre": "senior dog looking sad close up",
+      "texto_na_tela": "Salto na cama machuca?"
+    },
+    {
+      "narracao": "Prefira rampas antiderrapantes em vez de escadas pra diminuir o impacto.",
+      "visual_busca_banco_livre": "senior dog walking on ramp close up",
+      "texto_na_tela": "Rampa vs Escada"
+    },
+    {
+      "narracao": "Coloque a rampa bem firme na lateral da cama pra ela não escorregar.",
+      "visual_busca_banco_livre": "dog ramp attached to bed close up",
+      "texto_na_tela": "Base firme"
+    },
+    {
+      "narracao": "Não force o cachorro, tá? Use petiscos pra ele ir subindo com calma.",
+      "visual_busca_banco_livre": "senior dog eating treat close up",
+      "texto_na_tela": "Treino com petiscos"
+    },
+    {
+      "narracao": "Coloque tapetes emborrachados no chão em volta pra ele não derrapar.",
+      "visual_busca_banco_livre": "dog paws on rubber mat close up",
+      "texto_na_tela": "Piso antiderrapante"
+    }
+  ],
+  "chamada_final": "Segue o Tutorial Pet pra mais dicas assim, todo dia. Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "cachorroidoso",
+    "petshop",
+    "saudecanina",
+    "cuidadosepets",
+    "doguinhos"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nSeu cachorro idoso hesita antes de pular na cama?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-ajudar-caes-senior-a-subirem-na-cama-sem-esforco\n\n#cachorroidoso #petshop #saudecanina #cuidadosepets #doguinhos",
+  "slug": "como-ajudar-caes-senior-a-subirem-na-cama-sem-esforco",
+  "molde_gancho": "abertura_problema_pet",
+  "cta_indice": 0
+}
