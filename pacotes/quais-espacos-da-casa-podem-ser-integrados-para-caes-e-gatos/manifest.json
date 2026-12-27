@@ -1,6 +1,6 @@
 {
   "slug": "quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos",
-  "status": "aprovado",
+  "status": "agendado_parcial",
   "criado_em": "2026-12-25T16:37:23+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/quais-espacos-da-casa-podem-ser-integrados-para-caes-e-gatos",
   "voz": {
@@ -26,5 +26,12 @@
     ],
     "em": "2026-12-25T16:38:48+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendado": {
+    "tiktok": {
+      "quando": "2026-12-29T10:20:00-03:00",
+      "buffer_id": "6b312bfecd21efd2629bc9dd"
+    },
+    "obs": "FB/IG nao agendados: dia impar e pacote fora do padrao v2"
+  }
 }
