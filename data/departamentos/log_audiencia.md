@@ -224,3 +224,9 @@
 1. **"Resolução do pet para 2027" (carrossel, 3 opções: passear mais, brincar mais, dormir na cama)** — todo tutor escolhe uma na hora. Risco: baixo (sem saúde). Custo: baixo.
 2. **"Maior bagunça do Natal" (enquete de legenda: papel de presente, árvore, caixa)** — humor leve e resposta de 1 palavra. Risco: baixo (árvore: sem alegação de perigo). Custo: nenhum.
 3. **"Pet de pelúcia ou bola?" (carrossel de 2 slides, 27/12)** — escolha binária, fácil de marcar amigo. Risco: baixo. Custo: baixo.
+| 2026-12-27 09:30 | Diretor de Audiência | SEM MUDANÇA (NEUTRO): Zernio 27/12 ~09:20: FB 21 (parado desde 23/12), IG 10 (parado desde 09/12), TikTok sem dado (E184); comentário de terceiro 0 (1 comentário por post = só o link da própria página), DM novo 0 (1 não lido = restaurante, divulgação); E338 (carrossel enquete de 1 palavra) ainda NÃO está na fila Zernio (só 1 par agendado 28/12 cachorro gigante), prazo vence hoje 27/12, Operador 28/12 registra GANHOU/NEUTRO/PERDEU; ficha 2026-12-26_audiencia_troca_formato.md mantida; sem linha E nova, sem pedido ao Allan; skills não relidas (sem decisão nova); add_repo indisponível, repo já clonado |
+
+## Ideias novas (regra 36) — 27/12/2026
+1. **"Meta de 2027 do tutor para o pet" (carrossel, 30/12: 3 opções, passeio, adestramento, check-up)** — vira compromisso público leve, tutor responde em 1 palavra. Risco: baixo (check-up sem alegação veterinária; só citar "consulta de rotina"). Custo: baixo.
+2. **"Foto do pet dormindo estranho" (convite a mandar foto nos comentários, 29/12)** — pedido fácil e divertido, gera comentário com foto. Risco: baixo (pedir só foto do pet, sem pessoas nem menores). Custo: nenhum.
+3. **"Palavra que o seu pet entende" (enquete de legenda, 28/12: passear, comer, petisco)** — todo tutor tem resposta imediata. Risco: baixo. Custo: nenhum.
