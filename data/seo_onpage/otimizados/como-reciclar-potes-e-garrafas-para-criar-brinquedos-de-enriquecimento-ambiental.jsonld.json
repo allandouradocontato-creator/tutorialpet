@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como reciclar potes e garrafas para criar brinquedos de enriquecimento ambiental: guia prático",
+    "description": "Como reciclar potes e garrafas para criar brinquedos de enriquecimento ambiental: guia prático. Eu confesso que, no começo, olhava para a lixeira cheia...",
+    "datePublished": "2026-12-26",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-reciclar-potes-e-garrafas-para-criar-brinquedos-de-enriquecimento-ambiental",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-reciclar-potes-e-garrafas-para-criar-brinquedos-de-enriquecimento-ambiental"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-reciclar-potes-e-garrafas-para-criar-brinquedos-de-enriquecimento-ambiental.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Posso deixar o cachorro sozinho com o brinquedo de garrafa PET?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não é recomendado. Embora seja ótimo para o tédio, o cachorro pode rasgar o plástico e engolir pedaços quando estiver sem supervisão. Guarde o brinquedo logo após o término da atividade.  * **Como tirar o cheiro forte de comida do pote de margarina?** Lave o pote com água morna e algumas gotas de vinagre branco ou bicarbonato de sódio. Isso neutraliza o odor sem deixar cheiros químicos que desagradam o olfato do pet.  * **Existe risco de o pet cortar a língua no plástico da garrafa?** Sim, se houver rebarbas mal cortadas. Por isso é fundamental lixar ou selar com cuidado todas as bordas dos furos antes de entregar o objeto ao animal.  * **Com que frequência devo trocar esses brinquedos caseiros?** Sempre que notar sinais de desgaste, rasgos, rachaduras ou se o plástico começar a ficar muito mastigado. Brinquedos reciclados têm vida útil curta e devem ser substituídos com frequência."
+        }
+      }
+    ]
+  }
+}
