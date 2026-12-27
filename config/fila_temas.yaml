@@ -597,7 +597,8 @@ temas:
   status: pendente
 - termo: como entreter filhote de cachorro antes das primeiras vacinas
   pilar: primeiros_passos_filhotes
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-27'
 - termo: como fazer transicao de racao para cachorro com seguranca
   pilar: alimentacao
   status: pendente
@@ -1830,4 +1831,7 @@ temas:
   status: pendente
 - termo: quais os melhores materiais de arranhadores para gatos que destroem moveis
   pilar: produtos_compras
+  status: pendente
+- termo: sinais de estresse em gatos que mudaram de casa recentemente
+  pilar: comportamento
   status: pendente
