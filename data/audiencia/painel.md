@@ -399,3 +399,13 @@ ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no 
 Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
 Views 24 h+ (Buffer, sync 27/12 07:27): aluguel 25/12 403 (3,29 s) | ceia 24/12 288 | banho 26/12 195 | escada 169 | fogos 160. Dois >= 200 (200-999: repetir aluguel 1x com ajuste).
 Fila TikTok (Buffer, 2 de 10): 27/12 10:20 gato resgatado; 28/12 10:20 cartório. FB/IG: Zernio 1 par agendado 28/12 10:00/11:00 (cachorro gigante, jogos mentais); hoje sem post novo (dia ímpar). Carrossel de enquete de E338 NÃO está na fila Zernio (conferido).
+
+## Rodada 27/12 19:24 (Operador de Audiência, nuvem, 2ª do dia)
+ALERTA TOPO: (1) TikTok hoje 1 de 3: 14:20 já passou vazio e 20:20 (daqui a ~55 min) está vazio; único pacote de reserva (reciclar-potes) já saiu hoje no TikTok 10:20 e está em FB/IG 28/12, repetir seria duplicar. (2) Buffer créditos de API = 0 (E339, pagamento do Allan). (3) TikTok: SEM DADO de seguidores (Buffer só views, E184). (4) add_repo indisponível; usei o clone local da main (eb60a4b).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | 0 |
+| Instagram | 10 (164 posts) | 0 |
+| TikTok | SEM DADO | ? |
+Fila TikTok (Buffer, 2 de 10): 28/12 10:20 cartório; 29/12 10:20 "3 coisas" (espaços da casa). Zernio: 1 par FB/IG 28/12 (cachorro gigante). Buffer erros: só os 4 antigos de 10-13/11 (conta TikTok banida na época; ignorados).
+Views 24 h: sem leitura nova desde 07:41 (gato resgatado de hoje 10:20 ainda <24 h).

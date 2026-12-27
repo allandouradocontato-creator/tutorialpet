@@ -49,3 +49,4 @@ Skill: biblioteca/habilidades/plataforma_tiktok_organico.md (v1.0, 22/10/2026). 
 2026-12-21 | J1: duração 15-25 s segue pendente (E312); vídeos agendados de 41-52 s | 19/12 133 views 2,54 s; 20/12 65 views 2,04 s (parcial) | mantém
 2026-12-21 | rodada 12:15: só conferência; TikTok 21 (3), 22 (2) e 23/12 (1) cobertos; FB/IG 22/12 ok; 24/12 (dia par) ainda por agendar | n=1 | mantém
 2026-12-27 16:15 | rodada só confere: dia ímpar sem FB/IG (adendo 14/12); TikTok 27/12 publicado 10:20, estoque 28 e 29 ok; pacote reciclar-potes aprovado fica de reserva (sem selo v2/Allan p/ FB/IG) | n=1 rodada, 0 falhas | mantém
+2026-12-27 19:24 | Operador 2ª rodada: conferiu filas Buffer/Zernio, sem insumo novo, nada duplicado; E341 segue com Agendador | n=1, 0 ações de risco | mantém

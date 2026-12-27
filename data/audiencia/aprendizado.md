@@ -270,3 +270,6 @@ Decisão do dia: nenhum gancho reprovado volta; 14:20 e 20:20 de hoje sem insumo
 26/12 | TikTok | banho / cheiro forte | "tomou banho ontem" | 195 views, 0 compart., 1,71 s | <200 (por 5): não repetir
 Direção (amostra pequena): 2º vídeo acima de 200 nos últimos 20 (aluguel 403, ceia 288; antes só 15/12, 741). Tema de DINHEIRO/DIREITO do tutor (aluguel) reteve 3,29 s contra 1,4-2,3 s dos demais: hipótese a testar, não causa. Nenhum >= 1.000.
 Decisão do dia: sem insumo no portão (fetch da branch media estoura de novo, ver E341); só o 10:20 de hoje (gato resgatado) está na fila.
+
+## 27/12/2026 19:24 (Operador, 2ª rodada)
+Sem leitura nova de 24 h (gato resgatado 27/12 10:20 fecha amanhã 07:41). FB 21 / IG 10 sem ganho. Sem insumo novo e seguro para 14:20/20:20: nada agendado para não duplicar vídeo já publicado (reciclar-potes). Decisão mantida da manhã: repetir tema aluguel/caução 1x com abertura movimento + texto no 1º 1,5 s (E341).
