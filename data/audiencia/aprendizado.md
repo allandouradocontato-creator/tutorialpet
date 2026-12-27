@@ -273,3 +273,4 @@ Decisão do dia: sem insumo no portão (fetch da branch media estoura de novo, v
 
 ## 27/12/2026 19:24 (Operador, 2ª rodada)
 Sem leitura nova de 24 h (gato resgatado 27/12 10:20 fecha amanhã 07:41). FB 21 / IG 10 sem ganho. Sem insumo novo e seguro para 14:20/20:20: nada agendado para não duplicar vídeo já publicado (reciclar-potes). Decisão mantida da manhã: repetir tema aluguel/caução 1x com abertura movimento + texto no 1º 1,5 s (E341).
+2026-12-27 19:35 | TikTok | petiscos congelados (cachorro, verão) | 'melancia ou banana?' | agendado 20:20, ler 28/12 20:20 | primeira abertura de utilidade/verão; pacote recomendado na E314

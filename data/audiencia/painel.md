@@ -409,3 +409,4 @@ ALERTA TOPO: (1) TikTok hoje 1 de 3: 14:20 já passou vazio e 20:20 (daqui a ~55
 | TikTok | SEM DADO | ? |
 Fila TikTok (Buffer, 2 de 10): 28/12 10:20 cartório; 29/12 10:20 "3 coisas" (espaços da casa). Zernio: 1 par FB/IG 28/12 (cachorro gigante). Buffer erros: só os 4 antigos de 10-13/11 (conta TikTok banida na época; ignorados).
 Views 24 h: sem leitura nova desde 07:41 (gato resgatado de hoje 10:20 ainda <24 h).
+Atualização 27/12 19:35 (disparo do Vigia): TikTok 20:20 de hoje AGENDADO (Buffer 6b31909bff2c8162da94ab1d, status scheduled, dueAt 23:20Z): petiscos congelados (cachorro, utilidade, artigo 200, vídeo no commit 1485801 da media; legenda nova com @vetnatasha e pergunta "melancia ou banana?"; IA ligada). Hoje TikTok 2 de 3 (14:20 perdido). Créditos API 0 não impediram create_post com URL pública (E316).
