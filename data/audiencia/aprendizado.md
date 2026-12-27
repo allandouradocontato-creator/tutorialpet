@@ -261,3 +261,12 @@ Decisão do dia: sem insumo seguro para vídeo novo (ver execucao.md E335); nenh
 E31 resultado: pergunta de 1 palavra (nome do pet) = NEUTRO, 0 comentário de terceiro confirmado; FB 21 e IG 10 sem ganho. Ficha do Diretor: se PERDEU/NEUTRO repetido, trocar para carrossel/enquete.
 Direção (amostra pequena): 17 TikToks seguidos entre 46 e 195 views (só 15/12, 741, passou de 200); tempo médio 1,4-2,5 s em todos; nenhum >= 1.000 nem 200-999, então não há formato a replicar. Gargalo segue o 1º segundo, não o tema.
 Decisão do dia: nenhum gancho reprovado volta; 14:20 e 20:20 de hoje sem insumo no portão (E336 com Agendador 08:15); prioridade é testar abertura nova (movimento + texto no 1º 1,5 s), não novo tema.
+
+## 27/12/2026 07:41 (Operador, leitura 24 h; Buffer sync 27/12 07:27 Fortaleza)
+24/12 | TikTok | ceia de Natal (cachorro pede comida) | "salve este vídeo" | 288 views, 18 curtidas, 1 compart., 1,38 s | 200-999: sazonal (Natal passou); sem repetição possível, só vale o tema "o que pode/não pode na mesa"
+24/12 | TikTok | fogos | "treme com barulho?" | 160 views, 1 compart., 2,11 s | <200: não repetir
+24/12 | TikTok | escada | - | 169 views, 0 compart., 1,58 s | <200: não repetir
+25/12 | TikTok | aluguel com pet (caução) | dor de dinheiro/contrato | 403 views, 23 curtidas, 1 compart., 3,29 s (melhor retenção dos últimos 20) | 200-999: repetir 1 vez com ajuste = tema vizinho de direito/dinheiro do tutor (ex.: condomínio já deu 127, então outro ângulo: "taxa/caução para pet", "pode cobrar a mais por pet?") e abertura com movimento + texto no 1º 1,5 s
+26/12 | TikTok | banho / cheiro forte | "tomou banho ontem" | 195 views, 0 compart., 1,71 s | <200 (por 5): não repetir
+Direção (amostra pequena): 2º vídeo acima de 200 nos últimos 20 (aluguel 403, ceia 288; antes só 15/12, 741). Tema de DINHEIRO/DIREITO do tutor (aluguel) reteve 3,29 s contra 1,4-2,3 s dos demais: hipótese a testar, não causa. Nenhum >= 1.000.
+Decisão do dia: sem insumo no portão (fetch da branch media estoura de novo, ver E341); só o 10:20 de hoje (gato resgatado) está na fila.

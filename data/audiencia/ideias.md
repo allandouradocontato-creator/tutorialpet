@@ -48,3 +48,4 @@ Ver o status da conta no app (item 0) e dizer se há aviso. Isso decide se o "ir
 
 12/12/2026 | tema para fila_temas (só proposta; quem edita é a fábrica) | TikTok rendeu em "cachorro grande" (328): "cachorro grande idoso não quer subir escada/carro: o que ajuda" e "cachorro grande esquenta no verão brasileiro: sinais e cuidados" (sem alegação médica); conferir pacote existente antes de produzir
 - 25/12 tema para fila_temas (só proposta): "cachorro pede comida enquanto você cozinha" (já tem post FB/IG agendado; vale artigo de apoio se ainda não houver) | tapete de lamber: artigo ainda 404, liberar para destravar o pacote de vídeo pronto.
+- 27/12 tema para fila_temas (só proposta): "cobrança extra/caução por pet em aluguel: o que é permitido" e "taxa de pet no condomínio" (aluguel deu 403 views e 3,29 s, melhor retenção recente); sem alegação jurídica categórica, citar fonte.

@@ -388,3 +388,14 @@ Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
 Views 24 h+ (Buffer, sync 25/12 12:22): gato bebe água 93 | condomínio 127 | ceia 94 | fogos 130 (1 compart.) | escada 91 (parcial). Nenhum >= 200.
 FB/IG 24/12 (flores da ceia, E331): FB alcance 126, 1 reação, 0 seguidor; IG 116 views, alcance 98, 6,3 s médio, pulos 58,4%, 0 compart. NEUTRO.
 Fila TikTok (Buffer, 3 de 10): 26/12 10:20 banho; 27/12 10:20 gato resgatado; 28/12 10:20 cartório. 25/12 10:20 aluguel: enviado, métrica ainda 0 (<24 h). FB/IG: 1 agendado hoje (cachorro pede comida na cozinha, Zernio 6b2cffc0507ec6200ab8d29c FB / 6b2cffc244baa9270e5231e8 IG).
+
+## Rodada 27/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no TikTok Studio via PC). (2) TikTok hoje 1 de 3 (10:20 gato resgatado, Buffer 6b2d6fd59b795f9a8dbccf3c, scheduled); 14:20 e 20:20 vazios: fetch da branch media estourou 40 s de novo, sem insumo; E341. (3) Buffer créditos de API = 0 (E339 aguarda o Allan; create_post com URL pública seguia valendo). (4) Zernio: mesmos 8 falhos antigos (mídia inacessível), não reenviados. (5) add_repo indisponível; usei o clone local (main 571e7fb).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | 0 (+1 em 23/12) |
+| Instagram | 10 (164 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
+Views 24 h+ (Buffer, sync 27/12 07:27): aluguel 25/12 403 (3,29 s) | ceia 24/12 288 | banho 26/12 195 | escada 169 | fogos 160. Dois >= 200 (200-999: repetir aluguel 1x com ajuste).
+Fila TikTok (Buffer, 2 de 10): 27/12 10:20 gato resgatado; 28/12 10:20 cartório. FB/IG: Zernio 1 par agendado 28/12 10:00/11:00 (cachorro gigante, jogos mentais); hoje sem post novo (dia ímpar). Carrossel de enquete de E338 NÃO está na fila Zernio (conferido).
