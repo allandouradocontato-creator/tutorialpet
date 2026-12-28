@@ -1,46 +1,43 @@
-Dados até 2026-12-21 07:15 (Fortaleza) — Zernio (FB, IG; sync 21/12 06:17) e Buffer (TikTok; agregado atualizado 20/12 14:08). 27ª edição (anterior 14/12). Amostra pequena: afirmo número, não causa. Posts <24h = parciais.
+Dados até 2026-12-28 07:10 (Fortaleza) — Zernio (FB, IG; sync 28/12 03:10) e Buffer (TikTok; agregado 28/12 06:59). 28ª edição (anterior 21/12). Amostra pequena: afirmo número, não causa. Posts <24h = parciais.
 ## 0. ERROS E ESTADO (topo)
-- Zernio: 8 posts em erro antigos (mídia inacessível), nenhum novo. Buffer: 0 em erro na janela 07-22/12.
-- FB/IG: 0 agendados agora; 21/12 é dia ímpar (certo). O 22/12 fica com o Agendador das 08:15 (E311).
-- TikTok agendado: 21/12 10:20 (cachorro resgatado) e 22/12 10:20 (dois gatos comendo); mídias 200. Depois de 22/12: nada.
-- Preço velho: 7 posts do FB de 26-30/11 com "9,90" seguem no ar (checado hoje no Zernio).
+- Zernio: 8 posts em erro, todos antigos (mídia inacessível, nenhum novo). Buffer: 0 em erro.
+- Agendado FB/IG: 1 par para hoje 28/12 (FB 10:00 "Cachorro gigante cansa mais com a cabeça", IG 11:00); depois nada. 29/12 é dia ímpar (certo).
+- Agendado TikTok: só 28/12 10:20 (cartório, 45 s) e 29/12 10:20 ("3 coisas que ninguém te conta", 42 s). 28/12 e 29/12 20:20 e 30/12+ VAZIOS (E342 aberta).
+- Gancho "3 coisas" é reprovado (E335) e está agendado 29/12 10:20 (id 6b312bfecd21efd2629bc9dd): listado no plano para a sessão do Allan trocar.
+- Preço velho: busca "9,90" no Zernio FB = 0 posts hoje (os 7 de 26-30/11 não aparecem mais). Landing ao vivo: R$ 27 e âncora R$ 97, sem 9,90.
+- Buffer: créditos de API = 0, mas leitura e create_post com URL pública funcionam (E316). Não precisa comprar.
 ## 1. Nossos números
-Desde 20/09 (Zernio, inclui comentários da própria página): FB 190 posts, 34.921 views, 455 curtidas, 99 comentários, 2 shares, 0 salvos, 211 cliques. IG 162 posts, 11.207 views, 199 curtidas, 92 comentários, 18 shares, 8 salvos.
-TikTok (Buffer grátis só lê 31 dias; 21/11-21/12): 19 posts, 4.907 views, 323 curtidas, 1 comentário, 7 shares, tempo médio 2,86 s.
-| Rede (posts ≥24h) | Views mediana | Retenção mediana | Interação | Seguidores |
+Desde 20/09 (Zernio): FB 193 posts, 35.623 views, 462 curtidas, 102 comentários (inclui da própria página), 2 shares, 213 cliques. IG 165 posts, 11.501 views, 206 curtidas, 95 comentários, 18 shares, 8 salvos.
+TikTok (Buffer grátis só lê 31 dias; 28/11-28/12): 34 posts, 8.450 views, 576 reações, 2 comentários, 11 shares, 2,24 s de tempo médio.
+| Rede (posts ≥24h) | Views mediana | Retenção | Interação | Seguidores |
 |---|---|---|---|---|
-| FB 14-18/12 (n4) | 131 (sem post de 14/12, anômalo: 223) | 3,2 s (sem o de 14/12) | 2 curtidas, 0 share | 20 (20 em 14/12) |
-| IG 14-18/12 (n4) | 50 | skip 60% (os 2 últimos: 79%) | 3 curtidas, 1 share | 10 (10) |
-| TikTok 14-19/12 (n6) | 154 | 1,96 s | 3 shares, 1 comentário | sem leitura |
-- Parciais (~21h, 20/12): FB 208 views/3,7 s; IG 48/skip 77%; TikTok 65/2,0 s.
-- Contra 08-12/12: views FB 223→131, IG 99→50, TikTok 269→154; TikTok 3,0→2,0 s. Menos posts em FB/IG, não dá para isolar causa.
-- Tema/gancho: melhor TikTok do mês = cachorro gigante "quer gastar energia, assiste isso" (741 views, 2 shares, 2,3 s). Melhor IG de 14-20 = gato e plantas (108, skip 52%). Sem meme curto no período: vídeos de 36 a 57 s, CTA = artigo.
-## 2. Gatilho: DISPAROU nas 3 redes
-FB 3,7 e 3,2 s (<6) nos 2 posts de 18-20/12; IG skip 77% e 79% (>70); TikTok 18-20/12 com 1,7/2,5/2,0 s (<4) e 1 share em 3. Plano: data/social/plano_de_mudanca_2026-12-21.md (E312-E315).
-Causa de processo achada: o gerador (agents/03_content_writer/roteiro_video.py) ainda pede vídeo de 30 a 45 s; a ordem de encurtar (16/10 e 27/10) não chegou a ele.
-## 3. Horários (Fortaleza; mesma grade seg-dom: n por dia da semana é 1-9, ruído)
-| Rede | Melhor 1 | Melhor 2 | Base (views, mediana) | Mudar? |
-|---|---|---|---|---|
-| FB | 10:00 | 14:00 | 10h 226 (n8), 14h 293 (n4), 19h 211 (n6) | Não: FB segue 10:00 em dia par |
-| IG | 11:00 | 20:00 | 11h 69 (n7), 15h 115 (n4), 20h 121 (n6) | Não: 11:00 fixado pelo Allan |
-| TikTok | 10:20 | 14:20 | 10-11h 170 (n10), 12-15h 341 (n3), 19-20h 152 (n5) | Sim, hipótese: 2º vídeo às 14:20 em vez de 20:20 |
-- Nunca duas redes no mesmo minuto: 10:00 FB, 10:20 TikTok, 11:00 IG, 14:00 FB, 14:20 TikTok, 20:00 IG.
-## 4. Hashtags e legenda
-- IG 3-5 (limite 5: https://tecnoblog.net/noticias/instagram-limita-numero-de-hashtags-em-posts/), TikTok 3-5, FB 0-3 (https://metricool.com/how-many-hashtags-to-use/).
-- Público (global, não é Brasil): FB ter/qua 12-20h, IG ter 13-19h e qua 12-21h, TikTok ter 14-18h e qua 13-20h (https://sproutsocial.com/insights/best-times-to-post-on-social-media-pt_br/). Sem fonte nova com número sobre páginas pet BR.
-- 3 modelos por rede em config/estrategia_social.yaml, com @vetnatasha (regra de ouro 50) e o CTA fixo do artigo.
-## 5. Interação e isca (estado, nada a criar)
-- Publicado: landing 200 com R$ 27 (âncora R$ 97); /7-erros.pdf 200 (PDF); /guia.html 200 (o caminho /captura/guia.html dá 404).
-- ManyChat GUIA: suspenso por decisão do Allan (21/10, isca descartada). Fluxo e texto da DM sem teste daqui (sem PC). Upsell R$ 47 não conferido.
-- Brevo transacional: 17 Retomada diz que não há; sem teste daqui. Não é pendência enquanto a isca estiver suspensa.
-- 5 perguntas por tema do lote (21-22/12): config/estrategia_social.yaml, perguntas_lote_2026_12_21.
-## 6. Painel (meta até 04/01; hipótese, sem promessa)
-FB: views ≥220, tempo ≥5 s, 1 share/semana, 1 comentário de terceiro/semana, 23 seguidores.
-IG: views ≥100, skip ≤65%, 1 share ou salvo/semana, 1 comentário de terceiro/semana, 13 seguidores.
-TikTok: views ≥200, tempo ≥3 s, 1 share a cada 4 posts, 1 comentário/semana, seguidores (ler no TikTok Studio).
+| FB 20-26/12 (n4) | 221 | 3,7/7,3/3,6/5,1 s (mediana 4,4) | 1-3 curtidas, 0 share | 21 (20 em 21/12) |
+| IG 20-26/12 (n4) | 86 | skip 73/52/58/66% (mediana 62%) | 0-5 curtidas, 0 share | 10 (10) |
+| TikTok 21-26/12 (n13) | 158 (últimos 5: 289) | 1,86 s (melhor: 3,3 s) | 3 shares, 0 comentário | sem leitura |
+- Parciais 27/12: TikTok gato adulto resgatado (21h) 300 views, 2,05 s; picolé de melancia (11h) 431 views, 1,87 s, 1 share.
+- Melhor da semana: TikTok "aluguel com pet e caução" 404 views, 3,3 s, 1 share (vídeo de 51 s). Melhor FB: arranhador 244 views, 7,3 s. Melhor IG: ceia/flores 116 views, skip 58%.
+- Contra 14-20/12: IG melhorou (skip 77-79% → 52-66%); FB e TikTok iguais. Views do TikTok subiram de ~143 para 300-435 nos 4 últimos. Sem manifest da branch media (o clone estoura na nuvem, E341): tema e gancho vêm do texto do post.
+## 2. Gatilho (regra_mudanca_rapida.md): DISPAROU em FB e TikTok; IG não
+FB 3,6 s (24/12) e 5,1 s (26/12) <6. TikTok 3,3/1,8/2,05 s (25-27/12) <4; compartilhamentos 1 em 4 posts = no limite. IG skip 58% e 66% ≤70: abaixo do limite, não dispara. Views acima da meta nas 3 (FB 221≥220, IG 86 mediana de 4, TikTok 289≥200; IG 113-116 nos 2 últimos).
+Causa de processo AINDA aberta: roteiro_video.py segue pedindo 30 a 45 s e os vídeos agendados têm 42 e 45 s; E312-E315 vencidas há 6 dias sem evidência. Plano: data/social/plano_de_mudanca_2026-12-28.md (E343-E345, dono novo: Operação).
+## 3. Horários (Fortaleza; grade igual seg-dom: n por dia da semana é 1-5, ruído)
+| Rede | Melhor 1 | Melhor 2 | Mudar? |
+|---|---|---|---|
+| FB | 10:00 | 14:00 | Não (10:00 em dia par; Zernio best_time n≤2, inconclusivo) |
+| IG | 11:00 | 20:00 | Não (11:00 fixado; Zernio n≤5, inconclusivo) |
+| TikTok | 10:20 | 14:20 (20:20 como 3º) | Não: 27/12 20:21 teve 431 views em 11h contra 300 do 10:21, n1 |
+- Nunca duas redes no mesmo minuto: 10:00 FB, 10:20 TikTok, 11:00 IG, 14:00 FB, 14:20 TikTok, 20:00 IG, 20:20 TikTok.
+## 4. Hashtags e legenda (mantidos; fontes não reabertas hoje)
+- IG 3-5 (limite 5: https://tecnoblog.net/noticias/instagram-limita-numero-de-hashtags-em-posts/), TikTok 3-5, FB 0-3 (https://metricool.com/how-many-hashtags-to-use/). Horários públicos globais: https://sproutsocial.com/insights/best-times-to-post-on-social-media-pt_br/. Sem fonte aberta nova sobre páginas pet BR.
+- Pergunta na legenda: 0 comentário de terceiro em 3 conteúdos (E338). Troca: enquete de 1 palavra; 3 modelos por rede em config/estrategia_social.yaml.
+## 5. Interação e isca (ESTADO verificado hoje)
+- Landing sozinho.tutorialpet.com.br: 200, R$ 27 (13 menções) e R$ 97 riscado, sem 9,90. /7-erros.pdf 200. /guia.html 200 (pelo curl; o primeiro teste deu 403 do firewall, repetição 200); captura/guia.html no repo do app existe, não é caminho público.
+- ManyChat GUIA: suspenso por decisão do Allan (21/10); fluxo e DM não checáveis da nuvem (sem PC). Upsell R$ 47 não conferido. Brevo transacional: sem teste daqui; não é pendência enquanto a isca estiver suspensa.
+- 5 perguntas por tema do lote 28-30/12: config/estrategia_social.yaml, rodada_2026_12_28.
+## 6. Painel (meta até 11/01; hipótese, sem promessa)
+FB: views ≥220, tempo ≥5 s, 1 share/semana, 1 comentário de terceiro/semana, 23 seguidores. IG: views ≥100, skip ≤65%, 1 share ou salvo/semana, 1 comentário de terceiro/semana, 12 seguidores. TikTok: views ≥250, tempo ≥3 s, 1 share a cada 4 posts, 1 comentário/semana, seguidores (TikTok Studio).
 Troca de gancho/CTA/horário: regra_mudanca_rapida.md (teste ≤3 dias, leitura 24h).
 ## 7. Decisões do Allan (reais)
-1) 7 posts do FB com R$ 9,90: apagar (recomendado; o checkout antigo foi desativado) ou editar.
-2) Thor EP1 v8 (formato curto de FB/IG, parado esperando OK): aprovar, pedir ajuste, ou seguir com reaproveitados.
+Nenhuma nova. Pedido de 21/12 (7 posts FB com 9,90) não se sustenta: 0 posts achados hoje. Compra de créditos do Buffer (E339) dispensável: leitura e agendamento por URL pública funcionam.
 ## 8. Sem dado
-Seguidores e cliques do TikTok; ManyChat e Brevo ao vivo; cliques por UTM; melhor dia da semana; desempenho de vídeo curto (nenhum saiu).
+Seguidores e cliques do TikTok; ManyChat e Brevo ao vivo; cliques por UTM; manifest da media; melhor dia da semana; vídeo curto (nenhum saiu: 8 dias após a ordem de 15-25 s).

@@ -1,7 +1,8 @@
 # Estratégia social (Estrategista de Redes Sociais, 16/10/2026 11:29). Só recomendação: nada aqui publica ou agenda sozinho.
 # Fontes: Zernio (FB, IG) e Buffer (TikTok). Metricool descontinuado em 13/10. Plano de mudança: data/social/plano_de_mudanca_16_10.md
-versao: 27
-atualizado_em: "2026-12-21 07:30 Fortaleza"
+versao: 28
+atualizado_em: "2026-12-28 07:30 Fortaleza"
+versao_anterior_atualizado_em_27: "2026-12-21 07:30"
 versao_anterior_atualizado_em_26: "2026-12-14 07:40"
 versao_anterior_atualizado_em_25: "2026-11-16 07:10"
 versao_anterior_atualizado_em_24: "2026-11-09 07:10"
@@ -34,7 +35,7 @@ horarios:
   facebook: {manha: "10:00", tarde: "14:00", noite: "19:00", curto: ["08:30", "21:00"]}   # 12:00 FECHADO em 01/11 (mediana 9 views, n9; E168)
   tiktok: {manha: "10:20", tarde: "14:20", noite: "20:20", meme_curto: "17:10"}
   instagram: {manha: "11:00 (TESTE E284: 12:30 por 3 dias)", tarde: "15:00", noite: "20:00", curto: ["21:10"]}   # 13:00 meme suspenso
-  grade_2_melhores: {facebook: ["10:00", "14:00"], instagram: ["11:00", "20:00"], tiktok: ["10:20", "14:20"]}   # 21/12; FB/IG: 1 post a cada 2 dias em 10:00/11:00
+  grade_2_melhores: {facebook: ["10:00", "14:00"], instagram: ["11:00", "20:00"], tiktok: ["10:20", "14:20"]}   # 28/12 (mantida; TikTok 20:20 como 3o); FB/IG: 1 post a cada 2 dias em 10:00/11:00
   dias: [seg, ter, qua, qui, sex, sab, dom]
   base_01_11: "Posts >=24h, 13/10+: FB 08h 342 (n6), 10h 213 (n15), 14h 225 (n15), 19h 209 (n18), 21h 292 (n6), 12h 9 (n9); IG 11h 32 (n15), 20h 52 (n18), 21h 122 (n7, curtos); TikTok 10:21 197 (n10), 14:21 201 (n13), 20:21 185 (n18). Formato pesa mais que hora. Metricool Instagram 2026 (24 mi posts, 01/07/2026): pico 20h; alcance qua 11-13h; interacao sab 9-13h."
   base: "Nossos dados (n pequeno, parciais): FB 10h ~210, 19h ~240; IG 11h 55-67, 20h 39-101. Zernio best_time inconclusivo. Benchmark Metricool PT jul/2026: FB 10-14h; IG/TikTok pico 18-21h."
@@ -579,3 +580,21 @@ rodada_2026_12_21:
     instagram: {views_mediana: 100, skip_max: 0.65, shares_ou_salvos_semana: 1, comentarios_terceiros_semana: 1, seguidores: 13}
     tiktok: {views_mediana: 200, tempo_medio_s: 3, shares_por_4_posts: 1, comentarios_semana: 1}
   plano: "data/social/plano_de_mudanca_2026-12-21.md"
+rodada_2026_12_28:   # Estrategista 28/12 07:30; gatilho FB e TikTok (IG nao). Plano: data/social/plano_de_mudanca_2026-12-28.md (E343-E345)
+  horarios: {facebook: ["10:00", "14:00"], instagram: ["11:00", "20:00"], tiktok: ["10:20", "14:20", "20:20"], mudar: false, base: "Zernio best_time n<=5 inconclusivo; TikTok 27/12 20:21 431 views/11h x 10:21 300 views/21h (n1)"}
+  hashtags: {instagram: "3-5", tiktok: "3-5", facebook: "0-3", fontes: ["https://tecnoblog.net/noticias/instagram-limita-numero-de-hashtags-em-posts/", "https://metricool.com/how-many-hashtags-to-use/"], dinheiro_direito: ["#direitodotutor", "#cachorro", "#cuidadospet", "#tutorialpet"], verao: ["#verao", "#cachorro", "#cuidadospet", "#tutorialpet"]}
+  cta_artigo: "Confira o artigo completo em tutorialpet.com.br"
+  modelos_legenda: "mantidos em modelos_legenda (v27); trocar a pergunta de legenda por enquete de 1 palavra (E338): '{gancho}\n{valor}\nResponde com 1 palavra: {opcao_a} ou {opcao_b}?\n{cta_artigo}\nDicas com a médica veterinária @vetnatasha.\n{hashtags}'"
+  perguntas_interacao:   # 1 palavra, sem alegacao de saude
+    dinheiro_direito: ["Seu aluguel aceita pet? Sim ou não?", "Você já pagou taxa de pet? Sim ou não?", "Seu condomínio aceita pet: sim, não ou depende?", "Seu pet tem documento ou só a carteirinha de vacina?", "Você já leu a convenção do condomínio? Sim ou não?"]
+    gato: ["Qual é o canto favorito do seu gato: sofá, caixa ou janela?", "Seu gato usa o arranhador? Sim ou não?", "Quantos gatos moram com você? Só o número", "Pote de água do seu gato: largo ou fundo?", "Seu gato come junto com outro? Sim ou não?"]
+    cachorro: ["Seu cachorro é de passeio ou de brincar em casa?", "Qual é o brinquedo favorito do seu cachorro? 1 palavra", "Banho do seu cachorro: toda semana ou quinzenal?", "Seu cachorro dorme na cama, no chão ou na caminha?", "Quantas horas seu cachorro fica sozinho? Só o número"]
+    verao_calor: ["Melancia ou banana para o seu cachorro?", "Seu pet prefere a sombra ou o ventilador?", "Água fresca: tigela ou fonte?", "Passeio de manhã ou à noite no calor?", "Seu pet tem caminha fresca? Sim ou não?"]
+    fogos_reveillon: ["Seu pet se esconde com fogos? Sim ou não?", "Onde seu pet fica no Réveillon: quarto, sala ou banheiro?", "Você fecha as cortinas na virada? Sim ou não?", "Seu pet dorme cedo na virada? Sim ou não?", "Música ou TV ligada na virada?"]
+  regras_teste:
+    leitura: "24 h; teste <=3 dias; n<5 por variacao = hipotese, nunca afirmar causa (decifrador_algoritmo)"
+    T1_duracao: {duracao_s: "15-25", cenas: 4, palavras_max: 60, n: 3, redes: [tiktok], vale: "tempo >=3 s em 2 de 3", reprova: "os 3 abaixo de 2,5 s"}
+    T2_tema_dinheiro_direito: {gancho: "pergunta com numero ou limite, ate 8 palavras", n: 3, redes: [tiktok], vale: "tempo >=3 s ou >=300 views em 2 de 3"}
+    T3_enquete_1_palavra: {formato: "carrossel estatico, pergunta + 2-3 opcoes no slide 1", n: 1, redes: [facebook, instagram], vale: ">=1 comentario de terceiro em 24 h"}
+    gatilho: {facebook: "tempo medio <6 s em 2+ posts", instagram: "skip >70% em 2+ posts", tiktok: "tempo medio <4 s ou <1 share a cada 4 posts"}
+  painel_ate_11_01: {facebook: "views>=220, tempo>=5 s, 1 share/sem, 1 comentario de terceiro/sem, 23 seguidores", instagram: "views>=100, skip<=65%, 1 share ou salvo/sem, 1 comentario de terceiro/sem, 12 seguidores", tiktok: "views>=250, tempo>=3 s, 1 share a cada 4 posts, 1 comentario/sem, seguidores no TikTok Studio"}
