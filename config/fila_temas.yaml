@@ -1839,4 +1839,11 @@ temas:
   status: pendente
 - termo: regras de convivencia para adotar segundo pet em casa
   pilar: adocao
+  status: rascunho_pronto
+  data: '2026-12-28'
+- termo: como adaptar cachorro resgatado da rua em apartamento
+  pilar: adocao
+  status: pendente
+- termo: como montar circuito de prateleiras para gatos na parede
+  pilar: produtos_compras
   status: pendente

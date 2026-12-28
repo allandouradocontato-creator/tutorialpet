@@ -1,0 +1,46 @@
+{
+  "titulo_video": "Regras de convivência para adotar um segundo pet",
+  "gancho_3s": "Vai adotar um segundo pet? Cuidado para a sua sala não virar um ringue!",
+  "cenas": [
+    {
+      "narracao": "Vai adotar um segundo pet? Cuidado para a sua sala não virar um ringue!",
+      "visual_busca_banco_livre": "curious dog looking sideways close up",
+      "texto_na_tela": "Segundo pet em casa?"
+    },
+    {
+      "narracao": "O primeiro encontro nunca deve ser dentro de casa. Apresente os dois em território neutro, na rua.",
+      "visual_busca_banco_livre": "two dogs sniffing grass outdoors",
+      "texto_na_tela": "Apresentação em território neutro"
+    },
+    {
+      "narracao": "Separe os recursos sagrados. Comida e água precisam ficar em cômodos diferentes para evitar brigas.",
+      "visual_busca_banco_livre": "dog eating food from bowl alone",
+      "texto_na_tela": "Potes de comida separados"
+    },
+    {
+      "narracao": "Nas primeiras semanas, mantenha o novato dormindo em um cômodo exclusivo para dar segurança a ambos.",
+      "visual_busca_banco_livre": "cat sleeping in cozy pet bed",
+      "texto_na_tela": "Quarto separado à noite"
+    },
+    {
+      "narracao": "Nunca deixe os dois sozinhos sem supervisão logo no começo. A adaptação exige paciência.",
+      "visual_busca_banco_livre": "dog looking through open doorway",
+      "texto_na_tela": "Sem supervisão? Nunca no início"
+    },
+    {
+      "narracao": "Se o estranhamento persistir por semanas, consulte um médico-veterinário ou profissional de comportamento.",
+      "visual_busca_banco_livre": "two calm dogs resting apart on carpet",
+      "texto_na_tela": "Tensão persistente? Consulte o veterinário"
+    }
+  ],
+  "chamada_final": "Respeite o tempo do seu pet e construa a harmonia aos poucos!",
+  "hashtags": [
+    "#adocaopet",
+    "#segundopet",
+    "#comportamentoanimal",
+    "#dicaspet",
+    "#caesegatos"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nVai adotar um segundo pet? Cuidado para a sua sala não virar um ringue!\n\n📖 Artigo completo: https://tutorialpet.com.br/regras-de-convivencia-para-adotar-segundo-pet-em-casa\n\n#adocaopet #segundopet #comportamentoanimal #dicaspet #caesegatos",
+  "slug": "regras-de-convivencia-para-adotar-segundo-pet-em-casa"
+}
