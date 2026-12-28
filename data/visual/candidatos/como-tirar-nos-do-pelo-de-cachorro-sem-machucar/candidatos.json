@@ -8,7 +8,7 @@
     "fotografo_url": "https://www.pexels.com/@suvan-chowdhury-37305",
     "largura": 2048,
     "altura": 1365,
-    "query": "dog tangled fur close up",
+    "query": "dog matted fur close up",
     "indice": 0,
     "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/0.jpg"
   },
@@ -21,22 +21,9 @@
     "fotografo_url": "https://www.pexels.com/@barnabas-davoti-31615494",
     "largura": 7952,
     "altura": 5304,
-    "query": "dog tangled fur close up",
+    "query": "dog matted fur close up",
     "indice": 1,
     "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/1.jpg"
-  },
-  {
-    "fonte": "pexels",
-    "id": 5840815,
-    "url_download": "https://images.pexels.com/photos/5840815/pexels-photo-5840815.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/close-up-of-a-tangled-fur-5840815/",
-    "fotografo": "kaboompics",
-    "fotografo_url": "https://www.pexels.com/@karola-g",
-    "largura": 6720,
-    "altura": 4480,
-    "query": "dog tangled fur close up",
-    "indice": 2,
-    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/2.jpg"
   },
   {
     "fonte": "pexels",
@@ -47,7 +34,20 @@
     "fotografo_url": "https://www.pexels.com/@erwin-bosman-118283",
     "largura": 8048,
     "altura": 5368,
-    "query": "dog tangled fur close up",
+    "query": "dog matted fur close up",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 19145890,
+    "url_download": "https://images.pexels.com/photos/19145890/pexels-photo-19145890.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/trimmer-and-scissors-for-grooming-19145890/",
+    "fotografo": "Goochie Poochie Grooming",
+    "fotografo_url": "https://www.pexels.com/@goochie-poochie",
+    "largura": 7360,
+    "altura": 4912,
+    "query": "dog matted fur close up",
     "indice": 3,
     "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/3.jpg"
   },
@@ -60,26 +60,26 @@
     "fotografo_url": "https://www.pexels.com/@karola-g",
     "largura": 6720,
     "altura": 4480,
-    "query": "dog tangled fur close up",
+    "query": "dog matted fur close up",
     "indice": 4,
     "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/4.jpg"
   },
   {
     "fonte": "pexels",
-    "id": 8498543,
-    "url_download": "https://images.pexels.com/photos/8498543/pexels-photo-8498543.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
-    "url_pagina": "https://www.pexels.com/photo/a-person-brushing-the-dog-s-fur-8498543/",
-    "fotografo": "Yaroslav Shuraev",
-    "fotografo_url": "https://www.pexels.com/@yaroslav-shuraev",
-    "largura": 6000,
-    "altura": 4000,
-    "query": "matted dog hair grooming",
+    "id": 28730603,
+    "url_download": "https://images.pexels.com/photos/28730603/pexels-photo-28730603.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/smiling-samoyeds-outdoors-in-ascot-vale-28730603/",
+    "fotografo": "Joolsmagools  ®️",
+    "fotografo_url": "https://www.pexels.com/@joolsmagools",
+    "largura": 3352,
+    "altura": 2514,
+    "query": "grooming fluffy dog no face",
     "indice": 5,
     "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/5.jpg"
   },
   {
     "fonte": "ia-flux",
-    "id": "ia0",
+    "id": "ia1",
     "url_download": "",
     "url_pagina": "https://www.tutorialpet.com.br",
     "fotografo": "Tutorial Pet (imagem gerada por IA)",
@@ -90,7 +90,7 @@
   },
   {
     "fonte": "ia-flux",
-    "id": "ia1",
+    "id": "ia2",
     "url_download": "",
     "url_pagina": "https://www.tutorialpet.com.br",
     "fotografo": "Tutorial Pet (imagem gerada por IA)",
@@ -98,16 +98,5 @@
     "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
     "indice": 7,
     "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/7.jpg"
-  },
-  {
-    "fonte": "ia-flux",
-    "id": "ia2",
-    "url_download": "",
-    "url_pagina": "https://www.tutorialpet.com.br",
-    "fotografo": "Tutorial Pet (imagem gerada por IA)",
-    "fotografo_url": "https://www.tutorialpet.com.br",
-    "query": "Professional photograph of a happy, healthy, well cared for dog, scene illustrat",
-    "indice": 8,
-    "arquivo": "data/visual/candidatos/como-tirar-nos-do-pelo-de-cachorro-sem-machucar/8.jpg"
   }
 ]
