@@ -230,3 +230,9 @@
 1. **"Meta de 2027 do tutor para o pet" (carrossel, 30/12: 3 opções, passeio, adestramento, check-up)** — vira compromisso público leve, tutor responde em 1 palavra. Risco: baixo (check-up sem alegação veterinária; só citar "consulta de rotina"). Custo: baixo.
 2. **"Foto do pet dormindo estranho" (convite a mandar foto nos comentários, 29/12)** — pedido fácil e divertido, gera comentário com foto. Risco: baixo (pedir só foto do pet, sem pessoas nem menores). Custo: nenhum.
 3. **"Palavra que o seu pet entende" (enquete de legenda, 28/12: passear, comer, petisco)** — todo tutor tem resposta imediata. Risco: baixo. Custo: nenhum.
+| 2026-12-28 09:30 | Diretor de Audiência | NEUTRO (teste não rodou): Zernio 28/12 ~09:20: FB 21 (parado desde 23/12), IG 10 (parado desde 09/12), TikTok sem dado (E184); terceiro 0 (1 comentário por post = link da própria página), DM novo 0; E338 não saiu (fila só tem 1 par cachorro gigante) = n=0, não conta PERDEU; ficha 2026-12-28_audiencia_corte_adiado.md, E347 (prazo 29/12, corte 31/12, plano B Grupos FB pelo Allan); sem pedido ao Allan; add_repo indisponível, repo já clonado |
+
+## Ideias novas (regra 36) — 28/12/2026
+1. **"Fim de ano: o que seu pet mais odeia? banho, escova ou unha" (carrossel, 29/12)** — resposta de 1 palavra. Risco: baixo (sem dica de saúde). Custo: baixo.
+2. **"Seu pet na virada: esconde, dorme ou late?" (enquete de legenda, 31/12)** — três opções num toque. Risco: médio (bem-estar: sem remédio, mandar procurar veterinário). Custo: nenhum.
+3. **"Foto do pet dormindo de jeito estranho" (convite a mandar foto, 30/12)** — gera comentário com foto. Risco: baixo (só pet, sem pessoas/menores). Custo: nenhum.

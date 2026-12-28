@@ -51,3 +51,4 @@ Skill: biblioteca/habilidades/audiencia_ganchos_e_cadencia.md (v2, 22/10/2026). 
 2026-12-18 | regra aplicada: gatilho de corte da ficha só vale com teste rodado; post FB/IG de 18/12 não existiu | FB 20, IG 10, terceiro 0, pergunta de 1 palavra n=0 | mantém; corte válido 21/12
 2026-12-19 | regra aplicada: pergunta de 1 palavra no fim (E292/E299) | post 18/12 saiu sem a pergunta; FB 20, IG 10, terceiro 0 (n=0) | mantém; enquete binária nos posts de 20/12, corte 21/12
 2026-12-21 | regra aplicada (procedimento 3): retenção boa não há e comentário zero; uma peça por vez = só o CTA (nome do pet) a partir de 24/12 | n=1 conteúdo em 2 redes: terceiro 0, FB 3,7 s, IG 4,0 s | mantém
+2026-12-28 | regra aplicada: corte só vale com teste rodado (procedimento 3) | E338 não saiu, n=0; FB 21, IG 10, terceiro 0 | mantém; E347 prazo 29/12, corte 31/12
