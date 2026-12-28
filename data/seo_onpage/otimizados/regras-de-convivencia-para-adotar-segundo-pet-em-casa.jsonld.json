@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Regras de convivencia para adotar segundo pet em casa: guia prático",
+    "description": "Regras de convivencia para adotar segundo pet em casa: guia prático. Ah, a inocência de achar que ter dois bichos em casa vai ser igual a comercial de...",
+    "datePublished": "2026-12-28",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/regras-de-convivencia-para-adotar-segundo-pet-em-casa",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/regras-de-convivencia-para-adotar-segundo-pet-em-casa"
+    },
+    "image": "https://tutorialpet.com.br/imagens/regras-de-convivencia-para-adotar-segundo-pet-em-casa.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O cachorro antigo pode rejeitar o novo pet para sempre?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não necessariamente para sempre, mas o estranhamento inicial é normal. Se a tensão persistir por semanas sem melhora, consulte um médico-veterinário ou um profissional de comportamento animal.  * **Posso dar petiscos juntos logo no começo?** Evite. Petiscos geram alta competição. Dê atenção e prêmios em momentos separados para que nenhum sinta que precisa disputar o seu carinho.  * **Preciso deixar os dois sozinhos em casa no primeiro dia?** Nunca. Deixe-os sempre separados por portões ou portas fechadas quando você precisar sair, até ter certeza absoluta de que convivencem em paz."
+        }
+      }
+    ]
+  }
+}
