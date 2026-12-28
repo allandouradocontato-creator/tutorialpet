@@ -1718,7 +1718,8 @@ temas:
   status: pendente
 - termo: como funciona o sistema de identificacao pet obrigatorio em viagens
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-28'
 - termo: como higienizar caminhas e brinquedos de cachorro corretamente
   pilar: cuidados_diarios
   status: pendente
@@ -1845,5 +1846,8 @@ temas:
   pilar: adocao
   status: pendente
 - termo: como montar circuito de prateleiras para gatos na parede
+  pilar: produtos_compras
+  status: pendente
+- termo: quais itens essenciais nao podem faltar no enxoval de um gato senior
   pilar: produtos_compras
   status: pendente
