@@ -274,3 +274,11 @@ Decisão do dia: sem insumo no portão (fetch da branch media estoura de novo, v
 ## 27/12/2026 19:24 (Operador, 2ª rodada)
 Sem leitura nova de 24 h (gato resgatado 27/12 10:20 fecha amanhã 07:41). FB 21 / IG 10 sem ganho. Sem insumo novo e seguro para 14:20/20:20: nada agendado para não duplicar vídeo já publicado (reciclar-potes). Decisão mantida da manhã: repetir tema aluguel/caução 1x com abertura movimento + texto no 1º 1,5 s (E341).
 2026-12-27 19:35 | TikTok | petiscos congelados (cachorro, verão) | 'melancia ou banana?' | agendado 20:20, ler 28/12 20:20 | primeira abertura de utilidade/verão; pacote recomendado na E314
+
+## 28/12/2026 07:41 (Operador, leitura 24 h; Buffer sync 28/12 06:59 Fortaleza)
+26/12 | TikTok | banho / cheiro forte | "tomou banho ontem" | 435 views, 19 curtidas, 0 compart., 1,81 s (sync de 27/12 mostrava 195: o Buffer atrasa) | 200-999: repetir 1x com ajuste (abertura movimento + texto no 1º 1,5 s); sem pacote novo de banho no estoque, ver E346
+27/12 | TikTok | gato resgatado (adulto, 1 cômodo) | - | 300 views (~21 h), 20 curtidas, 2,05 s | parcial, fecha 29/12; 200-999 provisório
+27/12 | TikTok | petiscos congelados (cachorro, verão) | "melancia ou banana?" | 431 views (~11 h), 52 curtidas (12,3% eng.), 1 compart., 1,87 s | parcial; melhor engajamento do mês, utilidade/verão: hipótese, não causa; fecha 28/12 20:20
+Direção (amostra pequena): 3 TikToks seguidos acima de 200 (435/300/431) após 17 abaixo; tema útil de cuidado (banho, petisco de verão) e dinheiro/direito (aluguel 403) vão melhor que medo/gato estressa; tempo médio segue 1,8-2,1 s, o 1º segundo continua o gargalo. FB 21 e IG 10 sem ganho.
+Decisão do dia: sem insumo seguro para 14:20/20:20 (E346); nada agendado para não duplicar nem repetir gancho reprovado; 29/12 10:20 "3 coisas" é gancho reprovado já na fila (avisar).
+

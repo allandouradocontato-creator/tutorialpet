@@ -7,3 +7,4 @@
 18/12/2026 | operador_audiencia | regra 24 h: TikTok cachorro gigante 741 views (200-999) vira ficha de repetição; sem pacote na media o laço não fecha; não agendar FB/IG antes do Agendador 08:15 (evita duplicata E298)
 2026-12-20 | operador_audiencia | rodada sem extras (Buffer sem upload/créditos 0); 4º dia seguido de TikTok <200 em temas de medo/filhote; só cachorro gigante passou de 200
 2026-12-23 | operador_audiencia | rodada: 2 de 3 no TikTok; estoque da media esgotado (3 reprovados no portão: artigo 404, gancho reprovado, cachorro triste); antes de agendar, checar artigo 200 + quadros; E328 aberta
+2026-12-28 | operador_audiencia | rodada: Buffer atrasa o sync (banho 195 -> 435 em 1 dia): ler sempre o sync mais novo antes de decidir; estoque da media sem pacote inédito com artigo 200 (E346); URL de artigo é tutorialpet.com.br/<slug>/ (sem /blog)

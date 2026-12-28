@@ -410,3 +410,15 @@ ALERTA TOPO: (1) TikTok hoje 1 de 3: 14:20 já passou vazio e 20:20 (daqui a ~55
 Fila TikTok (Buffer, 2 de 10): 28/12 10:20 cartório; 29/12 10:20 "3 coisas" (espaços da casa). Zernio: 1 par FB/IG 28/12 (cachorro gigante). Buffer erros: só os 4 antigos de 10-13/11 (conta TikTok banida na época; ignorados).
 Views 24 h: sem leitura nova desde 07:41 (gato resgatado de hoje 10:20 ainda <24 h).
 Atualização 27/12 19:35 (disparo do Vigia): TikTok 20:20 de hoje AGENDADO (Buffer 6b31909bff2c8162da94ab1d, status scheduled, dueAt 23:20Z): petiscos congelados (cachorro, utilidade, artigo 200, vídeo no commit 1485801 da media; legenda nova com @vetnatasha e pergunta "melancia ou banana?"; IA ligada). Hoje TikTok 2 de 3 (14:20 perdido). Créditos API 0 não impediram create_post com URL pública (E316).
+
+## Rodada 28/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores (Buffer só views, E184; ler no TikTok Studio via PC). (2) TikTok hoje 1 de 3 (10:20 cartório, Buffer 6b2d6fd6780f48bf2a7b7687, scheduled); 14:20 e 20:20 vazios: nenhum pacote da media com artigo 200 e inédito (E346). (3) TikTok 29/12 10:20 "3 coisas que ninguém te conta" (6b312bfecd21efd2629bc9dd) é gancho reprovado (E335): trocar. (4) Buffer créditos de API = 0 (E339). (5) Zernio: mesmos 8 falhos antigos (mídia inacessível), não reenviados. (6) add_repo indisponível; usei o clone local (main dc03d4e).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | 0 (+1 em 23/12) |
+| Instagram | 10 (164 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO (Buffer só views) | ? |
+Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
+Views 24 h+ (Buffer, sync 28/12 06:59): banho 26/12 435 (1,81 s) | gato resgatado 27/12 300 (~21 h, 2,05 s) | petiscos 27/12 431 (~11 h, 52 curtidas, 1 compart.). Nenhum >= 1.000.
+Fila: TikTok 28/12 10:20 cartório; 29/12 10:20 "3 coisas". FB/IG: par 28/12 10:00/11:00 cachorro gigante/jogos mentais (Zernio 6b2fdb3d0e1925ab7d224f6c / 6b2fdb480adff5e26a2ddfc9). Teto Buffer: 2 de 10.
+
