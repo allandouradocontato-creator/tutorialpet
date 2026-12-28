@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 33349633,
+    "url_download": "https://images.pexels.com/photos/33349633/pexels-photo-33349633.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-portrait-of-fluffy-shih-tzu-dog-33349633/",
+    "fotografo": "William ZALI",
+    "fotografo_url": "https://www.pexels.com/@william-zali-7863870",
+    "largura": 4288,
+    "altura": 2848,
+    "query": "dog with messy fur close up",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-dos-pelos-de-cachorro-sem-tosar/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 144608,
+    "url_download": "https://images.pexels.com/photos/144608/pexels-photo-144608.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/white-medium-coat-medium-dog-144608/",
+    "fotografo": "Suvan Chowdhury",
+    "fotografo_url": "https://www.pexels.com/@suvan-chowdhury-37305",
+    "largura": 2048,
+    "altura": 1365,
+    "query": "dog with messy fur close up",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-dos-pelos-de-cachorro-sem-tosar/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 18118026,
+    "url_download": "https://images.pexels.com/photos/18118026/pexels-photo-18118026.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/little-dog-on-a-floor-18118026/",
+    "fotografo": "ramon rangel",
+    "fotografo_url": "https://www.pexels.com/@ramon-rangel-661975902",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "dog with messy fur close up",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-dos-pelos-de-cachorro-sem-tosar/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 35698946,
+    "url_download": "https://images.pexels.com/photos/35698946/pexels-photo-35698946.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/35698946/",
+    "fotografo": "Erwin Bosman",
+    "fotografo_url": "https://www.pexels.com/@erwin-bosman-118283",
+    "largura": 8048,
+    "altura": 5368,
+    "query": "dog with messy fur close up",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-dos-pelos-de-cachorro-sem-tosar/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 30226410,
+    "url_download": "https://images.pexels.com/photos/30226410/pexels-photo-30226410.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/golden-dog-in-a-natural-outdoor-setting-30226410/",
+    "fotografo": "Giovanny  Vargas",
+    "fotografo_url": "https://www.pexels.com/@giovanny-vargas-1310043640",
+    "largura": 5184,
+    "altura": 3456,
+    "query": "dog with messy fur close up",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-dos-pelos-de-cachorro-sem-tosar/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 1436139,
+    "url_download": "https://images.pexels.com/photos/1436139/pexels-photo-1436139.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cream-toy-poodle-puppy-in-bathtub-1436139/",
+    "fotografo": "Benjamin Lehman",
+    "fotografo_url": "https://www.pexels.com/@benjaminlehman",
+    "largura": 5760,
+    "altura": 3840,
+    "query": "matted dog fur grooming",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-tirar-nos-dos-pelos-de-cachorro-sem-tosar/5.jpg"
+  }
+]
