@@ -568,7 +568,8 @@ temas:
   data: '2026-12-25'
 - termo: como tirar nós dos pelos de cachorro sem tosar
   pilar: cuidados_diarios
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-28'
 - termo: como acostumar filhote com a coleira dentro de casa
   pilar: primeiros_passos_filhotes
   status: rascunho_pronto
@@ -1835,4 +1836,7 @@ temas:
   status: pendente
 - termo: sinais de estresse em gatos que mudaram de casa recentemente
   pilar: comportamento
+  status: pendente
+- termo: regras de convivencia para adotar segundo pet em casa
+  pilar: adocao
   status: pendente
