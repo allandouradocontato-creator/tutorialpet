@@ -1,0 +1,53 @@
+{
+  "titulo_video": "Como funciona a identificação pet obrigatória em viagens",
+  "gancho_3s": "3 coisas que ninguém te conta sobre viajar com cachorro.",
+  "cenas": [
+    {
+      "narracao": "3 coisas que ninguém te conta sobre viajar com cachorro.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Vai viajar e temeu a burocracia?"
+    },
+    {
+      "narracao": "[thoughtful] A identificação é a ferramenta legal que garante a segurança do seu cachorro em viagens.",
+      "visual_busca_banco_livre": "dog looking out car window travel",
+      "texto_na_tela": "Segurança na viagem"
+    },
+    {
+      "narracao": "Ela vincula o animal ao tutor e evita fraudes ou problemas na estrada.",
+      "visual_busca_banco_livre": "cat looking out window curious",
+      "texto_na_tela": "Vínculo e rastreabilidade"
+    },
+    {
+      "narracao": "[short pause] O microchip é aquele aparelhinho do tamanho de um grão de arroz colocado sob a pele.",
+      "visual_busca_banco_livre": "puppy close up face macro",
+      "texto_na_tela": "O microchip"
+    },
+    {
+      "narracao": "Ele guarda um código único que é lido por scanners em barreiras e aeroportos.",
+      "visual_busca_banco_livre": "dog sitting alert listening",
+      "texto_na_tela": "Padrão internacional"
+    },
+    {
+      "narracao": "[smiling] Pra viagens de carro aqui no Brasil, coleira com plaquinha costuma ser o básico.",
+      "visual_busca_banco_livre": "cat wearing collar close up",
+      "texto_na_tela": "Plaquetas de identificação"
+    },
+    {
+      "narracao": "[softly] Consulte sempre um médico-veterinário pra checar a documentação e a saúde dele direitinho.",
+      "visual_busca_banco_livre": "dog resting calm indoor",
+      "texto_na_tela": "Consulte um veterinário"
+    }
+  ],
+  "chamada_final": "Você sabia que a gente também tem um blog só sobre pets e sobre como crescer e aprender com eles? É só entrar em tutorialpet.com.br. [warmly] Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#viagemcompet",
+    "#identificacaopet",
+    "#microchippet",
+    "#dicapet",
+    "#viagemanimal"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nVai viajar com seu pet? Cuidado com a identificação obrigatória!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-funciona-o-sistema-de-identificacao-pet-obrigatorio-em-viagens\n\n#viagemcompet #identificacaopet #microchippet #dicapet #viagemanimal",
+  "slug": "como-funciona-o-sistema-de-identificacao-pet-obrigatorio-em-viagens",
+  "molde_gancho": "abertura_lista_ninguem_conta",
+  "cta_indice": 3
+}

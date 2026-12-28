@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 6234610,
+    "url_download": "https://images.pexels.com/photos/6234610/pexels-photo-6234610.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/veterinarian-checking-up-the-dog-using-an-ultrasound-machine-6234610/",
+    "fotografo": "Tima Miroshnichenko",
+    "fotografo_url": "https://www.pexels.com/@tima-miroshnichenko",
+    "largura": 5769,
+    "altura": 3846,
+    "query": "dog passport travel vet check",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-funciona-o-sistema-de-identificacao-pet-obrigatorio-em-viagens/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 7469212,
+    "url_download": "https://images.pexels.com/photos/7469212/pexels-photo-7469212.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/volunteers-checking-on-a-dog-7469212/",
+    "fotografo": "Mikhail Nilov",
+    "fotografo_url": "https://www.pexels.com/@mikhail-nilov",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "dog passport travel vet check",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-funciona-o-sistema-de-identificacao-pet-obrigatorio-em-viagens/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 6235124,
+    "url_download": "https://images.pexels.com/photos/6235124/pexels-photo-6235124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/man-holding-dog-while-talking-to-a-woman-6235124/",
+    "fotografo": "Tima Miroshnichenko",
+    "fotografo_url": "https://www.pexels.com/@tima-miroshnichenko",
+    "largura": 5599,
+    "altura": 3733,
+    "query": "dog passport travel vet check",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-funciona-o-sistema-de-identificacao-pet-obrigatorio-em-viagens/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 7474858,
+    "url_download": "https://images.pexels.com/photos/7474858/pexels-photo-7474858.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-volunteer-checking-the-dog-7474858/",
+    "fotografo": "Mikhail Nilov",
+    "fotografo_url": "https://www.pexels.com/@mikhail-nilov",
+    "largura": 3936,
+    "altura": 2624,
+    "query": "dog passport travel vet check",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-funciona-o-sistema-de-identificacao-pet-obrigatorio-em-viagens/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 7469228,
+    "url_download": "https://images.pexels.com/photos/7469228/pexels-photo-7469228.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/man-checking-on-a-dog-7469228/",
+    "fotografo": "Mikhail Nilov",
+    "fotografo_url": "https://www.pexels.com/@mikhail-nilov",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "dog passport travel vet check",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-funciona-o-sistema-de-identificacao-pet-obrigatorio-em-viagens/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 33394322,
+    "url_download": "https://images.pexels.com/photos/33394322/pexels-photo-33394322.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cute-kitten-receiving-care-at-veterinary-clinic-33394322/",
+    "fotografo": "Tahir Xəlfəquliyev",
+    "fotografo_url": "https://www.pexels.com/@tahir",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "cat microchip scanner veterinary",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-funciona-o-sistema-de-identificacao-pet-obrigatorio-em-viagens/5.jpg"
+  }
+]
