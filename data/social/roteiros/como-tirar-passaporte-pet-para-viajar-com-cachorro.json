@@ -1,0 +1,42 @@
+{
+  "titulo_video": "Como tirar passaporte pet para viajar com cachorro",
+  "gancho_3s": "Quanto custa tirar passaporte para cachorro?",
+  "cenas": [
+    {
+      "narracao": "Quanto custa tirar passaporte para cachorro?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Vai viajar com seu cachorro?"
+    },
+    {
+      "narracao": "O passaporte do MAPA facilita viagens nacionais e internacionais do seu cachorro.",
+      "visual_busca_banco_livre": "dog looking out car window close up",
+      "texto_na_tela": "PASSAPORTE PET DO MAPA"
+    },
+    {
+      "narracao": "[short pause] O cachorro precisa ter microchip ISO e carteira de vacinação antirrábica em dia.",
+      "visual_busca_banco_livre": "puppy getting microchip scan close up",
+      "texto_na_tela": "MICROCHIP E VACINA DA RAIVA"
+    },
+    {
+      "narracao": "Um veterinário cadastrado no sistema do MAPA preenche os dados de saúde.",
+      "visual_busca_banco_livre": "dog sitting at vet clinic calm",
+      "texto_na_tela": "VETERINÁRIO CADASTRADO NO MAPA"
+    },
+    {
+      "narracao": "Faça o requerimento online e agende o atendimento presencial no Vigiagro.",
+      "visual_busca_banco_livre": "dog travelling in carrier box ready",
+      "texto_na_tela": "REQUERIMENTO ONLINE E VIGIAGRO"
+    }
+  ],
+  "chamada_final": "Manda pra aquele amigo que acabou de ganhar um pet. Ele vai agradecer! [smiling] Aqui é a Duda, do Tutorial Pet. [warmly]",
+  "hashtags": [
+    "#passaportepet",
+    "#viagemcompet",
+    "#cachorro",
+    "#dicapet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nO passaporte do seu cachorro sai direto pelo Ministério da Agricultura com microchip e vacina em dia!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-tirar-passaporte-pet-para-viajar-com-cachorro\n\n#passaportepet #viagemcompet #cachorro #dicapet",
+  "slug": "como-tirar-passaporte-pet-para-viajar-com-cachorro",
+  "molde_gancho": "abertura_pensar",
+  "cta_indice": 5
+}

@@ -1,0 +1,35 @@
+{
+  "titulo_video": "Como tirar passaporte pet para viajar com cachorro",
+  "gancho_3s": "O passaporte do seu cachorro sai direto pelo Ministério da Agricultura com microchip e vacina em dia!",
+  "cenas": [
+    {
+      "narracao": "O passaporte pet do MAPA facilita viagens nacionais e internacionais do seu cão.",
+      "visual_busca_banco_livre": "dog looking out car window close up",
+      "texto_na_tela": "PASSAPORTE PET DO MAPA"
+    },
+    {
+      "narracao": "O cão precisa ter microchip ISO e carteira de vacinação antirrábica rigorosamente em dia.",
+      "visual_busca_banco_livre": "puppy getting microchip scan close up",
+      "texto_na_tela": "MICROCHIP E VACINA DA RAIVA"
+    },
+    {
+      "narracao": "Um veterinário cadastrado no sistema do MAPA preenche os dados iniciais de saúde.",
+      "visual_busca_banco_livre": "dog sitting at vet clinic calm",
+      "texto_na_tela": "VETERINÁRIO CADASTRADO NO MAPA"
+    },
+    {
+      "narracao": "Faça o requerimento online e agende o comparecimento presencial na unidade do Vigiagro.",
+      "visual_busca_banco_livre": "dog travelling in carrier box ready",
+      "texto_na_tela": "REQUERIMENTO ONLINE E VIGIAGRO"
+    }
+  ],
+  "chamada_final": "Consulte um médico-veterinário e o portal do governo para orientações de saúde e emissão.",
+  "hashtags": [
+    "#passaportepet",
+    "#viagemcompet",
+    "#cachorro",
+    "#dicapet"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nO passaporte do seu cachorro sai direto pelo Ministério da Agricultura com microchip e vacina em dia!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-tirar-passaporte-pet-para-viajar-com-cachorro\n\n#passaportepet #viagemcompet #cachorro #dicapet",
+  "slug": "como-tirar-passaporte-pet-para-viajar-com-cachorro"
+}
