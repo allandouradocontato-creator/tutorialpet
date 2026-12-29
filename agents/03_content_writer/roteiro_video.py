@@ -19,14 +19,14 @@ if str(ROOT) not in sys.path:
 from core.config import load_env_file  # noqa: E402
 from core.llm import gerar_texto  # noqa: E402
 
-SISTEMA = """Você cria roteiros de vídeo vertical (9:16) de 30 a 45 segundos para Reels do Instagram e Facebook, em pt-BR.
+SISTEMA = """Você cria roteiros de vídeo vertical (9:16) de 15 a 25 segundos para Reels do Instagram e Facebook, em pt-BR.
 O vídeo deve ILUSTRAR exatamente o que o artigo ensina — nada fora do artigo.
 Regras: sem inventar estudo ou estatística, sem credencial veterinária, orientar procurar veterinário em saúde.
 Responda SOMENTE com JSON válido (sem crases) neste formato:
 {"titulo_video": str, "gancho_3s": str,
  "cenas": [{"narracao": str, "visual_busca_banco_livre": str (termos em inglês para Pexels/Pixabay; SOMENTE o animal em cena, nunca pessoas, mãos, donos ou crianças: ex. "puppy chewing toy close up", "dog sleeping on floor"), "texto_na_tela": str}],
  "chamada_final": str, "hashtags": [str]}
-Use de 5 a 7 cenas, narração total até 110 palavras."""
+Use 4 cenas, narração total até 60 palavras. O RESULTADO ou a resposta vem já na 1ª cena (nada de enrolar na abertura); a 1ª cena abre com movimento e texto grande na tela."""
 
 
 def ler_artigo(path: Path) -> tuple[dict, str]:

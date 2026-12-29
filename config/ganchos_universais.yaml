@@ -51,12 +51,12 @@ moldes:   # ordenados por desempenho/frequência na validação; [colchetes] = p
     status: "SEM EVIDÊNCIA SUFICIENTE nesta rodada (busca em inglês 'stop doing this': seviionata 224,7k views, 60,7k curtidas (27%), 2,5k shares (1,1%), 22 s, mas sem legenda legível; gancho exato não confirmado)"
   - id: abertura_pensar
     tipo: "reflexao / emocional"
-    molde: "Você já parou pra pensar que [afirmação que mexe com a pessoa]?"
+    molde: "Quanto [custa/vale/dura] [rotina do pet] por [período]? (pergunta de rotina com número ou limite, até 8 palavras, sem alegação de saúde)"
     status: "VALIDADO (indício; 1 vídeo)"
     metricas: "max.pinheiroo 20,6k views, 406 shares (2,0%), 36 s; CTA explícito no fim (ver cta_observados)"
   # moldes da lista inicial NÃO testados nesta rodada (mantidos como hipótese das fontes iniciais; usar com menos prioridade):
   - {id: abertura_lacuna, tipo: lacuna_de_curiosidade, molde: "[Resultado surpreendente] em [prazo], e eu vou te mostrar como.", status: "NÃO TESTADO"}
-  - {id: abertura_dor, tipo: dor, molde: "Se [frustração específica] continua acontecendo com você, começa por aqui.", status: "NÃO TESTADO"}
+  - {id: abertura_dor, tipo: dor, molde: "[Limite ou número] que todo tutor de pet erra em [rotina]? (pergunta de até 8 palavras, sem alegação de saúde)", status: "NÃO TESTADO"}
   - {id: abertura_promessa, tipo: promessa, molde: "Em [prazo curto] você vai aprender [resultado específico].", status: "NÃO TESTADO"}
   - {id: abertura_transformacao, tipo: transformacao, molde: "Há [tempo] eu estava [ponto de partida]. Hoje, [resultado].", status: "NÃO TESTADO"}
   - {id: abertura_lista, tipo: lista_numerada, molde: "[Número] [coisas] que [resultado] (a número [N] muda tudo).", status: "parcialmente validado pela lista 'coisas que...' acima"}
