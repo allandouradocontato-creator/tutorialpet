@@ -282,3 +282,13 @@ Sem leitura nova de 24 h (gato resgatado 27/12 10:20 fecha amanhã 07:41). FB 21
 Direção (amostra pequena): 3 TikToks seguidos acima de 200 (435/300/431) após 17 abaixo; tema útil de cuidado (banho, petisco de verão) e dinheiro/direito (aluguel 403) vão melhor que medo/gato estressa; tempo médio segue 1,8-2,1 s, o 1º segundo continua o gargalo. FB 21 e IG 10 sem ganho.
 Decisão do dia: sem insumo seguro para 14:20/20:20 (E346); nada agendado para não duplicar nem repetir gancho reprovado; 29/12 10:20 "3 coisas" é gancho reprovado já na fila (avisar).
 
+
+## 29/12/2026 07:41 (Operador, leitura 24 h; Buffer sync 29/12 08:34 Fortaleza)
+27/12 | TikTok | gato resgatado (adulto, 1 cômodo) | - | 416 views, 30 curtidas, 2 compart., 2,15 s | 200-999: repetir 1x com ajuste (abertura movimento + texto no 1º 1,5 s); sem pacote de gato no estoque
+27/12 | TikTok | petiscos congelados (cachorro, verão) | "melancia ou banana?" | 440 views, 54 curtidas (12,5% eng.), 1 compart., 1,91 s | 200-999: melhor engajamento do mês; repetir 1x com tema vizinho de verão/utilidade (ex.: hidratação, passeio no calor)
+28/12 | TikTok | cartório / certidão do pet | dor de direito | 134 views (~22 h), 5 curtidas, 1,67 s | <200: não repetir o ângulo "cartório"; direito/dinheiro só com tema de bolso (taxa/caução)
+28/12 | FB | cachorro gigante, jogos mentais | "qual jogo?" | impressões 230, alcance 197, 1 comentário, 0 clique, 0 seguidor | NEUTRO
+28/12 | IG | cachorro gigante, jogos mentais | "qual jogo?" | 24 views, alcance 22 (~17 h, parcial), 3,74 s, 0 compart. | parcial; fecha 30/12
+26/12 | FB/IG | cachorro pede comida (legumes) | "qual legume?" | FB alcance 198, 3 reações, 1 clique, 0 seguidor; IG 113 views, alcance 102, 5 curtidas, 4,31 s, 0 compart./salvamento, 0 seguidor | NEUTRO
+Direção (amostra pequena): 5 dos últimos 6 TikToks acima de 200 (435/416/440/403/288) após 17 abaixo; temas de cuidado útil (banho, petisco de verão, adoção de gato adulto) e bolso do tutor (aluguel) sustentam 400+; sem nenhum >= 1.000; tempo médio segue 1,7-2,2 s, o 1º segundo continua o gargalo. FB 21 e IG 10 sem ganho (IG 10 desde 09/12).
+Decisão do dia: nenhum gancho reprovado volta; "3 coisas que ninguém te conta" (29/12 10:20, reprovado em E335) segue na fila e NÃO foi apagado porque não há substituto pronto (apagar deixaria o dia vazio); 14:20/20:20 sem insumo seguro (E346, Agendador 08:15 cobre).
