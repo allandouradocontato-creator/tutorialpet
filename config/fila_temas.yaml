@@ -618,7 +618,8 @@ temas:
   status: pendente
 - termo: como escolher comedouros interativos seguros para caes de pequeno porte
   pilar: produtos_compras
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-29'
 - termo: como socializar um gatinho filhote com outros animais da casa
   pilar: primeiros_passos_filhotes
   status: pendente
@@ -1850,4 +1851,7 @@ temas:
   status: pendente
 - termo: quais itens essenciais nao podem faltar no enxoval de um gato senior
   pilar: produtos_compras
+  status: pendente
+- termo: como funciona o microchip em caes e gatos no brasil
+  pilar: utilidade_publica
   status: pendente
