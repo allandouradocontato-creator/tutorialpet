@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como escolher comedouros interativos seguros para caes de pequeno porte: guia prático",
+    "description": "Como escolher comedouros interativos seguros para caes de pequeno porte: guia prático. Seu cachorro pequeno come como se o mundo fosse acabar nos...",
+    "datePublished": "2026-12-29",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-escolher-comedouros-interativos-seguros-para-caes-de-pequeno-porte",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-escolher-comedouros-interativos-seguros-para-caes-de-pequeno-porte"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-escolher-comedouros-interativos-seguros-para-caes-de-pequeno-porte.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Qualquer cachorro pequeno pode usar comedouro interativo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, desde que respeitadas as características físicas e a saúde bucal dele. Pets muito idosos ou com dentes moles precisam de relevos de borracha macia e alimentos mais pastosos. Em caso de dúvidas sobre a dentição, consulte sempre o médico-veterinário."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quantas vezes ao dia posso oferecer comida nesses recipientes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Você pode servir todas as refeições diárias no comedouro lento, dividindo a porção recomendada pelo veterinário em duas ou três vezes ao dia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como lavar comedouros com tantos cantinhos difíceis?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Deixe o comedouro de molho em água morna com detergente neutro por cerca de dez minutos. Em seguida, use uma escovinha de dentes macia exclusiva para alcançar os cantos dos labirintos antes de enxaguar bem."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O comedouro interativo substitui o passeio diário?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não substitui. Ele gasta energia mental e diminui a ansiedade na hora do prato, mas o pet ainda precisa farejar a rua, caminhar e socializar todos os dias."
+        }
+      }
+    ]
+  }
+}
