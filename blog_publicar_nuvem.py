@@ -190,6 +190,17 @@ def preparar(slug: str, indice: str, media: Path | None) -> None:
             if idx is None:
                 if motivo.startswith("visao indisponivel"):
                     print("[capa] nao verificada:", motivo)
+                    # Vigia 29/12/2026: sem visao, o indice recebido (0) ia ao ar mesmo proibido (cachorro rosnando, 3 vezes no dia).
+                    # Agora pula foto proibida ou ja usada em outro artigo.
+                    try:
+                        from core.capa import proibidas as _pb, usadas_por_outros as _uo, _md5 as _m5
+                        _b, _u = _pb(), _uo(slug)
+                        _livres = [int(f.stem) for f in sorted(cand.glob("*.jpg"), key=lambda f: int(f.stem)) if _m5(f) not in _b and _m5(f) not in _u]
+                        if _livres and int(indice) not in _livres:
+                            print(f"[capa] indice {indice} proibido/repetido; usando {_livres[0]}")
+                            indice = str(_livres[0])
+                    except Exception as _e:  # noqa: BLE001
+                        print("[capa] filtro de proibidas falhou:", str(_e)[:100])
                 else:
                     with open(ROOT / "config" / "capas_pendentes.txt", "a", encoding="utf-8") as fh:
                         fh.write(f"{slug}\n")
