@@ -236,3 +236,9 @@
 1. **"Fim de ano: o que seu pet mais odeia? banho, escova ou unha" (carrossel, 29/12)** — resposta de 1 palavra. Risco: baixo (sem dica de saúde). Custo: baixo.
 2. **"Seu pet na virada: esconde, dorme ou late?" (enquete de legenda, 31/12)** — três opções num toque. Risco: médio (bem-estar: sem remédio, mandar procurar veterinário). Custo: nenhum.
 3. **"Foto do pet dormindo de jeito estranho" (convite a mandar foto, 30/12)** — gera comentário com foto. Risco: baixo (só pet, sem pessoas/menores). Custo: nenhum.
+| 2026-12-29 09:30 | Diretor de Audiência | SEM MUDANÇA (NEUTRO): Zernio 29/12 ~09:20: FB 21 (parado desde 23/12), IG 10 (parado desde 09/12), TikTok sem dado (E184); terceiro 0 (1 comentário por post = link da própria página, inclusive 28/12), DM novo 0 (1 não lido = restaurante, divulgação); E347 (carrossel enquete de 1 palavra) ainda NÃO está na fila Zernio (só reel gato/potinho 30/12 FB+IG), prazo vence hoje 29/12; se não sair até 30/12, plano B = Grupos FB (post_grupo_2026-12-21.md) pela mão do Allan; corte oficial 31/12; ficha 2026-12-28_audiencia_corte_adiado.md mantida; sem linha E nova, sem pedido ao Allan; skills não relidas (sem decisão nova); add_repo indisponível, repo já clonado |
+
+## Ideias novas (regra 36) — 29/12/2026
+1. **"Virada com o pet: 1 palavra para 2027" (carrossel, 30/12: o pet em 2027 vai ser... bagunceiro, dorminhoco ou comilão)** — escolha de 1 palavra, fácil de marcar amigo. Risco: baixo (sem saúde). Custo: baixo.
+2. **"Mostre o pet que dorme torto" (convite a foto nos comentários, 30/12)** — gera comentário com foto. Risco: baixo (só pet, sem pessoas/menores). Custo: nenhum.
+3. **"Retrospectiva: o post mais curtido de 2026" (carrossel, 01/01)** — usa os posts que já tiveram curtida (gato que mia de madrugada, 20 curtidas no FB) e pergunta qual o tutor viveu. Risco: baixo. Custo: baixo.
