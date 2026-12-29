@@ -1,6 +1,6 @@
 {
   "slug": "como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina",
-  "status": "aprovado",
+  "status": "agendado_parcial",
   "criado_em": "2026-12-19T13:55:44+00:00",
   "artigo_url_futura": "https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-de-abrigo-na-nova-rotina",
   "voz": {
@@ -27,5 +27,11 @@
     ],
     "em": "2026-12-19T13:57:07+00:00"
   },
-  "aprovado_por": "auto (Guardiao ok)"
+  "aprovado_por": "auto (Guardiao ok)",
+  "agendamento": {
+    "tiktok": {
+      "buffer_id": "6b3397103dd7e557e414b935",
+      "dueAt": "2026-12-31T10:20:00-03:00"
+    }
+  }
 }
