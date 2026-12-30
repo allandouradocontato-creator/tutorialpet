@@ -292,3 +292,14 @@ Decisão do dia: sem insumo seguro para 14:20/20:20 (E346); nada agendado para n
 26/12 | FB/IG | cachorro pede comida (legumes) | "qual legume?" | FB alcance 198, 3 reações, 1 clique, 0 seguidor; IG 113 views, alcance 102, 5 curtidas, 4,31 s, 0 compart./salvamento, 0 seguidor | NEUTRO
 Direção (amostra pequena): 5 dos últimos 6 TikToks acima de 200 (435/416/440/403/288) após 17 abaixo; temas de cuidado útil (banho, petisco de verão, adoção de gato adulto) e bolso do tutor (aluguel) sustentam 400+; sem nenhum >= 1.000; tempo médio segue 1,7-2,2 s, o 1º segundo continua o gargalo. FB 21 e IG 10 sem ganho (IG 10 desde 09/12).
 Decisão do dia: nenhum gancho reprovado volta; "3 coisas que ninguém te conta" (29/12 10:20, reprovado em E335) segue na fila e NÃO foi apagado porque não há substituto pronto (apagar deixaria o dia vazio); 14:20/20:20 sem insumo seguro (E346, Agendador 08:15 cobre).
+
+
+## 30/12/2026 07:41 (Operador, leitura 24 h; Buffer sync 30/12 07:37 Fortaleza)
+28/12 | TikTok | cartório / certidão do pet | dor de direito | 139 views, 3,6% eng., 1,68 s | <200 fechado: não repetir o ângulo cartório
+29/12 | TikTok | "3 coisas que ninguém te conta" | gancho reprovado (E335) | 108 views (~18 h, parcial), 1,81 s | parcial, esperado <200; fecha 30/12 13:20 (tendência confirma o reprovado)
+27/12 | TikTok | petiscos congelados (cachorro, verão) | "melancia ou banana?" | 452 views, 12,2% eng., 1 compart., 1,92 s | 200-999 (final): repetir 1x tema vizinho verão/utilidade, sem estoque
+27/12 | TikTok | gato resgatado adulto | - | 417 views, 7,9% eng., 2 compart., 2,21 s | 200-999 (final)
+28/12 | FB | cachorro gigante, jogos mentais | "qual jogo?" | 247 views, alcance 197, 1 comentário, 0 clique, 0 seguidor | NEUTRO (final)
+28/12 | IG | cachorro gigante, jogos mentais | "qual jogo?" | 35 views, alcance 33, 4,6 s, pulos 51,4% (meta <45%), 1 comentário, 0 compart., 0 seguidor | NÃO bateu a meta de pulos: trocar gancho no próximo post (registrado)
+Direção (amostra pequena): TikTok com utilidade de verão/cuidado e bolso do tutor fica em 400-450; nenhum >= 1.000; cartório e "3 coisas" abaixo de 200. FB 21 e IG 10 sem ganho; tempo médio 1,7-2,2 s.
+Decisão do dia: sem insumo seguro para 14:20/20:20 (virais_do_dia.csv vazio, sem pacote novo na main; Buffer créditos API = 0; Agendador 08:15 cobre). Nada agendado por mim para não duplicar. Gancho "3 coisas" não volta.

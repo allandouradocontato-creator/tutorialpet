@@ -434,3 +434,11 @@ Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
 Views 24 h+ (Buffer, sync 29/12 08:34): petiscos 27/12 440 (54 curtidas) | gato resgatado 27/12 416 | banho 26/12 435 | cartório 28/12 134 (~22 h). Nenhum >= 1.000.
 FB/IG 28/12 (cachorro gigante): FB alcance 197, 1 comentário, 0 seguidor; IG 24 views (parcial). NEUTRO.
 Fila: TikTok 29/12 10:20 "3 coisas" (reprovado); 30/12 10:20 potes/entediado (6b324565c2d107f903617108). Zernio: par FB/IG 30/12 (gato que ignora potinho de água; IG 6b32b60bc8054a5e4a52a484 / FB 6b32b60829e89e4e9fd8a3ab). Hoje (dia ímpar) sem FB/IG novo. Teto Buffer: 2 de 10.
+
+## Rodada 30/12 07:41 (Operador de Audiência, nuvem)
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | 0 (parado desde 23/12) |
+| Instagram | 10 | 0 (10 desde 09/12; 165 posts) |
+| TikTok | SEM DADO de seguidores (Buffer só views; E184 aberta, ler no TikTok Studio via PC) | ? |
+Views TikTok (Buffer, sync 30/12 07:37): petiscos 452 (shares 1), gato resgatado 417 (shares 2), banho 435, aluguel 405, cartório 139, "3 coisas" 108 (~18 h, parcial). Fila TikTok: 30/12 10:20 potes/enriquecimento e 31/12 10:20 cachorro de abrigo; 14:20/20:20 vazios. Zernio: só o par FB/IG de 30/12 (gato e potinho de água). Posts em erro: os mesmos 8 antigos (mídia inacessível), não reenviados. Buffer: créditos de API = 0.
