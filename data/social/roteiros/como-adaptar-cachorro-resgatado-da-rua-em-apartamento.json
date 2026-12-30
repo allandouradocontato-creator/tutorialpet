@@ -1,0 +1,43 @@
+{
+  "titulo_video": "Como adaptar cão resgatado em apartamento",
+  "gancho_3s": "Seu cachorro resgatado estranha morar em apartamento?",
+  "cenas": [
+    {
+      "narracao": "[thoughtful] Seu cachorro resgatado estranha morar em apartamento?",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Seu cachorro estranha o apartamento?"
+    },
+    {
+      "narracao": "[warmly] Um cachorro resgatado pode se adaptar muito bem em apartamento, buscando silêncio e segurança.",
+      "visual_busca_banco_livre": "rescued dog lying relaxed on apartment floor looking around",
+      "texto_na_tela": "CACHORRO DE RUA VIVE BEM EM APÊ?"
+    },
+    {
+      "narracao": "[smiling] Pra gastar energia, faça passeios diários e brincadeiras de farejamento na sala.",
+      "visual_busca_banco_livre": "dog sniffing rolled towel on floor close up",
+      "texto_na_tela": "ESTIMULE O FARO"
+    },
+    {
+      "narracao": "[softly] No primeiro dia, evite visitas e banhos, dando bastante espaço pra ele descansar.",
+      "visual_busca_banco_livre": "tired dog sleeping peacefully on dog bed",
+      "texto_na_tela": "PRIMEIRO DIA CALMO"
+    },
+    {
+      "narracao": "[thoughtful] E consulte o médico-veterinário pra checar a saúde e as vacinas dele.",
+      "visual_busca_banco_livre": "mixed breed dog sitting indoors looking at camera",
+      "texto_na_tela": "CONSULTE UM VETERINÁRIO"
+    }
+  ],
+  "chamada_final": "[warmly] Quer aprender mais? Tem muito conteúdo no tutorialpet.com.br, vem com a gente! Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "cachorroresgatado",
+    "adoteumviralata",
+    "cachorroemapartamento",
+    "dicaspet",
+    "bemestaranimal"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nCachorro resgatado sofre em apartamento?\n\n📖 Artigo completo: https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-da-rua-em-apartamento\n\n#cachorroresgatado #adoteumviralata #cachorroemapartamento #dicaspet #bemestaranimal",
+  "slug": "como-adaptar-cachorro-resgatado-da-rua-em-apartamento",
+  "molde_gancho": "abertura_problema_pet",
+  "cta_indice": 6
+}

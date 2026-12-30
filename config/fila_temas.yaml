@@ -1846,7 +1846,8 @@ temas:
   data: '2026-12-28'
 - termo: como adaptar cachorro resgatado da rua em apartamento
   pilar: adocao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-30'
 - termo: como montar circuito de prateleiras para gatos na parede
   pilar: produtos_compras
   status: pendente
