@@ -52,3 +52,4 @@ Skill: biblioteca/habilidades/plataforma_tiktok_organico.md (v1.0, 22/10/2026). 
 2026-12-27 19:24 | Operador 2ª rodada: conferiu filas Buffer/Zernio, sem insumo novo, nada duplicado; E341 segue com Agendador | n=1, 0 ações de risco | mantém
 2026-12-27 19:35 | Operador (disparo Vigia): create_post com video.url público agendou TikTok 20:20 com créditos API = 0; E314 indica petiscos/capa de carro como próximos (capa de carro tem artigo 404: não usar) | n=1 | mantém
 2026-12-29 | repor TikTok 2 dias a frente no dia impar com pacote 'aprovado' de artigo 200 | 1 post agendado, pacotes mais novos todos em 'revisar' | mantem
+2026-12-30 08:25 | rodada 08:15: so conferencia + barrar pacote com artigo 404 | n=1 rodada, 0 duplicados, 0 ganchos banidos | mantem
