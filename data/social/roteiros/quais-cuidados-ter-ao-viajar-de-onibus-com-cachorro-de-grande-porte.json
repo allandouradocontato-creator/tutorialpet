@@ -1,0 +1,43 @@
+{
+  "titulo_video": "Como viajar de ônibus com cachorro grande",
+  "gancho_3s": "Seu cachorro vai viajar? Até 4 horas antes a última refeição.",
+  "cenas": [
+    {
+      "narracao": "Seu cachorro vai viajar? Até 4 horas antes a última refeição.",
+      "visual_busca_banco_livre": "cute puppy looking at camera",
+      "texto_na_tela": "Como viajar com cachorro grande?"
+    },
+    {
+      "narracao": "[thoughtful] Para viajar de ônibus com cachorro grande, você precisa de caixa reforçada e atestado.",
+      "visual_busca_banco_livre": "large golden retriever running towards camera",
+      "texto_na_tela": "VIAGEM DE ÔNIBUS COM CÃO GRANDE"
+    },
+    {
+      "narracao": "[short pause] A carteira de vacinação em dia e o atestado do veterinário são obrigatórios.",
+      "visual_busca_banco_livre": "german shepherd sitting alert looking at camera",
+      "texto_na_tela": "DOCUMENTAÇÃO OBRIGATÓRIA"
+    },
+    {
+      "narracao": "A caixa tem que ser bem ventilada e ter espaço para ele girar e deitar sossegado.",
+      "visual_busca_banco_livre": "large dog resting inside open pet crate",
+      "texto_na_tela": "CAIXA SEGURA E VENTILADA"
+    },
+    {
+      "narracao": "[warmly] Dê a última comidinha quatro horas antes e sempre consulte um médico-veterinário!",
+      "visual_busca_banco_livre": "large dog drinking water from bowl",
+      "texto_na_tela": "CONSULTE O VETERINÁRIO"
+    }
+  ],
+  "chamada_final": "Conta nos comentários: qual a sua maior dúvida com o seu pet? A gente responde. Aqui é a Duda, do Tutorial Pet.",
+  "hashtags": [
+    "#cachorrogrande",
+    "#viagemcompet",
+    "#viagemdeonibus",
+    "#cuidadoscomcaes",
+    "#bemestaranimal"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nVai viajar de ônibus com cão de grande porte?\n\n📖 Artigo completo: https://tutorialpet.com.br/quais-cuidados-ter-ao-viajar-de-onibus-com-cachorro-de-grande-porte\n\n#cachorrogrande #viagemcompet #viagemdeonibus #cuidadoscomcaes #bemestaranimal",
+  "slug": "quais-cuidados-ter-ao-viajar-de-onibus-com-cachorro-de-grande-porte",
+  "molde_gancho": "abertura_pergunta_numero",
+  "cta_indice": 7
+}
