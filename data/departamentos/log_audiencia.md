@@ -242,3 +242,9 @@
 1. **"Virada com o pet: 1 palavra para 2027" (carrossel, 30/12: o pet em 2027 vai ser... bagunceiro, dorminhoco ou comilão)** — escolha de 1 palavra, fácil de marcar amigo. Risco: baixo (sem saúde). Custo: baixo.
 2. **"Mostre o pet que dorme torto" (convite a foto nos comentários, 30/12)** — gera comentário com foto. Risco: baixo (só pet, sem pessoas/menores). Custo: nenhum.
 3. **"Retrospectiva: o post mais curtido de 2026" (carrossel, 01/01)** — usa os posts que já tiveram curtida (gato que mia de madrugada, 20 curtidas no FB) e pergunta qual o tutor viveu. Risco: baixo. Custo: baixo.
+| 2026-12-30 09:30 | Diretor de Audiência | SEM MUDANÇA (NEUTRO): Zernio 30/12 ~09:20: FB 21 e IG 10 (parados, 4 dias sem variação), TikTok sem dado (E184); terceiro 0 (1 comentário por post = link da própria página, últimos 4 posts), DM novo 0 (1 não lido = restaurante, divulgação, 26/12); E347 (carrossel enquete) AINDA fora da fila Zernio (só reel gato/potinho FB+IG); E353/E354 abertas com o Agendador; decisão do plano B (Grupos FB, post_grupo_2026-12-21.md, mão do Allan) e corte oficial ficam para 31/12 conforme ficha 2026-12-28_audiencia_corte_adiado.md; sem pedido ao Allan; add_repo indisponível, repo já clonado; skills de plataforma não relidas (sem dado novo, sem linha de aprendizado) |
+
+## Ideias novas (regra 36) — 30/12/2026
+1. **"Retrospectiva do pet 2026: o maior susto ou a maior fofura" (carrossel, 31/12)** — resposta de 1 frase, relembra o ano. Risco: baixo (sem saúde). Custo: baixo.
+2. **"Resolução de 2027 do seu pet em 1 palavra" (enquete de legenda, 31/12)** — fácil de marcar amigo. Risco: baixo. Custo: nenhum.
+3. **"Pet que ama a virada vs. pet que se esconde" (convite a foto, 31/12)** — gera comentário com foto. Risco: médio (bem-estar: só convite à foto, sem dica de remédio; barulho de fogos remete ao veterinário). Custo: nenhum.
