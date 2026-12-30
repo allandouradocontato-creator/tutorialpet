@@ -2,7 +2,7 @@
 titulo: 'Como fazer o cachorro parar de latir para campainha: guia prático'
 meta_description: Aprenda o passo a passo prático para ensinar seu cachorro a não
   latir com o som da campainha usando treinos simples e reforço positivo.
-data: '2026-12-26'
+data: '2026-12-30'
 status: aprovado_qualidade
 slug: como-fazer-o-cachorro-parar-de-latir-para-campainha
 termo_origem: como fazer o cachorro parar de latir para campainha

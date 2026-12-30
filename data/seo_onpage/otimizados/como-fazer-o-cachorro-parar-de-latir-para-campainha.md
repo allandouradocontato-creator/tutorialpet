@@ -2,7 +2,7 @@
 titulo: 'Como fazer o cachorro parar de latir para campainha: guia prático'
 meta_description: 'Como fazer o cachorro parar de latir para campainha: guia prático.
   O som da campainha toca e a casa vira um caos: correria em direção ao portão,...'
-data: '2026-12-26'
+data: '2026-12-30'
 status: otimizado_seo
 slug: como-fazer-o-cachorro-parar-de-latir-para-campainha
 termo_origem: como fazer o cachorro parar de latir para campainha
