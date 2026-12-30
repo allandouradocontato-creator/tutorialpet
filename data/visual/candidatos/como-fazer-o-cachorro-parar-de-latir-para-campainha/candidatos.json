@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 951324,
+    "url_download": "https://images.pexels.com/photos/951324/pexels-photo-951324.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/close-up-photography-of-poodle-951324/",
+    "fotografo": "Berend de Kort",
+    "fotografo_url": "https://www.pexels.com/@berend",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "dog looking curious indoors",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-parar-de-latir-para-campainha/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 8498526,
+    "url_download": "https://images.pexels.com/photos/8498526/pexels-photo-8498526.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-white-dog-looking-at-the-computer-8498526/",
+    "fotografo": "Yaroslav Shuraev",
+    "fotografo_url": "https://www.pexels.com/@yaroslav-shuraev",
+    "largura": 4805,
+    "altura": 3203,
+    "query": "dog looking curious indoors",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-parar-de-latir-para-campainha/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 33061399,
+    "url_download": "https://images.pexels.com/photos/33061399/pexels-photo-33061399.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/curious-beagle-peering-into-bag-pov-33061399/",
+    "fotografo": "JESHOOTS.com",
+    "fotografo_url": "https://www.pexels.com/@jeshoots-com-147458",
+    "largura": 6240,
+    "altura": 4160,
+    "query": "dog looking curious indoors",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-parar-de-latir-para-campainha/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 16622818,
+    "url_download": "https://images.pexels.com/photos/16622818/pexels-photo-16622818.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/dog-near-window-16622818/",
+    "fotografo": "Miguel González",
+    "fotografo_url": "https://www.pexels.com/@mikegles",
+    "largura": 4548,
+    "altura": 3032,
+    "query": "dog looking curious indoors",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-parar-de-latir-para-campainha/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 4263054,
+    "url_download": "https://images.pexels.com/photos/4263054/pexels-photo-4263054.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/charming-young-dog-looking-at-camera-4263054/",
+    "fotografo": "Kelly",
+    "fotografo_url": "https://www.pexels.com/@kelly",
+    "largura": 5760,
+    "altura": 3840,
+    "query": "dog looking curious indoors",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-parar-de-latir-para-campainha/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 27085215,
+    "url_download": "https://images.pexels.com/photos/27085215/pexels-photo-27085215.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-french-bulldog-standing-on-the-steps-of-a-house-27085215/",
+    "fotografo": "Péter Borkó",
+    "fotografo_url": "https://www.pexels.com/@stokeron",
+    "largura": 6012,
+    "altura": 3997,
+    "query": "dog waiting by the front door",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-fazer-o-cachorro-parar-de-latir-para-campainha/5.jpg"
+  }
+]
