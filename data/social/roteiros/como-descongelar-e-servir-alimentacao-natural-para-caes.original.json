@@ -1,0 +1,36 @@
+{
+  "titulo_video": "Como Descongelar e Servir Comida Natural para Cão",
+  "gancho_3s": "Descongele sempre na geladeira, nunca na pia!",
+  "cenas": [
+    {
+      "narracao": "O jeito correto de descongelar a alimentação natural é na geladeira, nunca na bancada da pia.",
+      "visual_busca_banco_livre": "excited dog running indoors",
+      "texto_na_tela": "DESCONGELE NA GELADEIRA!"
+    },
+    {
+      "narracao": "Sirva em temperatura ambiente ou morna. Adicione os suplementos apenas no prato já pronto.",
+      "visual_busca_banco_livre": "dog eating food close up",
+      "texto_na_tela": "NUNCA AQUEÇA SUPLEMENTOS"
+    },
+    {
+      "narracao": "Deixe o comedouro disponível por no máximo trinta minutos e jogue fora qualquer sobra.",
+      "visual_busca_banco_livre": "dog licking empty stainless bowl",
+      "texto_na_tela": "LIMITE DE 30 MINUTOS"
+    },
+    {
+      "narracao": "Prefira tigelas de inox e consulte sempre o médico veterinário sobre a dieta do pet.",
+      "visual_busca_banco_livre": "dog looking at camera alert",
+      "texto_na_tela": "CONSULTE O VETERINÁRIO"
+    }
+  ],
+  "chamada_final": "Salve este guia para alimentar seu pet com segurança!",
+  "hashtags": [
+    "#alimentacaonaturalpet",
+    "#comidaparacachorro",
+    "#saudecanina",
+    "#dicaspet",
+    "#cuidadoscomcao"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nDescongele sempre na geladeira, nunca na pia!\n\n📖 Artigo completo: https://tutorialpet.com.br/como-descongelar-e-servir-alimentacao-natural-para-caes\n\n#alimentacaonaturalpet #comidaparacachorro #saudecanina #dicaspet #cuidadoscomcao",
+  "slug": "como-descongelar-e-servir-alimentacao-natural-para-caes"
+}

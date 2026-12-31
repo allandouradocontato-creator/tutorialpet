@@ -576,7 +576,8 @@ temas:
   data: '2026-12-23'
 - termo: como descongelar e servir alimentação natural para cães
   pilar: alimentacao
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-31'
 - termo: como ensinar cachorro a não latir para a campainha
   pilar: comportamento
   status: pendente
@@ -1857,4 +1858,16 @@ temas:
   status: pendente
 - termo: como funciona o microchip em caes e gatos no brasil
   pilar: utilidade_publica
+  status: pendente
+- termo: como conquistar a confianca de um cachorro adotado
+  pilar: adocao
+  status: pendente
+- termo: como fazer sorvete caseiro para cachorro no calor
+  pilar: alimentacao
+  status: pendente
+- termo: como acostumar o gato a dormir a noite toda
+  pilar: comportamento
+  status: pendente
+- termo: como dar banho a seco em gato com seguranca
+  pilar: cuidados_diarios
   status: pendente
