@@ -1,0 +1,36 @@
+{
+  "titulo_video": "Condomínio pode proibir animais?",
+  "gancho_3s": "Condomínio não pode proibir pet!",
+  "cenas": [
+    {
+      "narracao": "O condomínio não pode proibir seu pet no apartamento! A Justiça já garantiu esse direito.",
+      "visual_busca_banco_livre": "dog looking at camera indoors",
+      "texto_na_tela": "CONDOMÍNIO NÃO PODE PROIBIR PET!"
+    },
+    {
+      "narracao": "O Superior Tribunal de Justiça decidiu que proibições genéricas ou por porte do animal são nulas.",
+      "visual_busca_banco_livre": "golden retriever sitting calmly in living room",
+      "texto_na_tela": "PROIBIÇÃO GENÉRICA É NULA (STJ)"
+    },
+    {
+      "narracao": "Porém, você deve cumprir a lei mantendo o sossego, a salubridade e a segurança de todos.",
+      "visual_busca_banco_livre": "cat sitting quietly near window",
+      "texto_na_tela": "3 LIMITES: SOSSEGO, SALUBRIDADE, SEGURANÇA"
+    },
+    {
+      "narracao": "Cuide da saúde do seu animal consultando sempre um médico veterinário de confiança.",
+      "visual_busca_banco_livre": "happy healthy dog sitting outdoors",
+      "texto_na_tela": "CONSULTE UM VETERINÁRIO"
+    }
+  ],
+  "chamada_final": "Salve este vídeo para consultar seus direitos condominiais!",
+  "hashtags": [
+    "#direitopet",
+    "#petemcondominio",
+    "#cachorroemapartamento",
+    "#leipet",
+    "#animaisnoedificio"
+  ],
+  "legenda": "🐾 Seu cachorro sofre quando fica sozinho? Conheça o app Sozinho em Casa — protocolo de 14 dias, de R$ 97 por R$ 27 (pagamento único). → https://sozinho.tutorialpet.com.br/?utm_source=tutorialpet&utm_medium=conteudo\n\nCondomínio não pode proibir pet!\n\n📖 Artigo completo: https://tutorialpet.com.br/o-que-diz-a-lei-sobre-animais-em-condominio\n\n#direitopet #petemcondominio #cachorroemapartamento #leipet #animaisnoedificio",
+  "slug": "o-que-diz-a-lei-sobre-animais-em-condominio"
+}

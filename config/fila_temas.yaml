@@ -1767,7 +1767,8 @@ temas:
   status: pendente
 - termo: o que diz a lei sobre animais em condominio
   pilar: utilidade_publica
-  status: pendente
+  status: rascunho_pronto
+  data: '2026-12-31'
 - termo: por que o gato corre pela casa de madrugada
   pilar: comportamento
   status: pendente
@@ -1869,5 +1870,14 @@ temas:
   pilar: comportamento
   status: pendente
 - termo: como dar banho a seco em gato com seguranca
+  pilar: cuidados_diarios
+  status: pendente
+- termo: o que esperar na adaptacao de cachorro adulto adotado
+  pilar: adocao
+  status: pendente
+- termo: como escolher prateleiras e nichos de parede para gatos
+  pilar: produtos_compras
+  status: pendente
+- termo: como lavar e desinfetar brinquedos e caminhas dos pets
   pilar: cuidados_diarios
   status: pendente
