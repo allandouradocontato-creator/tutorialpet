@@ -196,3 +196,4 @@
 2026-12-30 11h | blog 0 artigos às 11:19 | promovido 1 rascunho (campainha) em blog_aprovados | sim: run 52768735910 verde, commit e7ae506, artigo 200 às 11:45 | mantém
 2026-12-30 15:40 | ronda 15:19 F: 14 rotinas ok, publicar_blog run 52805651248 falhou (2º artigo sem capa, visão 503/429) mas artigo do dia no ar; Buffer fora (login expirado) | issue #106 fechada, sem fire_trigger/dispatch | conferir 19:19 F (E34): artigo extra só se capa válida | mantém
 2026-12-30 19:35 | ronda 19:19 F: 17 rotinas ativas ok, blog 1 hoje, FB/IG hoje (dia par), TikTok sem dado (Buffer login expirado) | nenhuma ação necessária; sem fire_trigger/dispatch | conferir 07:19 F (E34): fábrica verde + artigo 31/12 | mantém
+2026-12-31 07:25 | ronda 07:19 F: rotinas ok, blog 0 hoje (cron 06h da fabrica perdido de novo, 4º dia), Buffer fora | dispatch fabrica.yml run 52947002376 | conferir 11:19 F (E34): run verde + artigo 31/12 | mantém (investigar schedule 06h)
