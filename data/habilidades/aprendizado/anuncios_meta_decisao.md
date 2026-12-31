@@ -53,3 +53,4 @@ Skill: biblioteca/habilidades/anuncios_meta_decisao.md (v2, 22/10/2026). Uma lin
 2026-12-27 | campanha parada, leitura semanal só confirma R$ 0 | 0 linhas Windsor 18-27/12 (n=0) | mantém: decisão do Allan sobre Kiwify antes de religar
 2026-12-28 | campanha parada, leitura semanal só confirma R$ 0 | 0 linhas Windsor 14-28/12 (n=0) | mantém: decisão do Allan sobre Kiwify antes de religar
 2026-12-30 | campanha parada, leitura semanal só confirma R$ 0; status PAUSED lido | 0 linhas Windsor 23-30/12 (n=0); R$ 137,99 acumulado desde 01/11 | mantém: decisão do Allan sobre Kiwify antes de religar
+2026-12-31 | sem gasto, direção Reels FB/SP/25-34 mantida | n=14 inícios, 0 compras | mantém
