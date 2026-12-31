@@ -442,3 +442,14 @@ Fila: TikTok 29/12 10:20 "3 coisas" (reprovado); 30/12 10:20 potes/entediado (6b
 | Instagram | 10 | 0 (10 desde 09/12; 165 posts) |
 | TikTok | SEM DADO de seguidores (Buffer só views; E184 aberta, ler no TikTok Studio via PC) | ? |
 Views TikTok (Buffer, sync 30/12 07:37): petiscos 452 (shares 1), gato resgatado 417 (shares 2), banho 435, aluguel 405, cartório 139, "3 coisas" 108 (~18 h, parcial). Fila TikTok: 30/12 10:20 potes/enriquecimento e 31/12 10:20 cachorro de abrigo; 14:20/20:20 vazios. Zernio: só o par FB/IG de 30/12 (gato e potinho de água). Posts em erro: os mesmos 8 antigos (mídia inacessível), não reenviados. Buffer: créditos de API = 0.
+
+
+## Rodada 31/12 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores nem de views (Buffer fora desta sessão; E184 aberta, ler no TikTok Studio via PC). (2) Zernio: 0 agendados em FB/IG e 8 falhos antigos (mídia inacessível), não reenviados. (3) Nenhum vídeo extra produzido: sem insumo seguro (E356). (4) add_repo indisponível; usei o clone local (main be400db).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | 0 (parado desde 23/12) |
+| Instagram | 10 (166 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO | ? |
+Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
+FB/IG 30/12 (gato e potinho de água): FB 233 views, alcance 208, 0 seguidor; IG 73 views, 2 compart., pulos 58,6%, 0 seguidor. Fecha 01/01.

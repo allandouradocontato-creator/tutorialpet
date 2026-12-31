@@ -303,3 +303,11 @@ Decisão do dia: nenhum gancho reprovado volta; "3 coisas que ninguém te conta"
 28/12 | IG | cachorro gigante, jogos mentais | "qual jogo?" | 35 views, alcance 33, 4,6 s, pulos 51,4% (meta <45%), 1 comentário, 0 compart., 0 seguidor | NÃO bateu a meta de pulos: trocar gancho no próximo post (registrado)
 Direção (amostra pequena): TikTok com utilidade de verão/cuidado e bolso do tutor fica em 400-450; nenhum >= 1.000; cartório e "3 coisas" abaixo de 200. FB 21 e IG 10 sem ganho; tempo médio 1,7-2,2 s.
 Decisão do dia: sem insumo seguro para 14:20/20:20 (virais_do_dia.csv vazio, sem pacote novo na main; Buffer créditos API = 0; Agendador 08:15 cobre). Nada agendado por mim para não duplicar. Gancho "3 coisas" não volta.
+
+
+## 31/12/2026 07:41 (Operador, leitura 24 h; Zernio sync 31/12 07:04-10:04 UTC; Buffer fora da sessão, sem leitura TikTok)
+30/12 | FB | gato que ignora potinho de água | "onde fica o bebedouro?" | 233 views, alcance 208, 1 comentário, 0 clique, 0 seguidor (~22 h, parcial) | NEUTRO provisório; fecha 01/01
+30/12 | IG | gato que ignora potinho de água | "onde fica o bebedouro?" | 73 views, alcance 65, 6,8 s médio, pulos 58,6% (meta <45%: NÃO bateu), 2 compart. (meta >=1: bateu), 0 seguidor, vídeo 52 s | parcial (~20 h); fecha 01/01; gancho/duração a trocar no próximo post (vídeo 52 s fora do padrão 15-25 s)
+TikTok | sem leitura (Buffer indisponível nesta sessão); última leitura 30/12: petiscos 452, gato resgatado 417, banho 435, cartório 139, "3 coisas" 108 (parcial)
+Direção (amostra pequena): IG ganhou os primeiros 2 compartilhamentos do mês com gato/água, mas pulos seguem acima de 50% com vídeos de 41-52 s. FB 21 e IG 10 sem ganho (IG 10 desde 09/12).
+Decisão do dia: nenhum vídeo novo produzido/agendado: virais_do_dia.csv vazio, curadorias/fila_virais antigas (lote 30/10, já usadas), sem pacote novo com artigo 200 na main; nada duplicado. Dia ímpar sem FB/IG novo (padrão V2). Ficha E356 aberta.
