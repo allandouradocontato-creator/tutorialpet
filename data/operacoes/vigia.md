@@ -1,12 +1,13 @@
-# Vigia de Rotinas — Dados até 2026-12-31 11:35 (Fortaleza)
+# Vigia de Rotinas — Dados até 2026-12-31 15:50 (Fortaleza)
 Número do dia: rotinas falhando/suspensas = 0 (todas ativas com last_run SUCCEEDED; Vigia = esta rodada). Nenhuma next_run vencida.
 | item | estado | último run / idade | problema | correção |
 |---|---|---|---|---|
-| Rotinas na nuvem | ok | Agendador 08:15 F; Operador Audiência 07:41; Diretor Audiência 09:17; Auditor Anúncios 09:34 | conector Buffer fora (login expirado) | só o Allan reconecta |
-| fabrica.yml | ok | verde 31/12 07:37 F (run 52947002376, ~4 h) | — | — |
-| publicar_blog.yml | rodando | run 52980698347 (push 11:20 F) | artigo do dia ainda 404 às 11:35 | conferir 15:19 F (E34) |
-| Blog | 0 no ar às 11:19 | último artigo 30/12 14:52 F (~21 h) | piso 1/dia aberto | promovido como-descongelar-e-servir-alimentacao-natural-para-caes (Guardião ok), commit 5878a07 |
-| FB/IG (Zernio) | ok | dia ímpar, sem agendado | falhas antigas de mídia (5) | nenhuma (adendo 20/12); próximo dia par 02/01 |
+| Rotinas na nuvem | ok | 8 ativas SUCCEEDED hoje (Agendador 12:15, Rotina 1+1 12:17, Operador 07:41...) | conector Buffer fora (login expirado) | só o Allan reconecta |
+| fabrica.yml | ok | verde 31/12 14:27 F (run 53008383730, ~1,5 h) | — | — |
+| publicar_blog.yml | ALERTA | 2 falhas hoje (52980698347 11:20 F, 52990530444 12:27 F) | capa do como-descongelar: visão Gemini 503/429 + Cloudflare 410 e fotos novas todas usadas/proibidas; slug saiu da fila; issues #107/#109 | promovido outro (como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato); ficha V38 p/ trocar o modelo cf |
+| Blog | 0 no ar hoje às 15:19 | último artigo 30/12 14:52 F (~25 h) | piso 1/dia aberto | promoção acima; conferir 19:19 F (E34) |
+| FB/IG (Zernio) | ok | último 30/12 (dia par); 0 agendados | dia ímpar, adendo 20/12 | alerta só se 02/01 sem agendado na véspera após 16:15 |
 | TikTok (Buffer) | sem dado | conector Buffer indisponível | não li posts | Allan: reconectar Buffer |
-| Issues abertas | 0 | — | — | — |
-Idade do último resultado: artigo ~21 h | FB/IG ~1 dia (dia par) | TikTok sem dado | fábrica verde ~4 h.
+| AdSense | 1 FALHA | buraco 25/11 a 08/12 (histórico, não corrigível) | — | nenhuma ação |
+| Issues abertas | 3 | #107, #109 blog; #108 saúde | — | fechar quando artigo no ar |
+Idade do último resultado: artigo ~25 h | FB/IG ~1 dia (dia par) | TikTok sem dado | fábrica verde ~1,5 h.
