@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como preparar a casa para a chegada de um filhote de gato: guia prático",
+    "description": "Como preparar a casa para a chegada de um filhote de gato? Veja um passo a passo simples e prático para receber seu pet com segurança.",
+    "datePublished": "2026-11-24",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Posso deixar a ração à vontade para o filhote o dia todo?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Geralmente, filhotes comem várias vezes ao dia em pequenas porções, mas vale confirmar a quantidade exata e a frequência ideal com o médico-veterinário do pet para garantir um crescimento saudável.  * **O que fazer se o gatinho se esconder debaixo da cama e não quiser sair?** Isso é super normal nos primeiros dias devido à mudança de ambiente. Deixe água e comida por perto, fale com voz calma e respeite o tempo dele para se sentir seguro.  * **Com quanto tempo o filhote pode ter acesso à rua ou à varanda?** Varandas e janelas precisam de telas de proteção firmes desde o dia da chegada. Acesso à rua sem supervisão não é recomendado para garantir a segurança física do animal.  * **Preciso dar banho no gatinho logo que ele chega em casa?** Na maioria das vezes, não é necessário. Os gatos fazem a propia higiene constantemente, e um banho forçado logo na chegada pode gerar um estresse desnecessário."
+        }
+      }
+    ]
+  }
+}

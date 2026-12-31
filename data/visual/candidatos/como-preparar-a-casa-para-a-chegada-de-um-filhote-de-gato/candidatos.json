@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 1120049,
+    "url_download": "https://images.pexels.com/photos/1120049/pexels-photo-1120049.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/photo-of-white-and-black-kitten-1120049/",
+    "fotografo": "Dương Nhân",
+    "fotografo_url": "https://www.pexels.com/@d-ng-nhan-324384",
+    "largura": 3456,
+    "altura": 2304,
+    "query": "cute kitten white background isolated",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 14005287,
+    "url_download": "https://images.pexels.com/photos/14005287/pexels-photo-14005287.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-white-and-black-cat-while-standing-14005287/",
+    "fotografo": "gusat silviu",
+    "fotografo_url": "https://www.pexels.com/@modus-vivendi",
+    "largura": 6000,
+    "altura": 4000,
+    "query": "cute kitten white background isolated",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 2194416,
+    "url_download": "https://images.pexels.com/photos/2194416/pexels-photo-2194416.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/gray-tabby-kitten-on-a-white-surface-2194416/",
+    "fotografo": "Tranmautritam",
+    "fotografo_url": "https://www.pexels.com/@tranmautritam",
+    "largura": 5149,
+    "altura": 3005,
+    "query": "cute kitten white background isolated",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 8414449,
+    "url_download": "https://images.pexels.com/photos/8414449/pexels-photo-8414449.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/white-british-shorthair-cat-8414449/",
+    "fotografo": "Zafer Erdoğan",
+    "fotografo_url": "https://www.pexels.com/@zafer-erdogan-49915050",
+    "largura": 6240,
+    "altura": 4160,
+    "query": "cute kitten white background isolated",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 7875593,
+    "url_download": "https://images.pexels.com/photos/7875593/pexels-photo-7875593.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cat-with-black-and-brown-fur-7875593/",
+    "fotografo": "Elizabeth Iris",
+    "fotografo_url": "https://www.pexels.com/@outandaboutwithliz",
+    "largura": 6291,
+    "altura": 4194,
+    "query": "cute kitten white background isolated",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 6900232,
+    "url_download": "https://images.pexels.com/photos/6900232/pexels-photo-6900232.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/photo-of-a-cute-kitten-6900232/",
+    "fotografo": "Abdullah Ali Mansour",
+    "fotografo_url": "https://www.pexels.com/@abdullah-ali-mansour-2020362",
+    "largura": 8256,
+    "altura": 5504,
+    "query": "playful kitten studio shot no people",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-preparar-a-casa-para-a-chegada-de-um-filhote-de-gato/5.jpg"
+  }
+]
