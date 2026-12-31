@@ -248,3 +248,9 @@
 1. **"Retrospectiva do pet 2026: o maior susto ou a maior fofura" (carrossel, 31/12)** — resposta de 1 frase, relembra o ano. Risco: baixo (sem saúde). Custo: baixo.
 2. **"Resolução de 2027 do seu pet em 1 palavra" (enquete de legenda, 31/12)** — fácil de marcar amigo. Risco: baixo. Custo: nenhum.
 3. **"Pet que ama a virada vs. pet que se esconde" (convite a foto, 31/12)** — gera comentário com foto. Risco: médio (bem-estar: só convite à foto, sem dica de remédio; barulho de fogos remete ao veterinário). Custo: nenhum.
+| 2026-12-31 09:30 | Diretor de Audiência | CORTE: Zernio 31/12 ~09:25: FB 21 e IG 10 (parados), TikTok sem dado (E184); terceiro 0 (1 comentário por post = link da própria página, conferido nos posts de 30/12 FB e IG), DM útil 0, Zernio 0 agendados; E347 (carrossel) cancelada após 4 rodadas n=0; enquete de 1 palavra vai na legenda do reel de 01/01 (E357); plano B Grupos FB inviável (lista vazia, exige Chrome do Allan); novo corte 03/01; ficha 2026-12-31_audiencia_corte_formato.md; skills de plataforma não relidas, linha de aprendizado gravada; add_repo indisponível, repo já clonado |
+
+## Ideias novas (regra 36) — 31/12/2026
+1. **"Seu pet na virada: esconde, dorme ou late?" (legenda de reel, 01/01)** — 3 opções num toque. Risco: médio (bem-estar: só enquete, fogos remetem ao veterinário). Custo: nenhum.
+2. **"Meta de 2027 do seu pet em 1 palavra" (legenda, 02/01)** — fácil de marcar amigo. Risco: baixo. Custo: nenhum.
+3. **"Foto do pet dormindo torto" (convite a foto, 03/01)** — gera comentário com foto. Risco: baixo (só pet). Custo: nenhum.
