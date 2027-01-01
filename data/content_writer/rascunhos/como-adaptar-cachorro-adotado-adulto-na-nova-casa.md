@@ -2,7 +2,7 @@
 titulo: 'Como adaptar cachorro adotado adulto na nova casa: guia prático'
 meta_description: Aprenda como adaptar cachorro adotado adulto na nova casa com um
   passo a passo direto, prático e sem enrolação para aplicar hoje mesmo.
-data: '2026-12-22'
+data: '2027-01-01'
 status: rascunho_pendente_revisao
 slug: como-adaptar-cachorro-adotado-adulto-na-nova-casa
 termo_origem: como adaptar cachorro adotado adulto na nova casa
