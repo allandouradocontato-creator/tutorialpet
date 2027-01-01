@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 4254053,
+    "url_download": "https://images.pexels.com/photos/4254053/pexels-photo-4254053.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/cute-little-purebred-dog-in-robe-looking-out-window-at-home-4254053/",
+    "fotografo": "André Fernandes",
+    "fotografo_url": "https://www.pexels.com/@andre-fernandes-2701637",
+    "largura": 5102,
+    "altura": 3401,
+    "query": "dog alone indoor apartment",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/o-que-diz-a-lei-sobre-animais-em-condominio/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 7313124,
+    "url_download": "https://images.pexels.com/photos/7313124/pexels-photo-7313124.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/selective-focus-photo-of-a-yorkshire-terrier-on-the-sofa-7313124/",
+    "fotografo": "Sami  Abdullah",
+    "fotografo_url": "https://www.pexels.com/@onbab",
+    "largura": 5168,
+    "altura": 3448,
+    "query": "dog alone indoor apartment",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/o-que-diz-a-lei-sobre-animais-em-condominio/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 40582680,
+    "url_download": "https://images.pexels.com/photos/40582680/pexels-photo-40582680.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/yorkshire-terrier-looking-out-from-window-balcony-40582680/",
+    "fotografo": "Spain Buddy",
+    "fotografo_url": "https://www.pexels.com/@spainbuddy",
+    "largura": 6016,
+    "altura": 4000,
+    "query": "dog alone indoor apartment",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/o-que-diz-a-lei-sobre-animais-em-condominio/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 5801444,
+    "url_download": "https://images.pexels.com/photos/5801444/pexels-photo-5801444.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-dog-looking-through-a-window-5801444/",
+    "fotografo": "Val Burger",
+    "fotografo_url": "https://www.pexels.com/@val-burger-3898035",
+    "largura": 4000,
+    "altura": 3451,
+    "query": "dog alone indoor apartment",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/o-que-diz-a-lei-sobre-animais-em-condominio/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 18065206,
+    "url_download": "https://images.pexels.com/photos/18065206/pexels-photo-18065206.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/dog-behind-pane-18065206/",
+    "fotografo": "Diana ✨",
+    "fotografo_url": "https://www.pexels.com/@didsss",
+    "largura": 5864,
+    "altura": 3909,
+    "query": "dog alone indoor apartment",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/o-que-diz-a-lei-sobre-animais-em-condominio/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 4961908,
+    "url_download": "https://images.pexels.com/photos/4961908/pexels-photo-4961908.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/a-white-and-gray-kitten-sitting-on-sofa-4961908/",
+    "fotografo": "Tranmautritam",
+    "fotografo_url": "https://www.pexels.com/@tranmautritam",
+    "largura": 5153,
+    "altura": 3435,
+    "query": "cat sitting on a couch",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/o-que-diz-a-lei-sobre-animais-em-condominio/5.jpg"
+  }
+]

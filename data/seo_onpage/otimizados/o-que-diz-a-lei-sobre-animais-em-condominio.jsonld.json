@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "O que diz a lei sobre animais em condominio: guia prático",
+    "description": "O que diz a lei sobre animais em condominio: guia prático. Se você já levou um susto ao abrir o regimento interno do prédio ou recebeu uma advertência...",
+    "datePublished": "2026-12-31",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/o-que-diz-a-lei-sobre-animais-em-condominio",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/o-que-diz-a-lei-sobre-animais-em-condominio"
+    },
+    "image": "https://tutorialpet.com.br/imagens/o-que-diz-a-lei-sobre-animais-em-condominio.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O condomínio pode limitar a quantidade máxima de animais por apartamento?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. O STJ e os tribunais estaduais entendem que fixar um número máximo de animais é uma intromissão indevida no direito de propriedade. O critério determinante é sempre a manutenção do sossego, da salubridade e do espaço físico adequado para o bem-estar dos pets."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O síndico pode exigir cópia da carteira de vacinação do pet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. A exigência da comprovação de vacinas obrigatórias (como a antirrábica) é válida, pois visa resguardar a salubridade e a segurança de todos os condôminos dentro do espaço compartilhado."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Visitas com animais podem entrar no prédio?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. As mesmas regras aplicadas aos moradores valem para visitantes: uso obrigatório de guia, recolhimento de sujeiras e respeito ao sossego. O condomínio não pode barrar a entrada de animais de visitas de forma arbitrária."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O inquilino tem os mesmos direitos que o proprietário para manter animais?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. O locatário detém a posse direta do imóvel e goza dos mesmos direitos de uso previstos no Código Civil, não podendo o condomínio criar distinções entre proprietários e inquilinos quanto à posse de animais de estimação."
+        }
+      }
+    ]
+  }
+}

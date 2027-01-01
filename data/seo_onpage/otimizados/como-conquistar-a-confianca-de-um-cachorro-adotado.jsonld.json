@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como conquistar a confianca de um cachorro adotado: guia prático",
+    "description": "Como conquistar a confianca de um cachorro adotado: guia prático. Adotar um cachorro é um ato nobre, mas encarar o olhar desconfiado do novo morador da...",
+    "datePublished": "2027-01-01",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-conquistar-a-confianca-de-um-cachorro-adotado",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-conquistar-a-confianca-de-um-cachorro-adotado"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-conquistar-a-confianca-de-um-cachorro-adotado.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quanto tempo demora para o cachorro confiar em mim?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Em média, o processo leva de algumas semanas a alguns meses, variando conforme o histórico de vida do animal, que pode ter sofrido traumas profundos ou simplesmente nunca ter tido uma família antes. - **Posso forçar o carinho se ele estiver tremendo de medo?**   Não. Forçar o contato físico reforça a ideia de que você é uma ameaça; o ideal é ignorar o medo aparente, manter distância segura e deixar que o pet tome a iniciativa da aproximação. - **Brinquedos ajudam a acelerar a adaptação?**   Sim, especialmente os mordedores recheados e congelados, que além de distraírem a mente e aliviarem o estresse, ajudam o cachorro a focar em algo positivo enquanto descobre o novo lar. - **Quando devo procurar ajuda profissional se ele não confiar em mim?**   Se após em média 30 a 45 dias o cachorro mantiver comportamentos de agressividade por medo extremo, reações de pânico paralisante ou recusa absoluta de alimento, consulte um médico-veterinário para avaliar a saúde e indicar um especialista em comportamento animal."
+        }
+      }
+    ]
+  }
+}
