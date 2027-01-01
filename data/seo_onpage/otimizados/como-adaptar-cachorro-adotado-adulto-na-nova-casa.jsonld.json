@@ -1,0 +1,34 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como adaptar cachorro adotado adulto na nova casa: guia prático",
+    "description": "Aprenda como adaptar cachorro adotado adulto na nova casa com um passo a passo direto, prático e sem enrolação para aplicar hoje mesmo.",
+    "datePublished": "2027-01-01",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-adaptar-cachorro-adotado-adulto-na-nova-casa",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-adaptar-cachorro-adotado-adulto-na-nova-casa"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-adaptar-cachorro-adotado-adulto-na-nova-casa.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Quanto tempo leva para um cachorro adulto se adaptar à nova casa?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Em média, o processo principal leva de algumas semanas a três meses, seguindo o ritmo da chamada regra dos três dias, três semanas e três meses. Confirme orientações específicas com o médico-veterinário do pet caso note sinais prolongados de estresse.  * **O que fazer se o cachorro adulto não quiser comer nos primeiros dias?** É comum que a ansiedade tire o apetite nas primeiras vinte e quatro horas. Deixe a ração limpa à disposição e evite trocar de marca bruscamente; se o jej passar de dois dias, procure o médico-veterinário.  * **Posso deixar o cachorro solto pela casa inteira no primeiro dia?** Não é recomendado. O ideal é liberar o acesso à casa aos poucos, conforme o pet ganha confiança e aprende onde pode fazer as necessidades.  * **Como apresentar o novo cachorro para outros pets da casa?** A apresentação deve acontecer em um ambiente neutro, de forma gradual, sem pressa e sempre com supervisão atenta para evitar conflitos territoriais."
+        }
+      }
+    ]
+  }
+}
