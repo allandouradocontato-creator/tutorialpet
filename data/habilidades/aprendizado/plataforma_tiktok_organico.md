@@ -54,3 +54,4 @@ Skill: biblioteca/habilidades/plataforma_tiktok_organico.md (v1.0, 22/10/2026). 
 2026-12-29 | repor TikTok 2 dias a frente no dia impar com pacote 'aprovado' de artigo 200 | 1 post agendado, pacotes mais novos todos em 'revisar' | mantem
 2026-12-30 08:25 | rodada 08:15: so conferencia + barrar pacote com artigo 404 | n=1 rodada, 0 duplicados, 0 ganchos banidos | mantem
 2026-12-31 | Buffer em needs_reconnect e unico caminho de TikTok (Zernio so FB/IG) | TikTok 01/01 sem agendar por 2 rodadas | altera: reconectar Buffer e prioridade; Zernio nao cobre TikTok
+2027-01-01 | Conector Buffer ausente na sessao (login vencido) impede conferir/agendar TikTok | n=1 rodada | manter aviso FALHA na 1a linha
