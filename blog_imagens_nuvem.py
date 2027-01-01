@@ -9,6 +9,7 @@ terminam com "no people"; a escolha final é sempre revisada por olhos (Publicad
 from __future__ import annotations
 
 import json
+import re
 import os
 import sys
 import urllib.parse
@@ -75,9 +76,9 @@ def consultas(slug: str) -> list[str]:
     return [f"{animal} close up", f"{animal} resting indoors"]
 
 
-def buscar(query: str, chave: str, n: int) -> list[dict]:
+def buscar(query: str, chave: str, n: int, pagina: int = 1) -> list[dict]:
     url = "https://api.pexels.com/v1/search?" + urllib.parse.urlencode(
-        {"query": query, "per_page": n, "orientation": "landscape"})
+        {"query": query, "per_page": n, "orientation": "landscape", "page": pagina})
     req = urllib.request.Request(url, headers={**UA, "Authorization": chave})
     with urllib.request.urlopen(req, timeout=60) as r:
         dados = json.loads(r.read().decode("utf-8"))
@@ -106,15 +107,30 @@ def main() -> int:
     out.mkdir(parents=True, exist_ok=True)
     achados: list[dict] = []
     vistos: set[int] = set()
-    for q in consultas(slug):
+    # 01/01/2027 (Vigia): o banco esgotava (184 artigos): a busca so lia a pagina 1 e todas as fotos ja tinham sido usadas.
+    # Agora pula ids ja usados em data/visual/imagens/*.json e avanca ate 5 paginas por consulta.
+    usados: set[int] = set()
+    for jf in (ROOT / "data" / "visual" / "imagens").glob("*.json"):
         try:
-            for c in buscar(q, chave, 10 if os.environ.get('FOTO_PESSOA') == '1' else 5):
-                if c["id"] not in vistos:
-                    vistos.add(c["id"])
-                    achados.append(c)
-        except Exception as exc:  # noqa: BLE001
-            print(f"[imagens] busca '{q}' falhou: {str(exc)[:100]}")
-        if len(achados) >= (8 if os.environ.get('FOTO_PESSOA') == '1' else 6):
+            m = re.search(r"-(\d+)/?$", json.loads(jf.read_text(encoding="utf-8")).get("url_pagina", ""))
+            if m:
+                usados.add(int(m.group(1)))
+        except Exception:  # noqa: BLE001
+            pass
+    meta = 8 if os.environ.get('FOTO_PESSOA') == '1' else 6
+    for q in consultas(slug):
+        for pagina in range(1, 6):
+            try:
+                for c in buscar(q, chave, 10 if os.environ.get('FOTO_PESSOA') == '1' else 5, pagina):
+                    if c["id"] not in vistos and c["id"] not in usados:
+                        vistos.add(c["id"])
+                        achados.append(c)
+            except Exception as exc:  # noqa: BLE001
+                print(f"[imagens] busca '{q}' p{pagina} falhou: {str(exc)[:100]}")
+                break
+            if len(achados) >= meta:
+                break
+        if len(achados) >= meta:
             break
     manifest = []
     for c in achados[:(8 if os.environ.get('FOTO_PESSOA') == '1' else 6)]:
