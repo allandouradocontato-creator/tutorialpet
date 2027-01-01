@@ -3,7 +3,7 @@ titulo: 'Quais documentos sao necessarios para viajar de onibus com cachorro: gu
   prático'
 meta_description: Descubra quais documentos são necessários para viajar de ônibus
   com cachorro de forma prática, segura e dentro da lei federal.
-data: '2026-12-24'
+data: '2027-01-01'
 status: rascunho_pendente_revisao
 slug: quais-documentos-sao-necessarios-para-viajar-de-onibus-com-cachorro
 termo_origem: quais documentos sao necessarios para viajar de onibus com cachorro
