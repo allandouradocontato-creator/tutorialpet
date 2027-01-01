@@ -1862,7 +1862,8 @@ temas:
   status: pendente
 - termo: como conquistar a confianca de um cachorro adotado
   pilar: adocao
-  status: pendente
+  status: rascunho_pronto
+  data: '2027-01-01'
 - termo: como fazer sorvete caseiro para cachorro no calor
   pilar: alimentacao
   status: pendente
@@ -1880,4 +1881,10 @@ temas:
   status: pendente
 - termo: como lavar e desinfetar brinquedos e caminhas dos pets
   pilar: cuidados_diarios
+  status: pendente
+- termo: regras para viajar de onibus com cachorro e gato
+  pilar: utilidade_publica
+  status: pendente
+- termo: como evitar brigas por recursos entre dois cachorros
+  pilar: comportamento
   status: pendente
