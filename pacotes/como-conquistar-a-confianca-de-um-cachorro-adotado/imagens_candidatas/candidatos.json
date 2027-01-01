@@ -1,0 +1,80 @@
+[
+  {
+    "fonte": "pexels",
+    "id": 41765565,
+    "url_download": "https://images.pexels.com/photos/41765565/pexels-photo-41765565.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/siberian-husky-with-captivating-gaze-in-sunlight-41765565/",
+    "fotografo": "Alef Morais",
+    "fotografo_url": "https://www.pexels.com/@alef-morais-336305364",
+    "largura": 3396,
+    "altura": 3374,
+    "query": "cachorro sozinho em um ambiente calmo",
+    "indice": 0,
+    "arquivo": "data/visual/candidatos/como-conquistar-a-confianca-de-um-cachorro-adotado/0.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 17291248,
+    "url_download": "https://images.pexels.com/photos/17291248/pexels-photo-17291248.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/waves-on-sea-shore-17291248/",
+    "fotografo": "Francesco Gasparro",
+    "fotografo_url": "https://www.pexels.com/@francesco-gasparro-601313503",
+    "largura": 8192,
+    "altura": 5464,
+    "query": "cachorro sozinho em um ambiente calmo",
+    "indice": 1,
+    "arquivo": "data/visual/candidatos/como-conquistar-a-confianca-de-um-cachorro-adotado/1.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 29209881,
+    "url_download": "https://images.pexels.com/photos/29209881/pexels-photo-29209881.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/calm-dog-resting-in-an-indoor-sports-arena-29209881/",
+    "fotografo": "Bruno Galvão",
+    "fotografo_url": "https://www.pexels.com/@bruno-galvao-1654572933",
+    "largura": 4618,
+    "altura": 3464,
+    "query": "cachorro sozinho em um ambiente calmo",
+    "indice": 2,
+    "arquivo": "data/visual/candidatos/como-conquistar-a-confianca-de-um-cachorro-adotado/2.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 31220357,
+    "url_download": "https://images.pexels.com/photos/31220357/pexels-photo-31220357.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/calm-labrador-resting-indoors-in-brazil-31220357/",
+    "fotografo": "Marcio Ribeiro",
+    "fotografo_url": "https://www.pexels.com/@marcio-ribeiro-608242116",
+    "largura": 3936,
+    "altura": 2624,
+    "query": "cachorro sozinho em um ambiente calmo",
+    "indice": 3,
+    "arquivo": "data/visual/candidatos/como-conquistar-a-confianca-de-um-cachorro-adotado/3.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 39100571,
+    "url_download": "https://images.pexels.com/photos/39100571/pexels-photo-39100571.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/brown-dog-sitting-on-sunlit-stone-patio-39100571/",
+    "fotografo": "Kauê Martins Bergamasco",
+    "fotografo_url": "https://www.pexels.com/@raccoonholmes",
+    "largura": 5184,
+    "altura": 3456,
+    "query": "cachorro sozinho em um ambiente calmo",
+    "indice": 4,
+    "arquivo": "data/visual/candidatos/como-conquistar-a-confianca-de-um-cachorro-adotado/4.jpg"
+  },
+  {
+    "fonte": "pexels",
+    "id": 30836461,
+    "url_download": "https://images.pexels.com/photos/30836461/pexels-photo-30836461.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "url_pagina": "https://www.pexels.com/photo/relaxed-golden-retriever-resting-indoors-30836461/",
+    "fotografo": "Gabrielli  Pereira",
+    "fotografo_url": "https://www.pexels.com/@gabpriisma",
+    "largura": 4932,
+    "altura": 3288,
+    "query": "cachorro sozinho em um ambiente calmo",
+    "indice": 5,
+    "arquivo": "data/visual/candidatos/como-conquistar-a-confianca-de-um-cachorro-adotado/5.jpg"
+  }
+]
