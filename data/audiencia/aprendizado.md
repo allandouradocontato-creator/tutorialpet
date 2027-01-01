@@ -311,3 +311,11 @@ Decisão do dia: sem insumo seguro para 14:20/20:20 (virais_do_dia.csv vazio, se
 TikTok | sem leitura (Buffer indisponível nesta sessão); última leitura 30/12: petiscos 452, gato resgatado 417, banho 435, cartório 139, "3 coisas" 108 (parcial)
 Direção (amostra pequena): IG ganhou os primeiros 2 compartilhamentos do mês com gato/água, mas pulos seguem acima de 50% com vídeos de 41-52 s. FB 21 e IG 10 sem ganho (IG 10 desde 09/12).
 Decisão do dia: nenhum vídeo novo produzido/agendado: virais_do_dia.csv vazio, curadorias/fila_virais antigas (lote 30/10, já usadas), sem pacote novo com artigo 200 na main; nada duplicado. Dia ímpar sem FB/IG novo (padrão V2). Ficha E356 aberta.
+
+
+## 01/01/2027 07:41 (Operador, leitura 24 h; Zernio sync 01/01 07:41-10:41 UTC; Buffer fora da sessão, sem leitura TikTok)
+30/12 | FB | gato que ignora potinho de água | "onde fica o bebedouro?" | 250 views, alcance 209, 1 comentário, 0 clique, 0 seguidor | NEUTRO (final)
+30/12 | IG | gato que ignora potinho de água | "onde fica o bebedouro?" | 92 views, alcance 81, 7,4 s médio, pulos 60,5% (meta <45%: NÃO bateu), 2 compart. (bateu), 0 seguidor, vídeo 52 s | final: trocar gancho e encurtar para 15-25 s no próximo post IG (registrado em 31/12, mantido)
+TikTok | sem leitura (Buffer indisponível); última leitura 30/12: petiscos 452, gato resgatado 417, banho 435, cartório 139, "3 coisas" 108
+Direção (amostra pequena): 5 posts IG seguidos com pulos > 50% e vídeo de 40-52 s; o padrão V2 pede 15-25 s. FB 21 e IG 10 sem ganho (IG 10 desde 09/12).
+Decisão do dia: dia ímpar, sem FB/IG novo (padrão V2). TikTok: nada agendado, Buffer fora e estoque sem pacote novo (virais_do_dia.csv vazio). Par FB/IG de 02/01 fica com o Agendador (E359).

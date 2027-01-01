@@ -453,3 +453,14 @@ ALERTA TOPO: (1) TikTok: SEM DADO de seguidores nem de views (Buffer fora desta 
 | TikTok | SEM DADO | ? |
 Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
 FB/IG 30/12 (gato e potinho de água): FB 233 views, alcance 208, 0 seguidor; IG 73 views, 2 compart., pulos 58,6%, 0 seguidor. Fecha 01/01.
+
+
+## Rodada 01/01/2027 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores nem de views (Buffer fora desta sessão; E184 aberta, ler no TikTok Studio via PC). (2) Zernio: 0 agendados em FB/IG às 07:41 (Agendador 08:15 agenda o par de 02/01, E359) e 8 falhos antigos (mídia inacessível), não reenviados. (3) Nenhum vídeo produzido: sem insumo seguro (E360). (4) add_repo indisponível; usei o clone local (main atualizada).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | 0 (parado desde 23/12) |
+| Instagram | 10 (166 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO | ? |
+Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
+FB/IG 30/12 (gato e potinho de água, final): FB 250 views, alcance 209, 0 seguidor; IG 92 views, 2 compart., pulos 60,5% (meta <45% não bateu), 0 seguidor.
