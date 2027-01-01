@@ -254,3 +254,9 @@
 1. **"Seu pet na virada: esconde, dorme ou late?" (legenda de reel, 01/01)** — 3 opções num toque. Risco: médio (bem-estar: só enquete, fogos remetem ao veterinário). Custo: nenhum.
 2. **"Meta de 2027 do seu pet em 1 palavra" (legenda, 02/01)** — fácil de marcar amigo. Risco: baixo. Custo: nenhum.
 3. **"Foto do pet dormindo torto" (convite a foto, 03/01)** — gera comentário com foto. Risco: baixo (só pet). Custo: nenhum.
+| 2027-01-01 09:30 | Diretor de Audiência | SEM MUDANÇA (NEUTRO): Zernio 01/01 ~09:20: FB 21 e IG 10 (parados, 8 dias sem variação), TikTok sem dado (E184; Buffer needs_reconnect, V39 com o Allan); terceiro 0 (1 comentário por post = só o link da própria página, posts de 28 e 30/12), DM útil 0 (1 não lido = restaurante, divulgação); Zernio 0 agendados e último publicado 30/12, ou seja, a enquete na legenda (E357) ainda não saiu; E356/E357/E359/E360 seguem com o Agendador 01/01 (Vigia confere 11:19 e 16:15); ficha 2026-12-31_audiencia_corte_formato.md mantida, corte 03/01 (sem terceiro com enquete na legenda = PERDEU e troca para convite a foto do pet); sem linha E nova, sem pedido ao Allan; skills não relidas (sem decisão nova); add_repo indisponível, repo já clonado |
+
+## Ideias novas (regra 36) — 01/01/2027
+1. **"Meta do seu pet para 2027 em 1 palavra" (legenda de reel, 02/01)** — escolha rápida, fácil de marcar amigo. Risco: baixo (sem saúde). Custo: nenhum.
+2. **"Foto do pet dormindo torto" (convite a foto, 03/01, plano de troca do corte)** — gera comentário com foto. Risco: baixo (só pet, sem pessoas/menores). Custo: nenhum.
+3. **"Primeiro banho do ano: ele ama ou foge?" (enquete de legenda, 04/01)** — todo tutor tem resposta imediata. Risco: baixo (sem dica de saúde). Custo: nenhum.

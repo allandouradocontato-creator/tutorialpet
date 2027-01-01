@@ -53,3 +53,4 @@ Skill: biblioteca/habilidades/audiencia_ganchos_e_cadencia.md (v2, 22/10/2026). 
 2026-12-21 | regra aplicada (procedimento 3): retenção boa não há e comentário zero; uma peça por vez = só o CTA (nome do pet) a partir de 24/12 | n=1 conteúdo em 2 redes: terceiro 0, FB 3,7 s, IG 4,0 s | mantém
 2026-12-28 | regra aplicada: corte só vale com teste rodado (procedimento 3) | E338 não saiu, n=0; FB 21, IG 10, terceiro 0 | mantém; E347 prazo 29/12, corte 31/12
 2026-12-31 | regra aplicada: pergunta de 1 palavra no fim (E292/E299), agora na legenda do reel (E357) | carrossel não saiu em 4 rodadas; FB 21, IG 10, terceiro 0 (n=0) | altera: formato sem dependência de peça nova; corte 03/01
+2027-01-01 | regra aplicada: corte só vale com teste rodado (procedimento 3) | Zernio 0 agendados, enquete na legenda (E357) não saiu; FB 21, IG 10, terceiro 0 (n=0) | mantém; corte 03/01
