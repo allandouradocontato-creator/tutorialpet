@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Quais os documentos necessarios para viajar com pet interestadual: guia prático",
+    "description": "Quais os documentos necessarios para viajar com pet interestadual: guia prático. Viajar entre estados brasileiros com animais de companhia exige o...",
+    "datePublished": "2027-01-01",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/quais-os-documentos-necessarios-para-viajar-com-pet-interestadual",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/quais-os-documentos-necessarios-para-viajar-com-pet-interestadual"
+    },
+    "image": "https://tutorialpet.com.br/imagens/quais-os-documentos-necessarios-para-viajar-com-pet-interestadual.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Preciso de Guia de Trânsito Animal (GTA) para viajar com cachorro ou gato entre estados?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não. A Instrução Normativa MAPA nº 18/2006 isenta caninos e felinos domésticos da GTA no trânsito interestadual. O atestado de saúde e o comprovante de vacinação antirrábica cumprem essa função legal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Qual a validade do atestado de saúde emitido pelo veterinário?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "O prazo padrão adotado por órgãos de fiscalização, empresas de ônibus e companhias aéreas costuma ser de 10 dias corridos a partir da data de emissão. Confirme sempre a política da empresa transportadora contratada."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que acontece se eu for parado na estrada interestadual sem o atestado do pet?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A fiscalização agropecuária estadual ou a Polícia Rodoviária Federal pode impedir a continuidade da viagem com o animal até a regularização sanitária, além de aplicar penalidades administrativas previstas na legislação de defesa sanitária animal de cada unidade federativa."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Animais com menos de 3 meses podem viajar entre estados?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim, desde que acompanhados de atestado de saúde que confirme a idade e a higidez física do filhote. Como a vacina antirrábica só é aplicada a partir dos 3 meses, o atestado deve justificar a ausência da vacina em razão da faixa etária."
+        }
+      }
+    ]
+  }
+}
