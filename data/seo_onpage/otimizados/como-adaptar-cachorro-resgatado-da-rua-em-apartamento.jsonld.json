@@ -1,0 +1,58 @@
+{
+  "article": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Como adaptar cachorro resgatado da rua em apartamento: guia prático",
+    "description": "Como adaptar cachorro resgatado da rua em apartamento: guia prático. Trazer um cachorro resgatado da rua para morar em apartamento assusta muita gente....",
+    "datePublished": "2026-12-30",
+    "inLanguage": "pt-BR",
+    "author": {
+      "@type": "Organization",
+      "name": "Equipe Tutorial Pet"
+    },
+    "url": "https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-da-rua-em-apartamento",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://tutorialpet.com.br/como-adaptar-cachorro-resgatado-da-rua-em-apartamento"
+    },
+    "image": "https://tutorialpet.com.br/imagens/como-adaptar-cachorro-resgatado-da-rua-em-apartamento.jpg"
+  },
+  "faq": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Cachorro resgatado de porte médio ou grande vive bem em apartamento pequeno?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sim. O nível de energia do cachorro importa mais do que o seu tamanho físico. Cachorros grandes de temperamento tranquilo adaptam-se com facilidade a espaços compactos desde que tenham passeios diários para caminhar e farejar."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Quanto tempo costuma demorar a adaptação completa em apartamento?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Em média, a descompressão inicial leva cerca de 3 semanas, mas a adaptação plena à rotina e aos barulhos do condomínio costuma levar em torno de 3 meses. Cada histórico de vida é único."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que fazer se o pet latir toda vez que alguém passa no corredor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Bloqueie o contato visual com a porta de entrada usando um portãozinho ou fechando a porta da sala temporariamente. Trabalhe o treino de recompensar o silêncio sempre que houver barulho externo e evite gritar com o pet, pois ele interpretará seu grito como um latido em conjunto."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Posso deixar o cachorro resgatado sozinho no apartamento nos primeiros dias?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Não é recomendado deixá-lo sozinho por longos períodos logo na chegada. Comece com ausências curtas de 5 a 15 minutos e aumente gradualmente para que ele compreenda que você sempre volta, prevenindo crises de ansiedade."
+        }
+      }
+    ]
+  }
+}
