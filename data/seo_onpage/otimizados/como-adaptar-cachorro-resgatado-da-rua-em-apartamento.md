@@ -2,7 +2,7 @@
 titulo: 'Como adaptar cachorro resgatado da rua em apartamento: guia prático'
 meta_description: 'Como adaptar cachorro resgatado da rua em apartamento: guia prático.
   Trazer um cachorro resgatado da rua para morar em apartamento assusta muita gente....'
-data: '2026-12-30'
+data: '2027-01-02'
 status: otimizado_seo
 slug: como-adaptar-cachorro-resgatado-da-rua-em-apartamento
 termo_origem: como adaptar cachorro resgatado da rua em apartamento
