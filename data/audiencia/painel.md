@@ -464,3 +464,14 @@ ALERTA TOPO: (1) TikTok: SEM DADO de seguidores nem de views (Buffer fora desta 
 | TikTok | SEM DADO | ? |
 Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
 FB/IG 30/12 (gato e potinho de água, final): FB 250 views, alcance 209, 0 seguidor; IG 92 views, 2 compart., pulos 60,5% (meta <45% não bateu), 0 seguidor.
+
+## Rodada 02/01/2027 07:41 (Operador de Audiência, nuvem)
+ALERTA TOPO: (1) TikTok: SEM DADO de seguidores nem de views e NENHUM vídeo agendável: Buffer fora da sessão pela 3ª rodada (V39, login expirado; reconectar é do Allan). (2) Nenhum vídeo extra: FB/IG é 1 post a cada 2 dias (adendo 14/12) e o par de hoje já está na fila; virais_do_dia.csv vazio, sem pacote novo. (3) Zernio: mesmos 8 falhos antigos (mídia inacessível), não reenviados. (4) add_repo indisponível; usei o clone local (main d683738).
+| rede | seguidores | ganho do dia |
+|---|---|---|
+| Facebook | 21 | 0 (parado desde 23/12) |
+| Instagram | 10 (166 posts) | 0 (10 desde 09/12) |
+| TikTok | SEM DADO | ? |
+Meta: IG 10/500 = 2%; FB 21; TikTok sem leitura.
+FB/IG 30/12 (final, sync 02/01): FB 266 views, alcance 209, 0 seguidor | IG 92 views, pulos 60,5%, 2 compart., 0 seguidor.
+Fila Zernio (conferida em saída real): par FB/IG de hoje, evergreen gato/sofá (FB 6b37fc38d2f650f36c0c33ea, IG 6b37fc3a14c272d7e1a8769f), Agendador. Par de 04/01 ainda não agendado (E361 cobra o Agendador até 03/01 16:15).

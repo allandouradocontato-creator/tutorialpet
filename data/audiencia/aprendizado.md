@@ -319,3 +319,9 @@ Decisão do dia: nenhum vídeo novo produzido/agendado: virais_do_dia.csv vazio,
 TikTok | sem leitura (Buffer indisponível); última leitura 30/12: petiscos 452, gato resgatado 417, banho 435, cartório 139, "3 coisas" 108
 Direção (amostra pequena): 5 posts IG seguidos com pulos > 50% e vídeo de 40-52 s; o padrão V2 pede 15-25 s. FB 21 e IG 10 sem ganho (IG 10 desde 09/12).
 Decisão do dia: dia ímpar, sem FB/IG novo (padrão V2). TikTok: nada agendado, Buffer fora e estoque sem pacote novo (virais_do_dia.csv vazio). Par FB/IG de 02/01 fica com o Agendador (E359).
+
+
+## 02/01/2027 07:41 (Operador, leitura 24 h; Zernio sync 02/01; Buffer fora, sem leitura TikTok)
+30/12 | FB | gato que ignora potinho de água | "onde fica o bebedouro?" | 266 views, alcance 209, 0 clique, 0 seguidor | NEUTRO (final, igual a 01/01)
+30/12 | IG | gato que ignora potinho de água | idem | 92 views, pulos 60,5%, 2 compart., 0 seguidor, vídeo 52 s | final (sem mudança): próximo IG com 15-25 s
+Direção (amostra pequena): sem novidade; FB 21 e IG 10 parados. Decisão do dia: nada produzido (par FB/IG de hoje já na fila pelo Agendador; TikTok sem Buffer; sem pacote novo). Nenhuma ficha nova: E360/E361/V39 cobrem.

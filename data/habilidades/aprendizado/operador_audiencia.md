@@ -9,3 +9,4 @@
 2026-12-23 | operador_audiencia | rodada: 2 de 3 no TikTok; estoque da media esgotado (3 reprovados no portão: artigo 404, gancho reprovado, cachorro triste); antes de agendar, checar artigo 200 + quadros; E328 aberta
 2026-12-28 | operador_audiencia | rodada: Buffer atrasa o sync (banho 195 -> 435 em 1 dia): ler sempre o sync mais novo antes de decidir; estoque da media sem pacote inédito com artigo 200 (E346); URL de artigo é tutorialpet.com.br/<slug>/ (sem /blog)
 2027-01-01 | operador_audiencia | rodada sem produção: Buffer fora da sessão 2 dias seguidos (TikTok cego) e estoque vazio; IG com 5 posts seguidos de pulos >50% em vídeos de 40-52 s: o padrão V2 (15-25 s) não está sendo cumprido na produção; E360 aberta
+2027-01-02 | operador_audiencia | rodada 02/01: sem insumo nem Buffer; só painel e aprendizado (nenhuma skill usada)
