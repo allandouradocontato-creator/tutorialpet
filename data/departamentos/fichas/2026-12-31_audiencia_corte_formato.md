@@ -8,3 +8,6 @@
 - Pareceres: Operador (E356: 0 vídeo novo, Buffer fora); Estrategista (foco TikTok); demais sem parecer.
 - Pedido ao Allan: nenhum novo (Buffer/crédito já está em E356 opção B).
 - Ações: E357. Status: aprovada pelo Diretor.
+
+## Adendo 02/01/2027 09:30 (Diretor)
+Enquete na legenda não saiu em 01/01 (n=0). Corte de 03/01 adiado: leitura em 05/01, depois do par FB/IG de 04/01 (E361). Sem terceiro em 05/01 = PERDEU e troca para convite a foto do pet. Resto da ficha inalterado.

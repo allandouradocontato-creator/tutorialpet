@@ -54,3 +54,4 @@ Skill: biblioteca/habilidades/audiencia_ganchos_e_cadencia.md (v2, 22/10/2026). 
 2026-12-28 | regra aplicada: corte só vale com teste rodado (procedimento 3) | E338 não saiu, n=0; FB 21, IG 10, terceiro 0 | mantém; E347 prazo 29/12, corte 31/12
 2026-12-31 | regra aplicada: pergunta de 1 palavra no fim (E292/E299), agora na legenda do reel (E357) | carrossel não saiu em 4 rodadas; FB 21, IG 10, terceiro 0 (n=0) | altera: formato sem dependência de peça nova; corte 03/01
 2027-01-01 | regra aplicada: corte só vale com teste rodado (procedimento 3) | Zernio 0 agendados, enquete na legenda (E357) não saiu; FB 21, IG 10, terceiro 0 (n=0) | mantém; corte 03/01
+2027-01-02 | regra aplicada: corte só vale com teste rodado (procedimento 3) | enquete na legenda (E357) não saiu em 01/01; Zernio só par evergreen 02/01; FB 21, IG 10, terceiro 0 (n=0) | mantém; leitura 05/01 após par de 04/01 (E361)
