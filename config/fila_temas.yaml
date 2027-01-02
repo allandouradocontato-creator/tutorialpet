@@ -561,7 +561,8 @@ temas:
   data: '2026-12-16'
 - termo: como dessensibilizar cachorro para campainha e interfone
   pilar: comportamento
-  status: pendente
+  status: rascunho_pronto
+  data: '2027-01-02'
 - termo: o que colocar no tapete de lamber para cachorro
   pilar: alimentacao
   status: rascunho_pronto
@@ -1888,4 +1889,10 @@ temas:
   status: pendente
 - termo: como evitar brigas por recursos entre dois cachorros
   pilar: comportamento
+  status: pendente
+- termo: quais ervas e graminhas gatos podem comer com seguranca
+  pilar: alimentacao
+  status: pendente
+- termo: como escolher portao de protecao para cachorro em escada
+  pilar: produtos_compras
   status: pendente
