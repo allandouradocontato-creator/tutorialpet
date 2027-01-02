@@ -1,14 +1,14 @@
-# Vigia de Rotinas — Dados até 2027-01-02 07:22 (Fortaleza)
-Número do dia: rotinas falhando/suspensas = 0 (21 ativas, todas last_run SUCCEEDED; Vigia = esta rodada em PENDING). Nenhuma next_run vencida. Desligadas por decisão do Allan (22/10, 02/11) não contam.
+# Vigia de Rotinas — Dados até 2027-01-02 11:25 (Fortaleza)
+Número do dia: rotinas falhando/suspensas = 0 (21 ativas, todas last_run SUCCEEDED; Vigia = esta rodada PENDING). Nenhuma next_run vencida. Conector Buffer fora da sessão (login expirado).
 | item | estado | último run / idade | problema | correção |
 |---|---|---|---|---|
 | Rotinas na nuvem | ok | Comentários 07:08 F, Operador 01/01 07:41 F, Operação 21:41 F, Agendador 01/01 16:15 F | Buffer ("bufer") segue sem login (V39) | só o Allan reconecta |
-| fabrica.yml | ok | verde 01/01 14:39 F (53174705208, ~16,7 h; limite 30 h) | — | — |
-| publicar_blog.yml | ok | verde 01/01 15:22 F (53179964358) | — | — |
-| Blog | 0 hoje (02/01 07:22), último 01/01 15:27 F | ~16 h | 5 pacotes aprovados sem artigo | promovido 1 (como-adaptar-cachorro-resgatado-da-rua-em-apartamento) em blog_aprovados.txt; publicar_blog dispara no push |
-| FB/IG (Zernio) | ok | par de 02/01 AGENDADO (gato arranha sofá, FB 6b37fc38d2f650f36c0c33ea + IG 6b37fc3a14c272d7e1a8769f); último publicado 30/12 | — | dia par: ok |
+| fabrica.yml | ok | verde 02/01 07:54 F (53287426129, ~0,5 h) | — | — |
+| publicar_blog.yml | ok | verde 02/01 07:21 F (53283937050) | — | — |
+| Blog | ok: 1 artigo hoje (commit d683738, 07:31 F) | ~4 h | 0 (meta 1/dia cumprida) | — |
+| FB/IG (Zernio) | ok | par de 02/01 PUBLICADO (gato arranha sofá); 0 agendados p/ 04/01 (prazo 03/01 16:15, E361) | — | Agendador 12:15/16:15 |
 | Zernio posts_list_failed | 8 antigos (out/dez) | sem erro novo | — | — |
-| TikTok (Buffer) | sem dado | conector desconectado | V2.3 não verificável | Allan: reconectar Buffer (V39, prazo 02/01) |
+| TikTok (Buffer) | sem dado, >48 h | conector Buffer desconectado; TikTok não existe no Zernio | REDE PARADA (V2.3) | Allan reconectar Buffer (V39) |
 | AdSense | 1 FALHA histórica | buraco 25/11 a 08/12 | não corrigível; sai da janela em ~07/01 | nenhuma |
 | Issues abertas | 0 | — | — | — |
-Idade do último resultado: artigo ~16 h | FB/IG ~2 dias (par de hoje agendado) | TikTok sem dado | fábrica verde ~16,7 h.
+Idade do último resultado: artigo ~4 h | FB/IG publicado hoje | TikTok sem dado (>48 h) | fábrica verde ~0,5 h.
